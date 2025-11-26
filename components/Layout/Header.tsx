@@ -86,15 +86,15 @@ export default function Header() {
           <div className="mt-6 flow-root">
             <div className="-my-6  divide-y ">
               <div className="space-y-2 py-6 flex flex-col items-end">
-                <Button className="slide-in-right" onClick={() => setMobileMenuOpen(false)}>
+                <Button className="slide-in-right" style={{animationDelay: '0ms'}} onClick={() => setMobileMenuOpen(false)}>
                   <Link
                     href="/"
-                    className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
+                    className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold hover:backdrop-brightness-150`}
                   >
                     Home
                   </Link>
                 </Button>
-                <Button className="slide-in-right"  onClick={() => setMobileMenuOpen(false)}>
+                <Button className="slide-in-right" style={{animationDelay: '75ms'}} onClick={() => setMobileMenuOpen(false)}>
                   <Link
                     href="/"
                     className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
@@ -102,7 +102,7 @@ export default function Header() {
                     Rooms
                   </Link>
                 </Button>
-                <Button className="slide-in-right"  onClick={() => setMobileMenuOpen(false)}>
+                <Button className="slide-in-right" style={{animationDelay: '150ms'}} onClick={() => setMobileMenuOpen(false)}>
                   <Link
                     href="/"
                     className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 `}
@@ -111,7 +111,7 @@ export default function Header() {
                   </Link>
                 </Button>
 
-                <ContactButton className="slide-in-right">
+                <ContactButton className="slide-in-right rounded-sm hover:backdrop-brightness-150" style={{animationDelay: '300ms'}}>
                   <span className="bg-foreground/30 px-2 py-2 text-base/7 font-semibold justify-end ">
                     Contact
                   </span>

@@ -8,9 +8,11 @@ import Button from "@/components/ui/Button";
 export default function ContactButton({
   children,
   className,
+  style,
 }: Readonly<{
   children: React.ReactNode;
   className?: string;
+  style?: React.CSSProperties;
 }>) {
   const [open, setOpen] = useState(false);
 
@@ -19,6 +21,7 @@ export default function ContactButton({
       <Button
         className={className}
         onClick={() => setOpen(true)}
+        style={style}
       >
         {children}
       </Button>
