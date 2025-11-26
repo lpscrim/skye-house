@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari } from "next/font/google";
 import "./globals.css";
-
+import Header from "@/components/Layout/Header";
 
 
 const notoSans = Noto_Sans_Gothic({
@@ -71,6 +71,7 @@ export default function RootLayout({
       <body
         className={`${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
       >
+        <Header />
         {children}
       </body>
     </html>
