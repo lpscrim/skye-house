@@ -7,14 +7,17 @@ import Button from "@/components/ui/Button";
 
 export default function ContactButton({
   children,
+  className,
 }: Readonly<{
   children: React.ReactNode;
+  className?: string;
 }>) {
   const [open, setOpen] = useState(false);
 
   return (
     <div className="z-999">
       <Button
+        className={className}
         onClick={() => setOpen(true)}
       >
         {children}
