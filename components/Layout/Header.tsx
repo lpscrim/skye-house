@@ -27,7 +27,7 @@ export default function Header() {
         className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 lg:px-8"
       >
 
-        <div className="flex lg:hidden z-9999 border">
+        <div className="flex lg:hidden z-9999">
           <button
             type="button"
             onClick={() => mobileMenuToggle()}
@@ -82,7 +82,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(false)}
-              className=" rounded-md px-5.5 py-5 -mr-3 z-9999 cursor-pointer border"
+              className=" rounded-md px-7.5 py-5 -mr-4.5 -mt-2 z-9999 cursor-pointer"
             >
               <span className="sr-only">Close menu</span>
             </button>
