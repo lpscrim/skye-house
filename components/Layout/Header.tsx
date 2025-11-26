@@ -18,7 +18,7 @@ export default function Header() {
   };
 
   return (
-    <header className="absolute top-0 left-0 z-200 w-full bg-foreground/30 text-text brightness-120">
+    <header className="absolute top-0 left-0 z-200 w-full bg-foreground/50 text-text brightness-120">
       <nav
         aria-label="Global"
         className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 md:px-8"
@@ -31,8 +31,8 @@ export default function Header() {
           >
             <NavIcon
               open={mobileMenuOpen}
-              color="foreground"
-              hoverColor="secondary"
+              color="accent"
+              hoverColor="background"
             />
             <span className="sr-only">toggle display menu</span>
           </button>
@@ -88,7 +88,7 @@ export default function Header() {
           </div>
           <div className="mt-6 flow-root">
             <div className="-my-6  divide-y ">
-              <div className="space-y-2 py-6 flex flex-col items-end">
+              <div className="space-y-2 py-6 flex text-accent flex-col items-end">
                 <Button
                   className="slide-in-right"
                   style={{ animationDelay: "0ms" }}
@@ -96,7 +96,7 @@ export default function Header() {
                 >
                   <Link
                     href="/"
-                    className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold hover:backdrop-brightness-150`}
+                    className={`bg-foreground/50 block rounded-sm px-2 py-2 text-base/7 font-semibold hover:bg-foreground/70 hover:backdrop-brightness-150 transition-all`}
                   >
                     Home
                   </Link>
@@ -108,29 +108,29 @@ export default function Header() {
                 >
                   <Link
                     href="/"
-                    className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
+                    className={`bg-foreground/50 block rounded-sm px-2 py-2 text-base/7 hover:bg-foreground/70 font-semibold  hover:backdrop-brightness-150 transition-all`}
                   >
                     Rooms
                   </Link>
                 </Button>
                 <Button
-                  className="slide-in-right"
+                  className="slide-in-right "
                   style={{ animationDelay: "150ms" }}
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   <Link
                     href="/"
-                    className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 `}
+                    className={`bg-foreground/50 block rounded-sm px-2 py-2 text-base/7 hover:bg-foreground/70 font-semibold  hover:backdrop-brightness-150 transition-all`}
                   >
                     Book
                   </Link>
                 </Button>
 
                 <ContactButton
-                  className="slide-in-right rounded-sm hover:backdrop-brightness-150"
+                  className="slide-in-right rounded-sm "
                   style={{ animationDelay: "300ms" }}
                 >
-                  <span className="bg-foreground/30 px-2 py-2 text-base/7 font-semibold justify-end ">
+                  <span className="bg-foreground/50 px-2 py-2 text-base/7 hover:bg-foreground/70 hover:backdrop-brightness-150 font-semibold justify-end transition-all">
                     Contact
                   </span>
                 </ContactButton>
