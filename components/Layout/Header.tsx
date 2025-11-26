@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import ContactButton from "./contact/ContactButton";
+import ContactButton from "../contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
 
 import {
@@ -20,7 +20,7 @@ import {
 } from "@headlessui/react";
 import { ChevronDownIcon } from "@heroicons/react/20/solid";
 
-import NavIcon from "./Nav/NavIcon";
+import NavIcon from "../ui/NavIcon";
 
 
 export default function Header() {
