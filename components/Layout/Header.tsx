@@ -43,21 +43,21 @@ export default function Header() {
           <div className="gap-x-10 items-center flex">
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:brightness-150 transition-colors`}
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-secondary transition-colors`}
             >
               HOME
             </Link>
 
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:brightness-150 transition-colors `}
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-secondary transition-colors `}
             >
               ROOMS
             </Link>
 
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:brightness-150 transition-colors`}
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-secondary transition-colors`}
             >
               BOOK
             </Link>
