@@ -72,8 +72,8 @@ export default function Header() {
         onClose={setMobileMenuOpen}
         className="lg:hidden"
       >
-        <div className="fixed inset-0 z-10 pointer-events-none " />
-        <DialogPanel className="fixed inset-y-0 right-0 z-150 w-full overflow-y-auto text-text px-6 py-6 max-w-32 ">
+        <div className="fixed inset-y-0 left-0 right-32 z-10" />
+        <DialogPanel className="fixed inset-y-0 right-0 z-60 w-full overflow-y-auto text-text px-6 py-6 max-w-32 isolate">
           
           <div className="flex items-center justify-end">
             <button
