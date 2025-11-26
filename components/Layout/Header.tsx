@@ -2,7 +2,6 @@
 
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import ContactButton from "../contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
@@ -10,18 +9,9 @@ import { EnvelopeIcon } from "@heroicons/react/24/outline";
 import {
   Dialog,
   DialogPanel,
-  Disclosure,
-  DisclosureButton,
-  DisclosurePanel,
-  Popover,
-  PopoverButton,
-  PopoverGroup,
-  PopoverPanel,
 } from "@headlessui/react";
-import { ChevronDownIcon } from "@heroicons/react/20/solid";
 
 import NavIcon from "../ui/NavIcon";
-
 
 export default function Header() {
   const pathname = usePathname();
@@ -29,30 +19,18 @@ export default function Header() {
 
   const mobileMenuToggle = () => {
     setMobileMenuOpen(!mobileMenuOpen);
-  }
-  
+  };
+
   return (
-    <header className="absolute top-0 left-0 z-200 w-lvw bg-background/0 text-text brightness-120">
-      
+    <header className="absolute top-0 left-0 z-200 w-lvw bg-foreground/40 text-text brightness-120">
       <nav
         aria-label="Global"
-        className="mx-auto flex max-w-360 items-center justify-between px-6 py-6 lg:px-8"
+        className="mx-auto flex max-w-360 items-center justify-between px-6 py-3 lg:px-8"
       >
         <div className="flex lg:flex-1 items-center ">
-          <Link href="/" className="-m-1.5 p-1.5 ">
-            <span className="sr-only">Cioch Clothing</span>
-            <Image
-              alt=""
-              src="/main.jpg"
-              className="h-8 w-auto mr-4 rounded-sm shadow hover:brightness-120 hover:shadow-xl active:translate-y-1 active:shadow-md active:scale-98 duration-150 transition-all"
-              height="170"
-              width="460"
-              quality={100}
-            />
-          </Link>
           <Link href="/" className="-m-1.5 p-2">
             <h2 className="mr-3 text-xl/6 font-semibold text-text hover:text-secondary transition-colors">
-              Outdoor Clothing
+              Hillside House
             </h2>
           </Link>
         </div>
@@ -62,74 +40,24 @@ export default function Header() {
             onClick={() => mobileMenuToggle()}
             className="inline-flex items-center justify-center rounded-md cursor-pointer -mr-5"
           >
-            <NavIcon open={mobileMenuOpen} color="text" hoverColor="secondary" />
+            <NavIcon
+              open={mobileMenuOpen}
+              color="foreground"
+              hoverColor="secondary"
+            />
             <span className="sr-only">toggle display menu</span>
           </button>
         </div>
         {/* Desktop */}
-        <PopoverGroup className="hidden lg:flex lg:gap-x-12">
-          <Popover className="relative">
-            {({ close }) => (
-              <>
-                <PopoverButton
-                  className={`flex -mr-2 items-center gap-x-1 text-lg/6 transition-colors font-semibold cursor-pointer  hover:text-secondary ${
-                    pathname?.startsWith("/shop") ? "text-accent" : "text-text"
-                  }`}
-                >
-                  Shop
-                  <ChevronDownIcon
-                    aria-hidden="true"
-                    className="size-5 flex-none "
-                  />
-                </PopoverButton>
-                <PopoverPanel
-                  transition
-                  className="absolute top-full -left-8 z-10 mt-3 w-screen max-w-[20rem] overflow-hidden rounded-md bg-background/97 ring-1 shadow-lg ring-gray-900/5 transition data-closed:translate-y-1 data-closed:opacity-0 data-enter:duration-200 data-enter:ease-out data-leave:duration-150 data-leave:ease-in"
-                >
-                  <div className="p-4">
-                    {categories.map((category) => (
-                      <div
-                        key={category.name}
-                        className="relative flex items-center gap-x-6 rounded-lg p-2 text-base/6 "
-                      >
-                        <div className="flex-auto">
-                          <Link
-                            href={category.href}
-                            aria-label={category.description}
-                            className="block font-semibold hover:backdrop-brightness-150 p-1 pb-2"
-                            onClick={() => close()}
-                          >
-                            {category.name}
-                            <span className="absolute inset-0" />
-                          </Link>
-                          {category.products?.map((product) => (
-                            <div key={product.id}>
-                              <Link
-                                href={`/shop/${product.category}/${product.id}`}
-                                aria-label={product.description}
-                                className=" pl-5 block font-light hover:backdrop-brightness-150 pt-1 text-text/70"
-                                onClick={() => close()}
-                              >
-                                {product.name}
-                              </Link>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </PopoverPanel>
-              </>
-            )}
-          </Popover>
 
+        <div className="hidden lg:flex lg:gap-x-12 lg:items-center">
           <Link
             href="/about/nikwax"
             className={`text-lg/6 font-semibold hover:text-secondary transition-colors ${
               pathname?.startsWith("/about") ? "text-accent" : ""
             }`}
           >
-            About
+            Home
           </Link>
 
           <Link
@@ -138,7 +66,7 @@ export default function Header() {
               pathname?.startsWith("/order") ? "text-accent" : ""
             }`}
           >
-            Order
+            Rooms
           </Link>
 
           <Link
@@ -147,13 +75,13 @@ export default function Header() {
               pathname === "/gallery" ? "text-accent" : ""
             }`}
           >
-            Gallery
+            Book
           </Link>
 
           <ContactButton>
-            <EnvelopeIcon className="size-6 mt-0.5  " />
+            <EnvelopeIcon className="size-6  "/>
           </ContactButton>
-        </PopoverGroup>
+        </div>
       </nav>
       {/* Mobile */}
       <Dialog
@@ -162,19 +90,8 @@ export default function Header() {
         className="lg:hidden"
       >
         <div className="fixed inset-0 z-50 pointer-events-none" />
-        <DialogPanel className="fixed inset-y-0 right-0 z-150 w-full overflow-y-auto bg-background text-text px-6 py-6 sm:max-w-[20rem] sm:ring-1 sm:ring-gray-900/10">
+        <DialogPanel className="fixed inset-y-0 right-0 z-150 w-full overflow-y-auto bg-background text-text px-6 py-6 sm:max-w-[20rem] ">
           <div className="flex items-center justify-between">
-            <Link href="/" className=" p-1.5" onClick={() => setMobileMenuOpen(false)}>
-              <span className="sr-only">Cioch CLothing</span>
-              <Image
-                alt="Cioch logo"
-                src="/main.jpg"
-                className="h-8 w-auto -ml-2 rounded-sm"
-                height="300"
-                width="300"
-                quality={100}
-              />
-            </Link>
             <button
               type="button"
               onClick={() => setMobileMenuOpen(false)}
@@ -184,78 +101,31 @@ export default function Header() {
             </button>
           </div>
           <div className="mt-6 flow-root">
-            <div className="-my-6 divide-y divide-text-secondary/10">
+            <div className="-my-6 border divide-y divide-text-secondary/10">
               <div className="space-y-2 py-6">
-                <Disclosure as="div" className="-mx-3">
-                  <DisclosureButton
-                    className={`group flex w-full items-center justify-between rounded-lg py-2 pr-3.5 pl-3 text-base/7 font-semibold  hover:backdrop-brightness-150 ${
-                      pathname?.startsWith("/shop") ? "text-accent" : ""
-                    }`}
-                  >
-                    Shop
-                    <ChevronDownIcon
-                      aria-hidden="true"
-                      className="size-5 flex-none group-data-open:rotate-180"
-                    />
-                  </DisclosureButton>
-                  <DisclosurePanel className="mt-2 space-y-2">
-                    {[...categories].map((category) => (
-                      <div key={category.name}>
-                        <DisclosureButton
-                          as="a"
-                          href={category.href}
-                          className="block rounded-lg py-2 pr-3 pl-5 text-sm/7 font-semibold  hover:backdrop-brightness-150"
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          {category.name}
-                        </DisclosureButton>
-                        {category.products?.map((product) => (
-                          <Link
-                            key={product.id}
-                            href={`/shop/${product.category}/${product.id}`}
-                            aria-label={product.description}
-                            className="block font-light hover:backdrop-brightness-150 pl-10 text-text/70"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            {product.name}
-                          </Link>
-                        ))}
-                      </div>
-                    ))}
-                  </DisclosurePanel>
-                </Disclosure>
                 <Link
-                  href="/about/nikwax"
-                  className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 ${
-                    pathname?.startsWith("/about") ? "text-accent" : ""
-                  }`}
+                  href="/"
+                  className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  About
+                  Home
                 </Link>
                 <Link
-                  href="/order/about"
-                  className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 ${
-                    pathname === "/order" ? "text-accent" : ""
-                  }`}
+                  href="/"
+                  className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  Order
+                  Rooms
                 </Link>
                 <Link
-                  href="/gallery"
-                  className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 ${
-                    pathname === "/gallery" ? "text-accent" : ""
-                  }`}
+                  href="/"
+                  className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 `}
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  Gallery
+                  Book
                 </Link>
               </div>
-              <Link 
-                className="absolute bottom-5"
-                href="#"
-                >
+              <Link className="py-6" href="#">
                 <ContactButton>
                   <EnvelopeIcon className="size-6 pb-1 -mb-2.5" />
                   <span className="ml-2 text-sm font-bold">Contact us</span>
