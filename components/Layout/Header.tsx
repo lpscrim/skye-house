@@ -21,9 +21,9 @@ export default function Header() {
     <header className="absolute top-0 left-0 z-200 w-full bg-foreground/30 text-text brightness-120">
       <nav
         aria-label="Global"
-        className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 lg:px-8"
+        className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 md:px-8"
       >
-        <div className="flex lg:hidden z-9999">
+        <div className="flex md:hidden z-9999">
           <button
             type="button"
             onClick={() => mobileMenuToggle()}
@@ -39,25 +39,25 @@ export default function Header() {
         </div>
         {/* Desktop */}
 
-        <div className="hidden text-foreground lg:flex w-full items-center justify-center relative">
+        <div className="hidden text-accent md:flex w-full items-center justify-center relative">
           <div className="gap-x-10 items-center flex">
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-secondary transition-colors`}
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-foreground transition-colors`}
             >
               HOME
             </Link>
 
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-secondary transition-colors `}
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-foreground transition-colors `}
             >
               ROOMS
             </Link>
 
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-secondary transition-colors`}
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-foreground transition-colors`}
             >
               BOOK
             </Link>
@@ -73,7 +73,7 @@ export default function Header() {
       <Dialog
         open={mobileMenuOpen}
         onClose={setMobileMenuOpen}
-        className="lg:hidden"
+        className="md:hidden"
       >
         <div className="fixed inset-y-0 left-0 right-32 z-10" />
         <DialogPanel className="fixed inset-y-0 right-0 z-60 w-full overflow-y-auto text-text px-6 py-6 max-w-32 isolate">
