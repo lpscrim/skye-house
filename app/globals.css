@@ -4,7 +4,7 @@
   --background: #fffefd;
   --foreground: #3f3838;
   --color-background: #fffefd;
-  --color-foreground: #3f3838;
+  --color-foreground: #242121;
   --color-primary: #6C9A8B;
   --color-secondary: #E8998D;
   --color-accent: #EED2CC;
@@ -13,11 +13,14 @@
   --font-mono: var(--font-geist-mono);
   --font-karla: var(--font-karla);
   --font-josefin-sans: var(--font-josefin-sans);
+  --font-anek-devanagari: var(--font-anek-devanagari);
+  --font-roboto: var(--font-roboto);
+  --font-noto-sans: var(--font-noto-sans);
 }
 
 :root {
   --background: #fffefd;
-  --foreground: #3f3838;
+  --foreground: #242121;
   --color-background: #fffefd;
   --color-foreground: #3f3838;
   --color-primary: #6C9A8B;
@@ -28,6 +31,9 @@
   --font-mono: var(--font-geist-mono);
   --font-karla: var(--font-karla);
   --font-josefin-sans: var(--font-josefin-sans);
+  --font-anek-devanagari: var(--font-anek-devanagari);
+  --font-roboto: var(--font-roboto);
+  --font-noto-sans: var(--font-noto-sans);
 }
 
 body {

@@ -18,7 +18,7 @@ export default function Header() {
   };
 
   return (
-    <header className="absolute top-0 left-0 z-200 w-full bg-foreground/50 text-text brightness-120">
+    <header className="absolute top-0 left-0 z-200 w-full bg-foreground/30 text-text brightness-120">
       <nav
         aria-label="Global"
         className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 lg:px-8"
@@ -39,31 +39,34 @@ export default function Header() {
         </div>
         {/* Desktop */}
 
-        <div className="hidden lg:flex lg:gap-x-12 lg:items-center ml-auto">
-          <Link
-            href="/"
-            className={`text-lg/6 font-semibold hover:background transition-colors`}
-          >
-            Home
-          </Link>
+        <div className="hidden text-foreground lg:flex w-full items-center justify-center relative">
+          <div className="gap-x-10 items-center flex">
+            <Link
+              href="/"
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:brightness-150 transition-colors`}
+            >
+              HOME
+            </Link>
 
-          <Link
-            href="/"
-            className={`text-lg/6 font-semibold hover:background transition-colors `}
-          >
-            Rooms
-          </Link>
+            <Link
+              href="/"
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:brightness-150 transition-colors `}
+            >
+              ROOMS
+            </Link>
 
-          <Link
-            href="/"
-            className={`text-lg/6 font-semibold hover:background transition-colors`}
-          >
-            Book
-          </Link>
-
-          <ContactButton>
-            <EnvelopeIcon className="size-6  " />
-          </ContactButton>
+            <Link
+              href="/"
+              className={`text-lg/6 mt-1 font-anek-devanagari hover:brightness-150 transition-colors`}
+            >
+              BOOK
+            </Link>
+          </div>
+          <div className="flex items-center absolute right-0 gap-x-4">
+            <ContactButton className="rounded-md shadow-none hover:shadow-none ">
+              <EnvelopeIcon className="size-6 " />
+            </ContactButton>
+          </div>
         </div>
       </nav>
       {/* Mobile */}
@@ -74,7 +77,6 @@ export default function Header() {
       >
         <div className="fixed inset-y-0 left-0 right-32 z-10" />
         <DialogPanel className="fixed inset-y-0 right-0 z-60 w-full overflow-y-auto text-text px-6 py-6 max-w-32 isolate">
-          
           <div className="flex items-center justify-end">
             <button
               type="button"
@@ -87,7 +89,11 @@ export default function Header() {
           <div className="mt-6 flow-root">
             <div className="-my-6  divide-y ">
               <div className="space-y-2 py-6 flex flex-col items-end">
-                <Button className="slide-in-right" style={{animationDelay: '0ms'}} onClick={() => setMobileMenuOpen(false)}>
+                <Button
+                  className="slide-in-right"
+                  style={{ animationDelay: "0ms" }}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
                   <Link
                     href="/"
                     className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold hover:backdrop-brightness-150`}
@@ -95,7 +101,11 @@ export default function Header() {
                     Home
                   </Link>
                 </Button>
-                <Button className="slide-in-right" style={{animationDelay: '75ms'}} onClick={() => setMobileMenuOpen(false)}>
+                <Button
+                  className="slide-in-right"
+                  style={{ animationDelay: "75ms" }}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
                   <Link
                     href="/"
                     className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
@@ -103,7 +113,11 @@ export default function Header() {
                     Rooms
                   </Link>
                 </Button>
-                <Button className="slide-in-right" style={{animationDelay: '150ms'}} onClick={() => setMobileMenuOpen(false)}>
+                <Button
+                  className="slide-in-right"
+                  style={{ animationDelay: "150ms" }}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
                   <Link
                     href="/"
                     className={`bg-foreground/30 block rounded-sm px-2 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150 `}
@@ -112,7 +126,10 @@ export default function Header() {
                   </Link>
                 </Button>
 
-                <ContactButton className="slide-in-right rounded-sm hover:backdrop-brightness-150" style={{animationDelay: '300ms'}}>
+                <ContactButton
+                  className="slide-in-right rounded-sm hover:backdrop-brightness-150"
+                  style={{ animationDelay: "300ms" }}
+                >
                   <span className="bg-foreground/30 px-2 py-2 text-base/7 font-semibold justify-end ">
                     Contact
                   </span>

@@ -298,14 +298,14 @@ export default function Contact({
     <Dialog open={open} onClose={setOpen} className="relative z-9999">
       <DialogBackdrop
         transition
-        className="fixed inset-0 bg-text-secondary/65 transition-opacity data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in"
+        className="fixed inset-0 bg-background/65 transition-opacity data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in"
       />
 
       <div className="fixed inset-0 z-10 w-lvw overflow-y-auto">
         <div style={{ overflowY: 'auto' }} className="flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0">
           <DialogPanel
             transition
-            className="isolate relative py-30 lg:px-8 transform overflow-hidden rounded-lg bg-text px-8 pt-5 pb-4 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:my-8 sm:w-full sm:max-w-3xl sm:p-6 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
+            className="isolate relative bg-background py-30 lg:px-8 transform overflow-hidden rounded-lg bg-text px-8 pt-5 pb-4 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:my-8 sm:w-full sm:max-w-3xl sm:p-6 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
           >
             <div className="absolute right-10">
               <Button onClick={handleClose}>
@@ -323,8 +323,7 @@ export default function Contact({
                 Please send us an email with any questions you have!
                 <br />
                 Or call us on <u>***</u>
-                <br />
-                All forms sent to <u>****</u>
+   
               </p>
             </div>
 
@@ -393,24 +392,6 @@ export default function Contact({
                   </div>
                 </div>
 
-                <div className="sm:col-span-2">
-                  <label
-                    htmlFor="company"
-                    className="block text-sm/6 font-semibold text-text-secondary"
-                  >
-                    Company
-                  </label>
-                  <div className="mt-2.5">
-                    <input
-                      id="company"
-                      name="company"
-                      type="text"
-                      autoComplete="organization"
-                      disabled={isSubmitting}
-                      className="block w-full rounded-md bg-text px-3.5 py-2 text-base text-text-secondary outline-1 -outline-offset-1 outline-text-secondary/60 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
-                    />
-                  </div>
-                </div>
 
                 <div className="sm:col-span-2">
                   <label
