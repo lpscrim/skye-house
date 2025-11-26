@@ -1,15 +1,35 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+
+
+const notoSans = Noto_Sans_Gothic({
+  variable: "--font-noto-sans",
   subsets: ["latin"],
+  weight: ["400"],
+  display: 'swap',
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const roboto = Roboto({
+  variable: "--font-roboto",
   subsets: ["latin"],
+  weight: ["400", "600"],
+  display: 'swap',
+});
+
+const karla = Karla({
+  variable: "--font-karla",
+  subsets: ["latin"],
+  weight: ["400", "600"],
+  display: 'swap',
+});
+
+const anekDevanagari = Anek_Devanagari({
+  variable: "--font-anek-devanagari",
+  subsets: ["latin"],
+  weight: ["400", "600"],
+  display: 'block',
 });
 
 export const metadata: Metadata = {
@@ -49,7 +69,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
       >
         {children}
       </body>
