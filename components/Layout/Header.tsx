@@ -14,7 +14,6 @@ import {
 import NavIcon from "../ui/NavIcon";
 
 export default function Header() {
-  const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const mobileMenuToggle = () => {
@@ -22,23 +21,17 @@ export default function Header() {
   };
 
   return (
-    <header className="absolute top-0 left-0 z-200 w-lvw bg-foreground/40 text-text brightness-120">
+    <header className="absolute top-0 left-0 z-200 w-full bg-foreground/50 text-text brightness-120">
       <nav
         aria-label="Global"
-        className="mx-auto flex max-w-360 items-center justify-between px-6 py-3 lg:px-8"
+        className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 lg:px-8"
       >
-        <div className="flex lg:flex-1 items-center ">
-          <Link href="/" className="-m-1.5 p-2">
-            <h2 className="mr-3 text-xl/6 font-semibold text-text hover:text-secondary transition-colors">
-              Hillside House
-            </h2>
-          </Link>
-        </div>
-        <div className="flex lg:hidden z-9999">
+
+        <div className="flex lg:hidden z-9999 border">
           <button
             type="button"
             onClick={() => mobileMenuToggle()}
-            className="inline-flex items-center justify-center rounded-md cursor-pointer -mr-5"
+            className="inline-flex items-center rounded-md cursor-pointer -mr-5 pr-5"
           >
             <NavIcon
               open={mobileMenuOpen}
@@ -50,30 +43,24 @@ export default function Header() {
         </div>
         {/* Desktop */}
 
-        <div className="hidden lg:flex lg:gap-x-12 lg:items-center">
+        <div className="hidden lg:flex lg:gap-x-12 lg:items-center ml-auto">
           <Link
-            href="/about/nikwax"
-            className={`text-lg/6 font-semibold hover:text-secondary transition-colors ${
-              pathname?.startsWith("/about") ? "text-accent" : ""
-            }`}
+            href="/"
+            className={`text-lg/6 font-semibold hover:background transition-colors`}
           >
             Home
           </Link>
 
           <Link
-            href="/order/about"
-            className={`text-lg/6 font-semibold hover:text-secondary transition-colors ${
-              pathname?.startsWith("/order") ? "text-accent" : ""
-            }`}
+            href="/"
+            className={`text-lg/6 font-semibold hover:background transition-colors `}
           >
             Rooms
           </Link>
 
           <Link
-            href="/gallery"
-            className={`text-lg/6 font-semibold hover:text-secondary transition-colors${
-              pathname === "/gallery" ? "text-accent" : ""
-            }`}
+            href="/"
+            className={`text-lg/6 font-semibold hover:background transition-colors`}
           >
             Book
           </Link>
@@ -91,11 +78,11 @@ export default function Header() {
       >
         <div className="fixed inset-0 z-50 pointer-events-none" />
         <DialogPanel className="fixed inset-y-0 right-0 z-150 w-full overflow-y-auto bg-background text-text px-6 py-6 sm:max-w-[20rem] ">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-end">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(false)}
-              className=" rounded-md px-5.5 py-5 -mr-3 z-9999 cursor-pointer"
+              className=" rounded-md px-5.5 py-5 -mr-3 z-9999 cursor-pointer border"
             >
               <span className="sr-only">Close menu</span>
             </button>
@@ -103,6 +90,7 @@ export default function Header() {
           <div className="mt-6 flow-root">
             <div className="-my-6 border divide-y divide-text-secondary/10">
               <div className="space-y-2 py-6">
+                
                 <Link
                   href="/"
                   className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:backdrop-brightness-150`}
