@@ -69,11 +69,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
+        className={`overflow-x-hidden ${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
       >
         <Header />
         {children}
       </body>
+      
     </html>
   );
 }

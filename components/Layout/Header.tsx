@@ -21,13 +21,13 @@ export default function Header() {
     <header className="absolute top-0 left-0 z-200 w-full bg-foreground/50 text-text brightness-120">
       <nav
         aria-label="Global"
-        className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 md:px-8"
+        className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-2 sm:px-8"
       >
-        <div className="flex md:hidden z-9999">
+        <div className="flex sm:hidden z-9999">
           <button
             type="button"
             onClick={() => mobileMenuToggle()}
-            className="inline-flex items-center rounded-md cursor-pointer -mr-5 pr-5"
+            className="inline-flex items-center rounded-md cursor-pointer border "
           >
             <NavIcon
               open={mobileMenuOpen}
@@ -39,7 +39,7 @@ export default function Header() {
         </div>
         {/* Desktop */}
 
-        <div className="hidden text-accent md:flex w-full items-center justify-center relative">
+        <div className="hidden text-accent sm:flex w-full items-center justify-center relative">
           <div className="gap-x-10 items-center flex">
             <Link
               href="/"
@@ -73,7 +73,7 @@ export default function Header() {
       <Dialog
         open={mobileMenuOpen}
         onClose={setMobileMenuOpen}
-        className="md:hidden"
+        className="sm:hidden"
       >
         <div className="fixed inset-y-0 left-0 right-32 z-10" />
         <DialogPanel className="fixed inset-y-0 right-0 z-60 w-full overflow-y-auto text-text px-6 py-6 max-w-32 isolate">
@@ -81,7 +81,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(false)}
-              className=" rounded-md px-7.5 py-5 -mr-4.5 -mt-2 z-9999 cursor-pointer"
+              className=" rounded-md px-6 py-5 -mr-2 -mt-4 z-9999 cursor-pointer border"
             >
               <span className="sr-only">Close menu</span>
             </button>
