@@ -1,5 +1,5 @@
 "use client";
-
+import Button from "../ui/Button";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import AnimateText from "../animations/AnimateText";
@@ -84,24 +84,30 @@ export default function Header() {
             </div>
           </div>
           <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex ">
+            <Button>
             <Link
               href="/"
               className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
             >
               HOME
             </Link>
+            </Button>
+            <Button>
             <Link
               href="/"
               className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
             >
               ROOMS
             </Link>
+            </Button>
+            <Button>
             <Link
               href="/"
               className="brightness-150 hover:brightness-180 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
             >
               BOOK
             </Link>
+            </Button>
           </div>
           <div className="flex items-center absolute right-4 sm:right-0 gap-x-4">
             <ContactButton className="rounded-md shadow-none hover:shadow-none ">

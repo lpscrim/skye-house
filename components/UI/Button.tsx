@@ -13,7 +13,7 @@ export default function Button({
 }) {
   return (
     <button
-      className={`flex font-semibold cursor-pointer shadow hover:brightness-115 hover:shadow-lg hover:-translate-y-px active:translate-y-1 active:shadow-md active:scale-98 duration-150 transition-all  overflow-hidden ${className}`}
+      className={`flex font-semibold cursor-pointer shadow hover:brightness-115 hover:shadow-lg hover:-translate-y-px active:translate-y-0.5 active:shadow-md active:scale-98 duration-200 transition-all  overflow-hidden ${className}`}
       onClick={onClick}
       type={type}
       style={style}
