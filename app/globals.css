@@ -2,9 +2,9 @@
 
 @theme {
   --background: #f0e8e0;
-  --foreground: #2e3238;
+  --foreground: #0b121b;
   --color-background: #f0e8e0;
-  --color-foreground: #2e3238;
+  --color-foreground: #0b121b;
   --color-primary: #6C9A8B;
   --color-secondary: #E8998D;
   --color-accent: #EED2CC;
@@ -20,9 +20,9 @@
 
 :root {
   --background: #f0e8e0;
-  --foreground: #2e3238;
+  --foreground: #0b121b;
   --color-background: #f0e8e0;
-  --color-foreground: #2e3238;
+  --color-foreground: #0b121b;
   --color-primary: #6C9A8B;
   --color-secondary: #32726d;
   --color-accent: #e9d7d3;

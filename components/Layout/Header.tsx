@@ -33,21 +33,14 @@ export default function Header() {
         isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
       } left-0 z-200 w-full  text-background transition-all duration-300`}
     > 
-      {/*<div className={`${
-        isFixed ? "py-0" : "py-16"} `}>
-          <h2 id="title" className="text-6xl mx-auto -mb-6 flex w-full items center justify-center ">
-            Hillside House</h2>
-      </div>*/}
-      <Image 
-        src="/BG-Hillside2.png"
-        alt="Hillside House Logo"
-        width={2100}
-        height={350}    
-        className="mx-auto opacity-"
-      />  
+      <div className="w-full bg-foreground/75 py-12 pointer-events-none">
+      <h2 className="text-7xl font-bold text-center text-background font-anek-devanagari">
+        Hillside House
+      </h2>
+      </div>      
       <nav
         aria-label="Global"
-        className="bg-foreground/65 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8"
+        className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8"
       >
         <div className={`hidden z-9999`}>
           <button
