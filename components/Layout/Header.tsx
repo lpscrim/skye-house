@@ -37,7 +37,8 @@ export default function Header() {
         isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
       } left-0 z-200 w-full  text-background transition-all duration-300`}
     >
-      <div className="w-full bg-foreground/75 pt-8 pb-4 pointer-events-none">
+      <div className={`${
+        isFixed ? "hidden" : "show"} w-full bg-foreground/75 pt-8 pb-4 pointer-events-none`}>
         <div
           id="title"
           className=" text-5xl/6 md:text-6xl/8 lg:text-7xl/12 tracking-wider text-center text-background "
@@ -70,7 +71,7 @@ export default function Header() {
 
         <div
           className={`
-        flex text-background w-full items-center justify-center relative`}
+        flex text-accent w-full items-center justify-center relative`}
         >
           <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex ">
             <Link href="/" className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500">
