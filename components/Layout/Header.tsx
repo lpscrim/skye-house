@@ -37,7 +37,7 @@ export default function Header() {
     <header
       className={`${
         isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
-      } left-0 z-200 w-full  text-background transition-all duration-300`}
+      } left-0 z-200 w-lvw  text-background transition-all duration-300`}
     >
       <div
         className={`${
@@ -103,7 +103,7 @@ export default function Header() {
             <Button>
             <Link
               href="/"
-              className="brightness-150 hover:brightness-180 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
+              className="hover:brightness-150 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
             >
               BOOK
             </Link>
