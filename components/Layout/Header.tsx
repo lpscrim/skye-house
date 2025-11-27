@@ -1,13 +1,17 @@
 "use client";
 
-import { useState, useEffect} from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import AnimateText from "../animations/AnimateText";
 import ContactButton from "../contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
-{/*import { Dialog, DialogPanel } from "@headlessui/react";*/}
+{
+  /*import { Dialog, DialogPanel } from "@headlessui/react";*/
+}
 import NavIcon from "../ui/NavIcon";
-{/*import Button from "../ui/Button";*/}
+{
+  /*import Button from "../ui/Button";*/
+}
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -15,7 +19,7 @@ export default function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const heroHeight = window.innerHeight; 
+      const heroHeight = window.innerHeight;
       setIsFixed(window.scrollY >= heroHeight - 52);
     };
 
@@ -32,12 +36,18 @@ export default function Header() {
       className={`${
         isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
       } left-0 z-200 w-full  text-background transition-all duration-300`}
-    > 
-      <div className="w-full bg-foreground/75 py-12 pointer-events-none">
-      <h2 className="text-7xl font-bold text-center text-background font-anek-devanagari">
-        Hillside House
-      </h2>
-      </div>      
+    >
+      <div className="w-full bg-foreground/75 pt-8 pb-4 pointer-events-none">
+        <div
+          id="title"
+          className=" text-5xl/6 md:text-6xl/8 lg:text-7xl/12 tracking-wider text-center text-background "
+        >
+          <AnimateText text="Hillside House" />
+        </div>
+        <div className="text-center mt-4 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/80 italic" >
+          <AnimateText text="Elgol, Isle of Skye" />
+        </div>
+      </div>
       <nav
         aria-label="Global"
         className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8"
@@ -58,33 +68,27 @@ export default function Header() {
         </div>
         {/* Desktop */}
 
-        <div className={`
-        flex text-background w-full items-center justify-center relative`}>
-          <div className="gap-x-10 items-center flex">
-            <Link
-              href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-foreground transition-colors`}
-            >
+        <div
+          className={`
+        flex text-background w-full items-center justify-center relative`}
+        >
+          <div className="font-anek-devanagari  mt-1 text-lg/6 lg:text-xl/6 gap-x-7 items-center flex transistion-all">
+            <Link href="/" className="hover:text-accent rounded-md pt-1 px-2">
               HOME
             </Link>
-
-            <Link
-              href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-foreground transition-colors `}
-            >
+            <Link href="/" className="hover:text-accent rounded-md pt-1 px-2">
               ROOMS
             </Link>
-
             <Link
               href="/"
-              className={`text-lg/6 mt-1 font-anek-devanagari hover:text-foreground transition-colors`}
+              className="hover:text-accent rounded-md pt-1 px-2 animated-border"
             >
               BOOK
             </Link>
           </div>
           <div className="flex items-center absolute right-4 sm:right-0 gap-x-4">
             <ContactButton className="rounded-md shadow-none hover:shadow-none ">
-              <EnvelopeIcon className="size-6 " />
+              <EnvelopeIcon className="size-6 lg:size-7" />
             </ContactButton>
           </div>
         </div>
