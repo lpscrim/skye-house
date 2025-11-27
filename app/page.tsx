@@ -12,9 +12,8 @@ export default function Home() {
           />
         </div>
         <div className="min-h-lvh">
-        <h1 className="text-4xl font-bold text-foreground">Welcome to Hillside House</h1>
+
         <p className="mt-4 text-lg text-foreground">
-          Your cozy retreat in Elgol, Skye, Scotland.
         </p>
         </div>
         <div className="w-lvw h-lvh relative">  

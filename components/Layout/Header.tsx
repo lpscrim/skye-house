@@ -24,6 +24,8 @@ export default function Header() {
     };
 
     window.addEventListener("scroll", handleScroll);
+    handleScroll(); // <-- Add this line to set initial state
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -37,21 +39,24 @@ export default function Header() {
         isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
       } left-0 z-200 w-full  text-background transition-all duration-300`}
     >
-      <div className={`${
-        isFixed ? "hidden" : "show"} w-full bg-foreground/75 pt-8 pb-4 pointer-events-none`}>
+      <div
+        className={`${
+          isFixed ? "hidden" : "block"
+        } w-full bg-foreground/75 pt-10 pb-4 pointer-events-none`}
+      >
         <div
           id="title"
           className=" text-5xl/6 md:text-6xl/8 lg:text-7xl/12 tracking-wider text-center text-background "
         >
           <AnimateText text="Hillside House" />
         </div>
-        <div className="text-center mt-4 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/80 italic" >
+        <div className="text-center mt-4 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/80 italic">
           <AnimateText text="Elgol, Isle of Skye" />
         </div>
       </div>
       <nav
         aria-label="Global"
-        className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8"
+        className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8 max"
       >
         <div className={`hidden z-9999`}>
           <button
@@ -70,14 +75,25 @@ export default function Header() {
         {/* Desktop */}
 
         <div
-          className={`
-        flex text-accent w-full items-center justify-center relative`}
+          className={`flex text-accent w-full items-center justify-center  relative`}
         >
+          <div className={`${
+        isFixed ? "opacity-100" : "opacity-0"} flex items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}>
+            <div className="hidden sm:block mt-1 font-light text-sm md:text-md lg:text-lg text-background font-itc-eras text-center tracking-widest">
+              <AnimateText text="Hillside House" />
+            </div>
+          </div>
           <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex ">
-            <Link href="/" className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500">
+            <Link
+              href="/"
+              className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+            >
               HOME
             </Link>
-            <Link href="/" className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500">
+            <Link
+              href="/"
+              className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+            >
               ROOMS
             </Link>
             <Link
