@@ -298,7 +298,7 @@ export default function Contact({
     <Dialog open={open} onClose={setOpen} className="relative z-9999">
       <DialogBackdrop
         transition
-        className="fixed inset-0 bg-background/65 transition-opacity data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in"
+        className="fixed inset-0 bg-foreground/85 transition-opacity data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in"
       />
 
       <div className="fixed inset-0 z-10 w-lvw overflow-y-auto">
