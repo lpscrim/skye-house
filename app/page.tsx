@@ -3,7 +3,7 @@ export default function Home() {
   return (
     <div className="flex w-lvw font-sans">
       <main className="flex min-h-lvh w-full flex-col items-center justify-between  px-16 ">
-        <div className="w-lvw h-lvh ">  
+        <div className="w-lvw h-lvh relative">  
           <Image
             src="/livingroom_1.avif"
             alt="living room"
