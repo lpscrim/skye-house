@@ -81,7 +81,7 @@ export default function Header() {
             </Link>
             <Link
               href="/"
-              className="hover:text-accent rounded-xs pt-1 px-2 animated-border"
+              className="brightness-150 hover:text-accent rounded-xs pt-1 px-2 animated-border"
             >
               BOOK
             </Link>
