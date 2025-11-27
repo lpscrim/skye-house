@@ -2,9 +2,9 @@
 
 @theme {
   --background: #f0e8e0;
-  --foreground: #3f3838;
+  --foreground: #2e3238;
   --color-background: #f0e8e0;
-  --color-foreground: #242121;
+  --color-foreground: #2e3238;
   --color-primary: #6C9A8B;
   --color-secondary: #E8998D;
   --color-accent: #EED2CC;
@@ -20,9 +20,9 @@
 
 :root {
   --background: #f0e8e0;
-  --foreground: #242121;
+  --foreground: #2e3238;
   --color-background: #f0e8e0;
-  --color-foreground: #3f3838;
+  --color-foreground: #2e3238;
   --color-primary: #6C9A8B;
   --color-secondary: #32726d;
   --color-accent: #e9d7d3;
@@ -49,6 +49,12 @@ body {
 H1, H2, H6 {
   font-family: var(--font-josefin-sans), Helvetica, sans-serif;
   
+}
+
+#title {
+  font-family: var(--font-anek-devanagari), Helvetica, sans-serif;
+  font-style: normal;
+  font-weight: 800;
 }
 
 

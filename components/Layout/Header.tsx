@@ -1,29 +1,55 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect} from "react";
 import Link from "next/link";
+import Image from "next/image";
 import ContactButton from "../contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
-
-import { Dialog, DialogPanel } from "@headlessui/react";
-
+{/*import { Dialog, DialogPanel } from "@headlessui/react";*/}
 import NavIcon from "../ui/NavIcon";
-import Button from "../ui/Button";
+{/*import Button from "../ui/Button";*/}
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isFixed, setIsFixed] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const heroHeight = window.innerHeight; 
+      setIsFixed(window.scrollY >= heroHeight - 52);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const mobileMenuToggle = () => {
     setMobileMenuOpen(!mobileMenuOpen);
   };
 
   return (
-    <header className="absolute top-0 left-0 z-200 w-full bg-foreground/85 text-background ">
+    <header
+      className={`${
+        isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
+      } left-0 z-200 w-full  text-background transition-all duration-300`}
+    > 
+      {/*<div className={`${
+        isFixed ? "py-0" : "py-16"} `}>
+          <h2 id="title" className="text-6xl mx-auto -mb-6 flex w-full items center justify-center ">
+            Hillside House</h2>
+      </div>*/}
+      <Image 
+        src="/BG-Hillside2.png"
+        alt="Hillside House Logo"
+        width={2100}
+        height={350}    
+        className="mx-auto opacity-"
+      />  
       <nav
         aria-label="Global"
-        className="mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8"
+        className="bg-foreground/65 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8"
       >
-        <div className="flex sm:hidden z-9999">
+        <div className={`hidden z-9999`}>
           <button
             type="button"
             onClick={() => mobileMenuToggle()}
@@ -39,7 +65,8 @@ export default function Header() {
         </div>
         {/* Desktop */}
 
-        <div className="hidden text-background sm:flex w-full items-center justify-center relative">
+        <div className={`
+        flex text-background w-full items-center justify-center relative`}>
           <div className="gap-x-10 items-center flex">
             <Link
               href="/"
@@ -62,7 +89,7 @@ export default function Header() {
               BOOK
             </Link>
           </div>
-          <div className="flex items-center absolute right-0 gap-x-4">
+          <div className="flex items-center absolute right-4 sm:right-0 gap-x-4">
             <ContactButton className="rounded-md shadow-none hover:shadow-none ">
               <EnvelopeIcon className="size-6 " />
             </ContactButton>
@@ -70,7 +97,7 @@ export default function Header() {
         </div>
       </nav>
       {/* Mobile */}
-      <Dialog
+      {/*<Dialog
         open={mobileMenuOpen}
         onClose={setMobileMenuOpen}
         className="sm:hidden"
@@ -138,7 +165,7 @@ export default function Header() {
             </div>
           </div>
         </DialogPanel>
-      </Dialog>
+      </Dialog>*/}
     </header>
   );
 }
