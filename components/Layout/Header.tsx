@@ -72,16 +72,16 @@ export default function Header() {
           className={`
         flex text-background w-full items-center justify-center relative`}
         >
-          <div className="font-anek-devanagari  mt-1 text-lg/6 lg:text-xl/6 gap-x-7 items-center flex transistion-all">
-            <Link href="/" className="hover:text-accent rounded-md pt-1 px-2">
+          <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex transistion-all">
+            <Link href="/" className="hover:text-accent rounded-xs pt-1 px-2">
               HOME
             </Link>
-            <Link href="/" className="hover:text-accent rounded-md pt-1 px-2">
+            <Link href="/" className="hover:text-accent rounded-xs pt-1 px-2">
               ROOMS
             </Link>
             <Link
               href="/"
-              className="hover:text-accent rounded-md pt-1 px-2 animated-border"
+              className="hover:text-accent rounded-xs pt-1 px-2 animated-border"
             >
               BOOK
             </Link>

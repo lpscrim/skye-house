@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari } from "next/font/google";
+import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari, Josefin_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 
@@ -28,8 +28,15 @@ const karla = Karla({
 const anekDevanagari = Anek_Devanagari({
   variable: "--font-anek-devanagari",
   subsets: ["latin"],
-  weight: ["400", "600"],
+  weight: ["200", "400", "600"],
   display: 'block',
+});
+
+const josefinSans = Josefin_Sans({
+  variable: "--font-josefin-sans",
+  subsets: ["latin"],
+  weight: ["400", "600"],
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
@@ -69,7 +76,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`overflow-x-hidden ${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
+        className={`overflow-x-hidden ${josefinSans.variable} ${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
       >
         <Header />
         {children}
