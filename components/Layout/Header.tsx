@@ -96,7 +96,7 @@ export default function Header() {
                 >
                   <Link
                     href="/"
-                    className={`bg-foreground/85 block rounded-sm px-2 py-2 text-base/7 font-semibold hover:bg-foreground/90 hover:backdrop-brightness-150 transition-all`}
+                    className={`bg-foreground/85 rounded-sm px-2 py-2 min-w-20 text-base/7 font-semibold hover:bg-foreground hover:backdrop-brightness-150 transition-all`}
                   >
                     Home
                   </Link>
@@ -108,7 +108,7 @@ export default function Header() {
                 >
                   <Link
                     href="/"
-                    className={`bg-foreground/85 block rounded-sm px-2 py-2 text-base/7 hover:bg-foreground/90 font-semibold  hover:backdrop-brightness-150 transition-all`}
+                    className={`bg-foreground/85 rounded-sm px-2 py-2 min-w-20 text-base/7 hover:bg-foreground font-semibold  hover:backdrop-brightness-150 transition-all`}
                   >
                     Rooms
                   </Link>
@@ -120,7 +120,7 @@ export default function Header() {
                 >
                   <Link
                     href="/"
-                    className={`bg-foreground/85 block rounded-sm px-2 py-2 text-base/7 hover:bg-foreground/90 font-semibold  hover:backdrop-brightness-150 transition-all`}
+                    className={`bg-foreground/85 rounded-sm px-2 py-2 min-w-20 text-base/7 hover:bg-foreground font-semibold  hover:backdrop-brightness-150 transition-all`}
                   >
                     Book
                   </Link>
@@ -130,7 +130,7 @@ export default function Header() {
                   className="slide-in-right rounded-sm "
                   style={{ animationDelay: "300ms" }}
                 >
-                  <span className="bg-foreground/85 px-2 py-2 text-base/7 hover:bg-foreground/90 hover:backdrop-brightness-150 font-semibold justify-end transition-all">
+                  <span className="bg-foreground/85 px-2 py-2 min-w-20 text-base/7 hover:bg-foreground hover:backdrop-brightness-150 font-semibold justify-end transition-all">
                     Contact
                   </span>
                 </ContactButton>
