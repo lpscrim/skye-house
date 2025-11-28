@@ -118,7 +118,7 @@ export default function About() {
       </div>
       <div className="py-12 md:py-16 space-y-4">
         <div className="grid grid-cols-1 gap-4 xl:grid-cols-2 md:items-start md:justify-between">
-          <div className="max-w-4xl mx-2 sm:mx-auto bg-foreground text-background rounded-md mb-12 md:mb-16">
+          <div className="max-w-4xl mx-2 sm:mx-auto bg-foreground text-background rounded-md mb-12 sm: h-full">
             <h2 className=" text-lg pt-11 pb-6 px-6 sm:px-14 font-semibold tracking-wide">
               LOCATION
             </h2>
