@@ -179,9 +179,9 @@ export default function About() {
         <Button>
           <Link
             href="/"
-            className="text-accent bg-foreground rounded-lg px-4 py-2 transistion-all duration-500"
+            className="text-accent bg-foreground rounded-sm px-4 py-2 transistion-all duration-500"
           >
-            BOOK HERE
+            VIEW CALENDAR
           </Link>
         </Button>
         </div>
