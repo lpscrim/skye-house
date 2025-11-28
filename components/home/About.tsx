@@ -60,7 +60,7 @@ export default function About() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className="bg-secondary/30 relative aspect-video sm:aspect-3/4 overflow-hidden rounded-sm">
+          <div className="hidden sm:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
               alt=""
@@ -73,7 +73,7 @@ export default function About() {
       </div>
       <div className="space-y-4">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className=" bg-secondary/30 relative aspect-video sm:aspect-3/4 overflow-hidden rounded-sm">
+          <div className=" hidden sm:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
               alt=""
@@ -104,7 +104,7 @@ export default function About() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className="bg-secondary/30 relative aspect-video sm:aspect-3/4 overflow-hidden rounded-sm">
+          <div className=" bg-secondary/30 relative aspect-video sm:aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
               alt=""
@@ -117,7 +117,7 @@ export default function About() {
       </div>
       <div className="py-12 md:py-16 space-y-4">
         <div className="grid grid-cols-1 gap-4 xl:grid-cols-2 md:items-start md:justify-between">
-          <div className="max-w-4xl mx-auto bg-foreground text-background rounded-sm mb-12 md:mb-16">
+          <div className="max-w-4xl mx-auto bg-foreground text-background rounded-md mb-12 md:mb-16">
             <h2 className=" text-lg pt-11 pb-6 px-6 sm:px-14 font-semibold tracking-wide">
               LOCATION
             </h2>
@@ -161,8 +161,8 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-3xl mx-auto py-12 md:py-16 ">
-          <h2 className="text-foreground text-lg py-6 px-2 font-semibold tracking-wide">
+        <div className="max-w-4xl sm:mx-auto border px-4 pt-6 pb-2 mx-6 rounded-md mb-12 md:mb-16 my-12 md:my-16 space-y-4">
+          <h2 className="text-foreground text-lg py-4 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
           <p className="text-foreground text-lg font-medium leading-relaxed px-6 pb-12 md:pb-16">
