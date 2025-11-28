@@ -309,7 +309,7 @@ export default function Contact({
           >
             <div className="absolute right-10">
               <Button onClick={handleClose}>
-                <p className="rounded-md py-1 px-3 bg-text-secondary/30 hover:bg-text-secondary/30 text-text-secondary hover:text-secondary cursor-pointer transition-all">
+                <p className="rounded-md py-1 px-3 bg-secondary/80 hover:bg-text-secondary/30 text-background cursor-pointer transition-all">
                   X
                 </p>
               </Button>
@@ -474,17 +474,17 @@ export default function Contact({
               </div>
 
               <div className="mt-10 items-center">
-                <button
+                <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className={`w-50 rounded-md bg-secondary px-3.5 py-2.5 text-center text-sm font-semibold text-text shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent cursor-pointer transition-all ${
+                  className={`w-50 rounded-md bg-secondary px-3.5 py-2.5 text-center justify-center text-sm font-semibold text-background ${
                     isSubmitting
                       ? "opacity-50 cursor-not-allowed"
                       : "hover:brightness-110"
                   }`}
                 >
                   {isSubmitting ? "Sending..." : "Send"}
-                </button>
+                </Button>
               </div>
             </form>
           </DialogPanel>

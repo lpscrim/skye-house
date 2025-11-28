@@ -36,7 +36,7 @@ export default function Header() {
   return (
     <header
       className={`${
-        isFixed ? "fixed top-0 bg-foreground/90" : "absolute bottom-0 "
+        isFixed ? "fixed top-0 bg-foreground/80" : "absolute bottom-0 "
       } left-0 z-200 w-lvw  text-background transition-all duration-300`}
     >
       <div
@@ -50,13 +50,13 @@ export default function Header() {
         >
           <AnimateText text="Hillside House" />
         </div>
-        <div className="text-center mt-4 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/80 italic">
+        <div className="text-center mt-3 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/70 italic">
           <AnimateText text="Elgol, Isle of Skye" />
         </div>
       </div>
       <nav
         aria-label="Global"
-        className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-3 sm:px-8 max"
+        className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-4 sm:px-8 max"
       >
         <div className={`hidden z-9999`}>
           <button
@@ -77,36 +77,39 @@ export default function Header() {
         <div
           className={`flex text-accent w-full items-center justify-center  relative`}
         >
-          <div className={`${
-        isFixed ? "opacity-100" : "opacity-0"} flex items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}>
+          <div
+            className={`${
+              isFixed ? "opacity-100" : "opacity-0"
+            } flex items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}
+          >
             <div className="hidden sm:block mt-1 font-light text-sm md:text-md lg:text-lg text-background font-itc-eras text-center tracking-widest">
               <AnimateText text="Hillside House" />
             </div>
           </div>
           <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex ">
             <Button>
-            <Link
-              href="/"
-              className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
-            >
-              HOME
-            </Link>
+              <Link
+                href="/"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+              >
+                HOME
+              </Link>
             </Button>
             <Button>
-            <Link
-              href="/"
-              className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
-            >
-              ROOMS
-            </Link>
+              <Link
+                href="/"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+              >
+                ROOMS
+              </Link>
             </Button>
             <Button>
-            <Link
-              href="/"
-              className="hover:brightness-150 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
-            >
-              BOOK
-            </Link>
+              <Link
+                href="/"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
+              >
+                BOOK
+              </Link>
             </Button>
           </div>
           <div className="flex items-center absolute right-4 sm:right-0 gap-x-4">
