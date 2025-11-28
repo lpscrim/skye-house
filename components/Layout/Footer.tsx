@@ -4,11 +4,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto flex flex-col gap-6 items-center">
         <div className="flex flex-col sm:flex-row gap-2 sm:gap-8 items-center">
           <a href="mailto:*******@*****.***" className="hover:underline transition">
-            <span className="font-semibold">Email:</span> *******@*****.***
+            <span className="font-semibold text-xs sm:text-sm">Email:</span> *******@*****.***
           </a>
           <span className="hidden sm:inline-block text-accent/40">|</span>
           <a href="tel:********" className="hover:underline transition">
-            <span className="font-semibold">Phone:</span> ********
+            <span className="font-semibold text-xs sm:text-sm">Phone:</span> ********
           </a>
         </div>
         <div className="w-full border-t border-accent/20 pt-4 flex flex-col sm:flex-row justify-between items-center gap-2">
