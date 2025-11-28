@@ -117,11 +117,11 @@ export default function About() {
       </div>
       <div className="py-12 md:py-16 space-y-4">
         <div className="grid grid-cols-1 gap-4 xl:grid-cols-2 md:items-start md:justify-between">
-          <div className="max-w-3xl mx-auto px-6">
-            <h2 className="text-foreground text-lg py-6  font-semibold tracking-wide">
+          <div className="max-w-3xl mx-auto ">
+            <h2 className="text-foreground text-lg py-6 px-2 font-semibold tracking-wide">
               LOCATION
             </h2>
-            <p className="text-foreground text-lg font-medium leading-relaxed pb-12 md:pb-16">
+            <p className="text-foreground text-lg font-medium leading-relaxed px-6 pb-12 md:pb-16">
               Skye House emerges from a deep exploration of harmony between
               architecture and landscape. Through careful design and sustainable
               materials, it captures the essence of modern living while honoring
@@ -160,6 +160,20 @@ export default function About() {
               <div className="bg-background/5 absolute inset-0"></div>
             </div>
           </div>
+        </div>
+        <div className="max-w-3xl mx-auto py-12 md:py-16 ">
+          <h2 className="text-foreground text-lg py-6 px-2 font-semibold tracking-wide">
+            BOOKING
+          </h2>
+          <p className="text-foreground text-lg font-medium leading-relaxed px-6 pb-12 md:pb-16">
+            Booking Hillside House is quick and easy with our
+            online booking calendar. Simply select your arrival day followed by
+            the number of nights you wish to stay to be directed to our online
+            booking form. Hillside House is available to rent throughout the year
+            and we look forward to welcoming you in the near future. If you have
+            any questions or wish to discuss booking Hillside House
+            please contact us via email or on ***. 
+          </p>
         </div>
       </div>
     </section>
