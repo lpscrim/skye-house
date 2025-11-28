@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
+import Button from "../ui/Button";
 
 export default function About() {
   return (
-    <section id="about" className="container mx-auto space-y-4 px-2 py-12 ">
+    <section id="about" className="container mx-auto space-y-4 px-2 pt-12">
       <div className="pb-8 md:pb-12">
         <div className="flex flex-col gap-y-12 items-center mx-auto lg:flex-row lg:items-start lg:justify-between py-8">
           <div className="flex-1 px-6 ">
@@ -51,7 +52,7 @@ export default function About() {
 
       <div className="space-y-4">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className="md:col-span-2 bg-secondary/30 relative aspect-video sm:auto overflow-hidden rounded-sm">
+          <div className="md:col-span-2 bg-secondary/30 relative aspect-video sm:aspect-auto overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
               alt=""
@@ -82,7 +83,7 @@ export default function About() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className="md:col-span-2 bg-secondary/30 relative aspect-video sm:auto overflow-hidden rounded-sm">
+          <div className="md:col-span-2 bg-secondary/30 relative aspect-video sm:aspect-auto overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
               alt=""
@@ -95,7 +96,7 @@ export default function About() {
       </div>
       <div className="space-y-4">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className="md:col-span-2 bg-secondary/30 aspect-video sm:auto relative overflow-hidden rounded-sm">
+          <div className="md:col-span-2 bg-secondary/30 aspect-video sm:aspect-auto relative overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
               alt=""
@@ -161,20 +162,31 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-4xl sm:mx-auto border px-4 py-10 mx-6 rounded-md mb-12 md:mb-16 my-16 md:my-16 space-y-4">
+        <div className="max-w-4xl sm:mx-auto border px-4 py-10 mx-6 rounded-md mt-16 md:mt-16 space-y-4">
           <h2 className="text-foreground text-lg pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
-          <p className="text-foreground text-lg font-medium leading-relaxed px-6 md:pb-16">
-            Booking Hillside House is quick and easy with our
-            online booking calendar. Simply select your arrival day followed by
-            the number of nights you wish to stay to be directed to our online
-            booking form. Hillside House is available to rent throughout the year
-            and we look forward to welcoming you in the near future. If you have
-            any questions or wish to discuss booking Hillside House
-            please contact us via email or on ***. 
+          <p className="text-foreground text-lg font-medium leading-relaxed px-6 ">
+            Booking Hillside House is quick and easy with our online booking
+            calendar. Simply select your arrival day followed by the number of
+            nights you wish to stay to be directed to our online booking form.
+            Hillside House is available to rent throughout the year and we look
+            forward to welcoming you in the near future. If you have any
+            questions or wish to discuss booking Hillside House please contact
+            us via email or on ***.
           </p>
+          <div className="w-full flex mx-auto mt-6 justify-center">
+        <Button>
+          <Link
+            href="/"
+            className="text-accent bg-foreground rounded-lg px-4 py-2 transistion-all duration-500"
+          >
+            BOOK HERE
+          </Link>
+        </Button>
         </div>
+        </div>
+        
       </div>
     </section>
   );
