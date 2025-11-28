@@ -161,11 +161,11 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-4xl sm:mx-auto border px-4 pt-6 pb-2 mx-6 rounded-md mb-12 md:mb-16 my-16 md:my-16 space-y-4">
-          <h2 className="text-foreground text-lg py-4 px-4 font-semibold tracking-wide">
+        <div className="max-w-4xl sm:mx-auto border px-4 py-10 mx-6 rounded-md mb-12 md:mb-16 my-16 md:my-16 space-y-4">
+          <h2 className="text-foreground text-lg pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
-          <p className="text-foreground text-lg font-medium leading-relaxed px-6 pb-12 md:pb-16">
+          <p className="text-foreground text-lg font-medium leading-relaxed px-6 md:pb-16">
             Booking Hillside House is quick and easy with our
             online booking calendar. Simply select your arrival day followed by
             the number of nights you wish to stay to be directed to our online
