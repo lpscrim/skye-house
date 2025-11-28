@@ -52,7 +52,7 @@ export default function About() {
 
       <div className="space-y-4">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className="md:col-span-2 bg-secondary/30 relative aspect-video sm:aspect-auto overflow-hidden rounded-sm">
+          <div className="md:col-span-2 bg-secondary/30 relative aspect-video md:aspect-auto overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
               alt=""
@@ -61,7 +61,7 @@ export default function About() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className="hidden sm:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
+          <div className="hidden md:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
               alt=""
@@ -74,7 +74,7 @@ export default function About() {
       </div>
       <div className="space-y-4">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className=" hidden sm:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
+          <div className=" hidden md:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
               alt=""
@@ -83,7 +83,7 @@ export default function About() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className="md:col-span-2 bg-secondary/30 relative aspect-video sm:aspect-auto overflow-hidden rounded-sm">
+          <div className="md:col-span-2 bg-secondary/30 relative aspect-video md:aspect-auto overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
               alt=""
@@ -96,7 +96,7 @@ export default function About() {
       </div>
       <div className="space-y-4">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <div className="md:col-span-2 bg-secondary/30 aspect-video sm:aspect-auto relative overflow-hidden rounded-sm">
+          <div className="md:col-span-2 bg-secondary/30 aspect-video md:aspect-auto relative overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
               alt=""
@@ -105,7 +105,7 @@ export default function About() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className=" bg-secondary/30 relative aspect-video sm:aspect-3/4 overflow-hidden rounded-sm">
+          <div className="hidden md:flex bg-secondary/30 relative aspect-video md:aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
               alt=""
@@ -116,9 +116,9 @@ export default function About() {
           </div>
         </div>
       </div>
-      <div className="py-12 md:py-16 space-y-4">
+      <div className="py-0 xl:py-16 space-y-4">
         <div className="grid grid-cols-1 gap-4 xl:grid-cols-2 md:items-start md:justify-between">
-          <div className="max-w-4xl mx-2 sm:mx-auto bg-foreground text-background rounded-md mb-12 sm: h-full">
+          <div className="max-w-4xl mx-2 sm:mx-auto bg-foreground text-background rounded-md mb-8 md:mb-12 h-full ">
             <h2 className=" text-lg pt-11 pb-6 px-6 sm:px-14 font-semibold tracking-wide">
               LOCATION
             </h2>
@@ -131,7 +131,7 @@ export default function About() {
               nature.
             </p>
           </div>
-          <div className="w-full bg-secondary/30 relative justify-center mx-auto aspect-video overflow-hidden rounded-sm">
+          <div className="w-full bg-secondary/30 relative justify-center mx-auto aspect-video overflow-hidden rounded-sm h-full">
             <Image
               src="/window2.svg"
               alt=""

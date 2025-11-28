@@ -7,7 +7,7 @@ export default function Footer() {
             <span className="font-semibold text-xs sm:text-sm">Email:</span> *******@*****.***
           </a>
           <span className="hidden sm:inline-block text-accent/40">|</span>
-          <a href="tel:********" className="hover:underline transition">
+          <a href="tel:*******" className="hover:underline transition">
             <span className="font-semibold text-xs sm:text-sm">Phone:</span> ********
           </a>
         </div>
@@ -16,7 +16,7 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Hillside House. All rights reserved.
           </p>
           <p className="text-xs sm:text-sm">
-            Site by: <a href="#" className="hover:underline text-accent">Your Name</a>
+            Site by: <a href="#" className="hover:underline text-accent">Lewis Scrimgeour</a>
           </p>
         </div>
       </div>
