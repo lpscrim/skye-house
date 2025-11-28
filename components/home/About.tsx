@@ -161,7 +161,7 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-4xl sm:mx-auto border px-4 pt-6 pb-2 mx-6 rounded-md mb-12 md:mb-16 my-12 md:my-16 space-y-4">
+        <div className="max-w-4xl sm:mx-auto border px-4 pt-6 pb-2 mx-6 rounded-md mb-12 md:mb-16 my-16 md:my-16 space-y-4">
           <h2 className="text-foreground text-lg py-4 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
