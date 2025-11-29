@@ -8,7 +8,7 @@ import Image from "next/image";
             src="/livingroom_1.avif"
             alt="living room"
             fill
-            className=" object-cover brightness-120"
+            className=" object-cover brightness-115"
           />
         </div>
         </section>

@@ -243,7 +243,7 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The second bedroom is a good sized twin bedroom with two full size
-              single beds. The bedroom also has a TV, a free-standing wardrobe
+              single beds. The bedroom also has a bedside cabinates, a free-standing wardrobe
               and is located next door to the family bathroom.
             </p>
           </div>
@@ -291,8 +291,8 @@ export default function Rooms() {
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <p className="px-4 text-lg xl:text-xl text-foreground">
-            The family bathroom is large and spacious, featuring a bath with
-            shower overhead, a wash-basin and a WC.
+            The family bathroom is bright and well supplied, featuring a bath with
+            shower overhead and a wash-basin.
           </p>
         </div>
         <div className="w-full relative aspect-video">
@@ -350,14 +350,17 @@ export default function Rooms() {
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
-            The enclosed courtyard at The Shippon is a hidden gem. Accessed
-            either via the car parking area or the kitchen, the paved courtyard
-            is wonderfully private and comes with its own outside lighting.
+            The property is located in Elgol, a picturesque village on the
+            Isle of Skye. Elgol is known for its stunning views of the Cuillin
+            mountain range and its proximity to some of Skye`s most beautiful
+            beaches and hiking trails.
           </p>
           <p className="px-4 text-lg xl:text-xl text-foreground">
-            The hot tub is located under its own roof meaning it can be used in
-            all weathers, there is also a comfy armchair for relaxing and a
-            table seating four for alfresco dinners or summer evening BBQs.
+            There are many walks to explore and boat trips available from the
+            harbour, including trips to the nearby Loch Coruisk and the
+            surrounding islands. Elgol also has a few local amenities,
+            including a pub and a café, making it a convenient base for
+            exploring the Isle of Skye.
           </p>
         </div>
         <div className="flex flex-col lg:flex-row gap-4">
@@ -387,7 +390,7 @@ export default function Rooms() {
           Features &amp; Facilities
         </h2>
         <div className="w-16 h-1 bg-accent mb-6 rounded" />
-        <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-background list-disc list-inside">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-background list-disc list-inside px-6">
           <li>Sleeps six</li>
           <li>Three bedrooms</li>
           <li>Dog friendly</li>

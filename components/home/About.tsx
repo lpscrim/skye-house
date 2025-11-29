@@ -76,7 +76,7 @@ export default function About() {
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           <div className=" hidden md:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
-              src="/window2.svg"
+              src="/hall_1.avif"
               alt=""
               fill
               className="h-full w-full object-cover"
@@ -85,7 +85,7 @@ export default function About() {
           </div>
           <div className="md:col-span-2 bg-secondary/30 relative aspect-video md:aspect-auto overflow-hidden rounded-sm">
             <Image
-              src="/window.webp"
+              src="/bedroom2_1.avif"
               alt=""
               fill
               className="h-full w-full object-cover"
@@ -98,7 +98,7 @@ export default function About() {
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           <div className="md:col-span-2 bg-secondary/30 aspect-video md:aspect-auto relative overflow-hidden rounded-sm">
             <Image
-              src="/window2.svg"
+              src="/dining_4.avif"
               alt=""
               fill
               className="h-full w-full object-cover"
@@ -107,7 +107,7 @@ export default function About() {
           </div>
           <div className="hidden md:flex bg-secondary/30 relative aspect-video md:aspect-3/4 overflow-hidden rounded-sm">
             <Image
-              src="/window.webp"
+              src="/bedroom1_4.avif"
               alt=""
               fill
               className="h-full w-full object-cover"
@@ -133,7 +133,7 @@ export default function About() {
           </div>
           <div className="w-full bg-secondary/30 relative justify-center mx-auto aspect-video overflow-hidden rounded-sm h-full">
             <Image
-              src="/window2.svg"
+              src="/skye_1.avif"
               alt=""
               fill
               className="h-full w-full object-cover"
@@ -144,7 +144,7 @@ export default function About() {
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
               <Image
-                src="/window2.svg"
+                src="/exterior1.svg"
                 alt=""
                 fill
                 className="h-full w-full object-cover"
@@ -153,7 +153,7 @@ export default function About() {
             </div>
             <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
               <Image
-                src="/window.webp"
+                src="/coo.jpg"
                 alt=""
                 fill
                 className="h-full w-full object-cover"
