@@ -150,8 +150,8 @@ export default function Rooms() {
       </div>
 
       <div className="space-y-4">
-        <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
-          <div className="px-4">
+        <div className="flex flex-col gap-y-8 lg:items-start lg:justify-between">
+          <div className="px-4 w-full">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Twin bedroom
             </h2>
@@ -199,9 +199,9 @@ export default function Rooms() {
 
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div className="px-4">
-          <h2 className="text-2xl font-semibold text-foreground mb-2">Bathroom</h2>
+          <h2 className="text-2xl font-semibold text-foreground mb-2 md:text-4xl lg:text-5xl">Bathroom</h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
-          <p className="px-4 text-foreground">
+          <p className="px-4 text-lg xl:text-xl text-foreground">
             The family bathroom is large and spacious, featuring a bath with shower overhead, a wash-basin and a WC.
           </p>
         </div>
@@ -212,20 +212,20 @@ export default function Rooms() {
 
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div className="px-4">
-          <h2 className="text-2xl font-semibold text-foreground mb-2">Outside</h2>
+          <h2 className="text-2xl font-semibold text-foreground mb-2 md:text-4xl lg:text-5xl">Outside</h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
-          <p className="px-4 text-foreground mb-2">
+          <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
             The enclosed courtyard at The Shippon is a hidden gem. Accessed either via the car parking area or the kitchen, the paved courtyard is wonderfully private and comes with its own outside lighting.
           </p>
-          <p className="px-4 text-foreground">
+          <p className="px-4 text-lg xl:text-xl text-foreground">
             The hot tub is located under its own roof meaning it can be used in all weathers, there is also a comfy armchair for relaxing and a table seating four for alfresco dinners or summer evening BBQs.
           </p>
         </div>
         <div className="flex flex-col lg:flex-row gap-4">
-           <div className="relative w-full aspect-video">
+           <div className="relative w-full lg:aspect-square aspect-video">
           <Image src="/livingroom_1.svg" alt="" fill className="rounded-sm object-cover" />
           </div> 
-            <div className="relative w-full aspect-video">
+            <div className="relative w-full lg:aspect-square aspect-video">
           <Image src="/livingroom_1.svg" alt="" fill className="rounded-sm object-cover" />
           </div> 
         </div>
