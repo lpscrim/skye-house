@@ -40,11 +40,11 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_2.avif"
-                alt=""
+                alt="Living room"
                 fill
                 className="object-cover"
               />
-              <div className="bg-background/5 absolute inset-0 " />
+              <div className="bg-background/0 absolute inset-0 " />
             </div>
           </div>
         </div>
@@ -52,22 +52,22 @@ export default function Rooms() {
           <div className="relative md:col-span-2 aspect-video bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/livingroom_3.avif"
-              alt=""
+              alt="Living room"
               fill
               className="object-cover"
               sizes="100vw"
             />
-            <div className="bg-background/5 absolute inset-0 " />
+            <div className="bg-background/0 absolute inset-0 " />
           </div>
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/window.webp"
-              alt=""
+              alt="Window"
               fill
               className="object-cover"
               sizes="100vw"
             />
-            <div className="bg-background/5 absolute inset-0 " />
+            <div className="bg-background/15 absolute inset-0 " />
           </div>
         </div>
       </div>
@@ -95,7 +95,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/kitchen_1.avif"
-                alt=""
+                alt="Kitchen"
                 fill
                 className="object-cover"
               />
@@ -107,7 +107,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/kitchen_2.avif"
-              alt=""
+              alt="Kitchen"
               fill
               className="object-cover"
               sizes="100vw"
@@ -117,7 +117,7 @@ export default function Rooms() {
           <div className="relative md:col-span-2 aspect-video bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/kitchen_3.avif"
-              alt=""
+              alt="Kitchen"
               fill
               className="object-cover"
               sizes="100vw"
@@ -136,7 +136,7 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
               With views of the courtyard the Master Bedroom is the perfect
-              place to get a good night's sleep. The large king-size bed is
+              place to get a good night`s sleep. The large king-size bed is
               central to the bedroom, which also has a fitted wardrobe, a
               wall-mounted TV and a dressing table.
             </p>
@@ -149,7 +149,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom1_4.avif"
-                alt=""
+                alt="Master bedroom"
                 fill
                 className="object-cover"
               />
@@ -161,7 +161,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom1_3.avif"
-              alt=""
+              alt="Master bedroom"
               fill
               className="object-cover"
               sizes="100vw"
@@ -171,7 +171,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom1_2.avif"
-              alt=""
+              alt="Master bedroom"
               fill
               className="object-cover"
               sizes="100vw"
@@ -189,7 +189,7 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
               With views of the courtyard the Master Bedroom is the perfect
-              place to get a good night's sleep. The large king-size bed is
+              place to get a good night`s sleep. The large king-size bed is
               central to the bedroom, which also has a fitted wardrobe, a
               wall-mounted TV and a dressing table.
             </p>
@@ -202,7 +202,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom2_4.avif"
-                alt=""
+                alt="Double bedroom"
                 fill
                 className="object-cover"
               />
@@ -214,7 +214,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom2_1.avif"
-              alt=""
+              alt="Double bedroom"
               fill
               className="object-cover"
               sizes="100vw"
@@ -224,7 +224,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom2_2.avif"
-              alt=""
+              alt="Double bedroom"
               fill
               className="object-cover"
               sizes="100vw"
@@ -251,7 +251,7 @@ export default function Rooms() {
             <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom3_3.avif"
-                alt=""
+                alt="Twin bedroom"
                 fill
                 className="object-cover"
                 sizes="(min-width: 1024px) 500px, 100vw"
@@ -264,7 +264,7 @@ export default function Rooms() {
           <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom3_2.avif"
-              alt=""
+              alt="Twin bedroom"
               fill
               className="object-cover"
               sizes="100vw"
@@ -274,7 +274,7 @@ export default function Rooms() {
           <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom3_4.avif"
-              alt=""
+              alt="Twin bedroom"
               fill
               className="object-cover"
               sizes="100vw"
@@ -298,11 +298,12 @@ export default function Rooms() {
         <div className="w-full relative aspect-video">
           <Image
             src="/bathroom_3.avif"
-            alt=""
+            alt="Bathroom"
             fill
             sizes="(min-width: 1024px) 500px, 100vw"
             className="rounded-sm object-cover"
           />
+          
         </div>
       </div>
 
@@ -363,18 +364,20 @@ export default function Rooms() {
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
               src="/skye_1.avif"
-              alt=""
+              alt="Elgol harbour"
               fill
               className="rounded-sm object-cover"
             />
+            <div className="bg-background/5 absolute inset-0"></div>
           </div>
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
               src="/skye_3.avif"
-              alt=""
+              alt="skye landscape"
               fill
               className="rounded-sm object-cover"
             />
+            <div className="bg-background/5 absolute inset-0"></div>
           </div>
         </div>
       </div>
