@@ -1,13 +1,9 @@
-// ...place in components/home/RoomsFeatures.tsx
-
 import Image from "next/image";
 
-export default function RoomsFeatures() {
+export default function Rooms() {
   return (
     <section id="rooms" className="container mx-auto space-y-16 px-2 pt-12">
-      {/* Section: Living Room (text left, image right, then two full-width images below) */}
       <div className="space-y-4">
-        {/* Top row: text + main image */}
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
@@ -30,7 +26,6 @@ export default function RoomsFeatures() {
             </div>
           </div>
         </div>
-        {/* Bottom row: two full-width images */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="relative md:col-span-2 aspect-video bg-secondary/30 rounded-sm overflow-hidden">
             <Image
@@ -55,9 +50,7 @@ export default function RoomsFeatures() {
         </div>
       </div>
 
-      {/* Section: Kitchen (image left, text right, then two full-width images below) */}
       <div className="space-y-4">
-        {/* Top row: main image + text (reverse order) */}
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
           <div className=" px-4 py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
@@ -82,7 +75,6 @@ export default function RoomsFeatures() {
             </div>
           </div>
         </div>
-        {/* Bottom row: two full-width images */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
@@ -107,9 +99,7 @@ export default function RoomsFeatures() {
         </div>
       </div>
 
-      {/* Section: Master Bedroom (text left, image right, then two full-width images below) */}
       <div className="space-y-4">
-        {/* Top row: text + main image */}
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
@@ -135,7 +125,6 @@ export default function RoomsFeatures() {
             </div>
           </div>
         </div>
-        {/* Bottom row: two full-width images */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
@@ -160,9 +149,7 @@ export default function RoomsFeatures() {
         </div>
       </div>
 
-      {/* Section: Twin Bedroom (image left, text right, then two full-width images below) */}
       <div className="space-y-4">
-        {/* Top row: main image + text (reverse order) */}
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
           <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
@@ -186,7 +173,6 @@ export default function RoomsFeatures() {
             </div>
           </div>
         </div>
-        {/* Bottom row: two full-width images */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
             <Image
@@ -211,7 +197,6 @@ export default function RoomsFeatures() {
         </div>
       </div>
 
-      {/* Bathroom */}
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div className="px-4">
           <h2 className="text-2xl font-semibold text-foreground mb-2">Bathroom</h2>
@@ -225,7 +210,6 @@ export default function RoomsFeatures() {
         </div>
       </div>
 
-      {/* Outside */}
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div className="px-4">
           <h2 className="text-2xl font-semibold text-foreground mb-2">Outside</h2>
@@ -247,7 +231,6 @@ export default function RoomsFeatures() {
         </div>
       </div>
 
-      {/* Features List */}
       <div className="bg-foreground/90 rounded-sm py-10 px-6 mt-12">
         <h2 className="text-2xl font-semibold text-background mb-4">Features &amp; Facilities</h2>
         <div className="w-16 h-1 bg-accent mb-6 rounded" />
