@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "./font/itc-eras-ultra-webfont/style.css";
+@import "../public/font/itc-eras-ultra-webfont/style.css";
 
 
 @theme {
