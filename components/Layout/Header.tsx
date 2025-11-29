@@ -87,7 +87,7 @@ export default function Header() {
             </Button>
             <Button>
               <Link
-                href="/"
+                href="/book"
                 className="hover:brightness-150 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
               >
                 BOOK

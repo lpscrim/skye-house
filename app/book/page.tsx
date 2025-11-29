@@ -1,10 +1,10 @@
 
 export default function Book(){
     return (
-        <main>
+        <div className="min-h-lvh text-foreground flex flex-col items-center justify-center gap-4">
             <h1>Booking</h1>
-            <p>Welcome to the booking page.</p>
-        </main>
+            <p>PAGE COMING SOON!</p>
+        </div>
     );
 };
 
