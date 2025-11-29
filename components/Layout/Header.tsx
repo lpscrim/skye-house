@@ -5,24 +5,29 @@ import Link from "next/link";
 import AnimateText from "../animations/AnimateText";
 import ContactButton from "../contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
-
+import { usePathname } from "next/navigation";
 
 export default function Header() {
   const [isFixed, setIsFixed] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
+
     const handleScroll = () => {
+      if (pathname === "/rooms" || pathname === "/book") {
+      setIsFixed(true);
+      return;
+    }
       const heroHeight = window.innerHeight;
       setIsFixed(window.scrollY >= heroHeight - 52);
     };
 
     window.addEventListener("scroll", handleScroll);
-    handleScroll(); 
+    handleScroll();
 
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [pathname]);
 
- 
   return (
     <header
       className={`${
@@ -48,8 +53,6 @@ export default function Header() {
         aria-label="Global"
         className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-4 sm:px-8 max"
       >
-    
-
         <div
           className={`flex text-accent w-full items-center justify-center  relative`}
         >
@@ -58,8 +61,11 @@ export default function Header() {
               isFixed ? "opacity-100" : "opacity-0"
             } flex xl:pl-10 items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}
           >
-            <div className="hidden sm:block mt-1 font-light text-sm md:text-md lg:text-lg text-background font-itc-eras text-center tracking-widest">
+            <div className="hidden sm:block mt-1 font-light text-md lg:text-lg text-accent font-itc-eras text-center tracking-widest">
               <AnimateText text="Hillside House" />
+            </div>
+            <div className="block sm:hidden mt-1 font-light text-sm text-accent font-itc-eras text-center tracking-widest">
+              <AnimateText text="HH" />
             </div>
           </div>
           <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex ">
