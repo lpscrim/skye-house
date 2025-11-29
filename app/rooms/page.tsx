@@ -6,10 +6,10 @@ export default function RoomsFeatures() {
   return (
     <section id="rooms" className="container mx-auto space-y-16 px-2 pt-12">
       {/* Section: Living Room (text left, image right, then two full-width images below) */}
-      <div className="space-y-8">
+      <div className="space-y-4">
         {/* Top row: text + main image */}
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="flex-1 px-4">
+          <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Living Room
             </h2>
@@ -18,16 +18,15 @@ export default function RoomsFeatures() {
               The Shippon at Park View is a modern, character cottage. Its warm and inviting atmosphere is best captured in its large living room where wood floors and beams are combined with stylish furnishings. The living room has two comfy sofas and an armchair and is the ideal place to unwind. The living room also features a wall-mounted smart TV and a playstation.
             </p>
           </div>
-          <div className="w-full ">
-            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
+          <div className="w-full lg:max-w-md">
+            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_1.svg"
                 alt=""
                 fill
                 className="object-cover"
-                sizes="(min-width: 1024px) 500px, 100vw"
               />
-              <div className="bg-background/5 absolute inset-0" />
+              <div className="bg-background/5 absolute inset-0 " />
             </div>
           </div>
         </div>
@@ -57,10 +56,10 @@ export default function RoomsFeatures() {
       </div>
 
       {/* Section: Kitchen (image left, text right, then two full-width images below) */}
-      <div className="space-y-8">
+      <div className="space-y-4">
         {/* Top row: main image + text (reverse order) */}
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
-          <div className="flex-1 px-4">
+          <div className=" px-4 py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Kitchen
             </h2>
@@ -69,18 +68,15 @@ export default function RoomsFeatures() {
               The large, bright and well equipped kitchen has everything you will need to enjoy a self-catering holiday in North Devon, including, a fridge/freezer, an electric cooker, an induction hob, a coffee machine and a dishwasher. A washing machine is also fitted and can be found with other cleaning essentials in the hallway cupboard near the front door.
               <br />
               Meals for all the family can be enjoyed at the large dining table, which comfortably seats 4-6 guests.
-              <br />
-              From the kitchen there is direct access to the courtyard.
             </p>
           </div>
-          <div className="w-full">
-            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
+          <div className="w-full lg:max-w-md">
+            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_1.svg"
                 alt=""
                 fill
                 className="object-cover"
-                sizes="(min-width: 1024px) 500px, 100vw"
               />
               <div className="bg-background/5 absolute inset-0 " />
             </div>
@@ -112,10 +108,10 @@ export default function RoomsFeatures() {
       </div>
 
       {/* Section: Master Bedroom (text left, image right, then two full-width images below) */}
-      <div className="space-y-8">
+      <div className="space-y-4">
         {/* Top row: text + main image */}
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="flex-1 px-4">
+          <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Master en-suite bedroom
             </h2>
@@ -127,14 +123,13 @@ export default function RoomsFeatures() {
               The Master Bedroom benefits from its own en-suite bathroom, which is fitted with a walk-in shower, a wash-basin and a WC.
             </p>
           </div>
-          <div className="w-full">
-            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
+          <div className="w-full lg:max-w-md">
+            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_1.svg"
                 alt=""
                 fill
                 className="object-cover"
-                sizes="(min-width: 1024px) 500px, 100vw"
               />
               <div className="bg-background/5 absolute inset-0 " />
             </div>
@@ -166,10 +161,10 @@ export default function RoomsFeatures() {
       </div>
 
       {/* Section: Twin Bedroom (image left, text right, then two full-width images below) */}
-      <div className="space-y-8">
+      <div className="space-y-4">
         {/* Top row: main image + text (reverse order) */}
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
-          <div className="flex-1 px-4">
+          <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Twin bedroom
             </h2>
