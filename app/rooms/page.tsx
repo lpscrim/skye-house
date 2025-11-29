@@ -11,7 +11,7 @@ export default function Rooms() {
           <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
             Luxury, two bedroom, dog friendly holiday cottage in North Devon
             sleeping four. The Shippon at Park View is a beautiful, couple and
-            family friendly holiday home located close to North Devon’s beaches
+            family friendly holiday home located close to North Devon`s beaches
             and Exmoor National Park. Inside, the cottage, which has underfloor
             heating has been tastefully decorated throughout and is equipped to
             a high standard, outside guests can sit back and relax as they enjoy
@@ -44,7 +44,7 @@ export default function Rooms() {
                 fill
                 className="object-cover"
               />
-              <div className="bg-background/0 absolute inset-0 " />
+              <div className="bg-background/0 absolute inset-0" />
             </div>
           </div>
         </div>
