@@ -3,7 +3,18 @@ import Image from "next/image";
 export default function Rooms() {
   return (
     <section id="rooms" className="container mx-auto space-y-16 px-2 pt-12">
-      <div className="space-y-4">
+        <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
+            <div className="px-4 ">
+            <h2 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
+              Rooms & Features
+            </h2>
+            <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+                
+Luxury, two bedroom, dog friendly holiday cottage in North Devon sleeping four. The Shippon at Park View is a beautiful, couple and family friendly holiday home located close to North Devon’s beaches and Exmoor National Park. Inside, the cottage, which has underfloor heating has been tastefully decorated throughout and is equipped to a high standard, outside guests can sit back and relax as they enjoy the privacy of their pretty, enclosed courtyard complete with BBQ and hot tub. This really is a cottage for all seasons.
+            </p>
+          </div>
+        </div>
+      <div className="space-y-4 pt-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
@@ -14,7 +25,7 @@ export default function Rooms() {
               The Shippon at Park View is a modern, character cottage. Its warm and inviting atmosphere is best captured in its large living room where wood floors and beams are combined with stylish furnishings. The living room has two comfy sofas and an armchair and is the ideal place to unwind. The living room also features a wall-mounted smart TV and a playstation.
             </p>
           </div>
-          <div className="w-full lg:max-w-md">
+          <div className="w-full lg:max-w-md xl:max-w-[496px]">
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_1.svg"
@@ -63,7 +74,7 @@ export default function Rooms() {
               Meals for all the family can be enjoyed at the large dining table, which comfortably seats 4-6 guests.
             </p>
           </div>
-          <div className="w-full lg:max-w-md">
+          <div className="w-full lg:max-w-md xl:max-w-[496px]">
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_1.svg"
@@ -113,7 +124,7 @@ export default function Rooms() {
               The Master Bedroom benefits from its own en-suite bathroom, which is fitted with a walk-in shower, a wash-basin and a WC.
             </p>
           </div>
-          <div className="w-full lg:max-w-md">
+          <div className="w-full lg:max-w-md xl:max-w-[496px]">
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_1.svg"
@@ -235,19 +246,14 @@ export default function Rooms() {
         <h2 className="text-2xl font-semibold text-background mb-4">Features &amp; Facilities</h2>
         <div className="w-16 h-1 bg-accent mb-6 rounded" />
         <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-background list-disc list-inside">
-          <li>Sleeps four</li>
-          <li>Two bedrooms</li>
-          <li>Hot tub</li>
+          <li>Sleeps six</li>
+          <li>Three bedrooms</li>
           <li>Dog friendly</li>
           <li>Two bathrooms</li>
-          <li>EV charging (rates apply)</li>
           <li>Countryside setting</li>
           <li>Modern renovation</li>
           <li>Off road parking for two cars</li>
-          <li>Underfloor heating</li>
           <li>TV in living room</li>
-          <li>TV in master bedroom</li>
-          <li>TV in kitchen/dining room</li>
           <li>Playstation</li>
           <li>Wifi</li>
           <li>Fridge/freezer</li>
@@ -255,16 +261,10 @@ export default function Rooms() {
           <li>Electric cooker</li>
           <li>Induction hob</li>
           <li>Dishwasher</li>
-          <li>Travel cot on request</li>
-          <li>High chair on request</li>
           <li>Bed linen provided</li>
-          <li>Towels (not beach) provided</li>
-          <li>Nespresso coffee machine</li>
           <li>Toaster</li>
           <li>Microwave</li>
           <li>Hairdryers</li>
-          <li>Steamer</li>
-          <li>Parking pass for Putsborough</li>
         </ul>
       </div>
     </section>
