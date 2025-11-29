@@ -9,14 +9,9 @@ export default function Rooms() {
             Rooms & Features
           </h2>
           <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-            Luxury, two bedroom, dog friendly holiday cottage in North Devon
-            sleeping four. The Shippon at Park View is a beautiful, couple and
-            family friendly holiday home located close to North Devon`s beaches
-            and Exmoor National Park. Inside, the cottage, which has underfloor
-            heating has been tastefully decorated throughout and is equipped to
-            a high standard, outside guests can sit back and relax as they enjoy
-            the privacy of their pretty, enclosed courtyard complete with BBQ
-            and hot tub. This really is a cottage for all seasons.
+            Hillside House in Elgol offers a spacious holiday home with three
+            bedrooms and a bathroom. The property is pet-friendly and includes a
+            fully equipped kitchen, dining area, and comfortable living spaces.
           </p>
         </div>
       </div>
@@ -28,12 +23,12 @@ export default function Rooms() {
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The Shippon at Park View is a modern, character cottage. Its warm
-              and inviting atmosphere is best captured in its large living room
-              where wood floors and beams are combined with stylish furnishings.
-              The living room has two comfy sofas and an armchair and is the
-              ideal place to unwind. The living room also features a
-              wall-mounted smart TV and a playstation.
+              The spacious living room is the perfect place to relax after a
+              day exploring the Isle of Skye. With comfortable seating for all
+              guests, a wall-mounted TV and a selection of books and games, the
+              living room is ideal for unwinding and spending quality time
+              together. The large windows allow plenty of natural light to fill the
+              room and offer stunning views of the surrounding landscape.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -81,10 +76,9 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The large, bright and well equipped kitchen has everything you
-              will need to enjoy a self-catering holiday in North Devon,
-              including, a fridge/freezer, an electric cooker, an induction hob,
-              a coffee machine and a dishwasher. A washing machine is also
-              fitted and can be found with other cleaning essentials in the
+              will need to enjoy a self-catering holiday in Skye,
+              including, a fridge/freezer, an electric cooker, an induction hob and microwave. A washing machine is also
+              fitted and a dryer can be found with other cleaning essentials in the
               hallway cupboard near the front door.
               <br />
               Meals for all the family can be enjoyed at the large dining table,
@@ -135,20 +129,18 @@ export default function Rooms() {
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
-              With views of the courtyard the Master Bedroom is the perfect
-              place to get a good night`s sleep. The large king-size bed is
-              central to the bedroom, which also has a fitted wardrobe, a
-              wall-mounted TV and a dressing table.
+              
             </p>
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The Master Bedroom benefits from its own bathroom, which
-              is fitted with a walk-in shower, a wash-basin and a WC.
+              The Master Bedroom is the largest of the three bedrooms, featuring a
+              comfortable king-size bed, a large mirror, side tables amd a chair. The room also has a
+              large window, letting in lots of natural light.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
-                src="/bedroom1_4.avif"
+                src="/bedroom2_4.avif"
                 alt="Master bedroom"
                 fill
                 className="object-cover"
@@ -160,7 +152,7 @@ export default function Rooms() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
-              src="/bedroom1_3.avif"
+              src="/bedroom2_1.avif"
               alt="Master bedroom"
               fill
               className="object-cover"
@@ -170,7 +162,7 @@ export default function Rooms() {
           </div>
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
-              src="/bedroom1_2.avif"
+              src="/bedroom2_2.avif"
               alt="Master bedroom"
               fill
               className="object-cover"
@@ -188,20 +180,14 @@ export default function Rooms() {
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
-              With views of the courtyard the Master Bedroom is the perfect
-              place to get a good night`s sleep. The large king-size bed is
-              central to the bedroom, which also has a fitted wardrobe, a
-              wall-mounted TV and a dressing table.
-            </p>
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The Master Bedroom benefits from its own bathroom, which
-              is fitted with a walk-in shower, a wash-basin and a WC.
+             With views to the front of the property, the second bedroom is a comfortable double bedroom
+             with a king-size bed, bedside cabinets and a wardrobe.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
             <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
               <Image
-                src="/bedroom2_4.avif"
+                src="/bedroom1_4.avif"
                 alt="Double bedroom"
                 fill
                 className="object-cover"
@@ -213,7 +199,7 @@ export default function Rooms() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
-              src="/bedroom2_1.avif"
+              src="/bedroom1_3.avif"
               alt="Double bedroom"
               fill
               className="object-cover"
@@ -223,7 +209,7 @@ export default function Rooms() {
           </div>
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
-              src="/bedroom2_2.avif"
+              src="/bedroom1_2.avif"
               alt="Double bedroom"
               fill
               className="object-cover"
@@ -243,7 +229,7 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The second bedroom is a good sized twin bedroom with two full size
-              single beds. The bedroom also has a bedside cabinates, a free-standing wardrobe
+              single beds. The bedroom also has a bedside cabinates
               and is located next door to the family bathroom.
             </p>
           </div>

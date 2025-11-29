@@ -12,12 +12,7 @@ export default function About() {
               Cosy House on Skye
             </h1>
             <p className="text-foreground mt-8 mx-auto max-w-4xl text-lg xl:text-xl font-medium leading-relaxed ">
-              Hillside House is a modern architectural masterpiece nestled in
-              the heart of nature. Designed to blend seamlessly with its
-              surroundings, Hillside House offers breathtaking views, luxurious
-              amenities, and sustainable living solutions. Whether you`re
-              seeking a tranquil retreat or an adventurous getaway, Hillside
-              House provides the perfect setting for unforgettable experiences.
+              Hillside House in Elgol offers a spacious holiday home with three bedrooms and a bathroom. The property is pet-friendly and includes a fully equipped kitchen, dining area, and comfortable living spaces. Guests can enjoy stunning views of the surrounding landscape, including the Isle of Skye`s iconic Cuillin mountains and coastline. The house is ideal for families or groups seeking a peaceful retreat in a beautiful location.
             </p>
           </div>
           <div className="w-full max-w-md space-y-4 my-auto px-6">
@@ -123,12 +118,7 @@ export default function About() {
               LOCATION
             </h2>
             <p className=" text-lg font-medium leading-relaxed px-8 sm:px-18 pb-10">
-              Skye House emerges from a deep exploration of harmony between
-              architecture and landscape. Through careful design and sustainable
-              materials, it captures the essence of modern living while honoring
-              the natural beauty of its surroundings. The home invites guests to
-              experience tranquility, inspiration, and a renewed connection with
-              nature.
+              Elgol is a charming village on the Isle of Skye, known for its stunning coastal views and proximity to the Cuillin mountain range. It offers a tranquil setting with opportunities for hiking, wildlife watching, and exploring nearby attractions such as Loch Coruisk and the Skye Boat Trips.
             </p>
           </div>
           <div className="w-full bg-secondary/30 relative justify-center mx-auto aspect-video overflow-hidden rounded-sm h-full">
