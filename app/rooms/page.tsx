@@ -297,7 +297,7 @@ export default function Rooms() {
         </div>
         <div className="w-full relative aspect-video">
           <Image
-            src="/livingroom_1.svg"
+            src="/bathroom_3.avif"
             alt=""
             fill
             sizes="(min-width: 1024px) 500px, 100vw"
@@ -326,7 +326,7 @@ export default function Rooms() {
         <div className="flex flex-col lg:flex-row gap-4">
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
-              src="/livingroom_1.svg"
+              src="/outside_2.avif"
               alt=""
               fill
               className="rounded-sm object-cover"
@@ -334,7 +334,43 @@ export default function Rooms() {
           </div>
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
-              src="/livingroom_1.svg"
+              src="/outside_4.avif"
+              alt=""
+              fill
+              className="rounded-sm object-cover"
+            />
+          </div>
+        </div>
+      </div>
+      <div className="grid md:grid-cols-2 gap-8 items-center">
+        <div className="px-4">
+          <h2 className="text-2xl font-semibold text-foreground mb-2 md:text-4xl lg:text-5xl">
+            Around
+          </h2>
+          <div className="w-16 h-1 bg-accent mb-4 rounded" />
+          <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
+            The enclosed courtyard at The Shippon is a hidden gem. Accessed
+            either via the car parking area or the kitchen, the paved courtyard
+            is wonderfully private and comes with its own outside lighting.
+          </p>
+          <p className="px-4 text-lg xl:text-xl text-foreground">
+            The hot tub is located under its own roof meaning it can be used in
+            all weathers, there is also a comfy armchair for relaxing and a
+            table seating four for alfresco dinners or summer evening BBQs.
+          </p>
+        </div>
+        <div className="flex flex-col lg:flex-row gap-4">
+          <div className="relative w-full lg:aspect-square aspect-video">
+            <Image
+              src="/skye_1.avif"
+              alt=""
+              fill
+              className="rounded-sm object-cover"
+            />
+          </div>
+          <div className="relative w-full lg:aspect-square aspect-video">
+            <Image
+              src="/skye_3.avif"
               alt=""
               fill
               className="rounded-sm object-cover"
