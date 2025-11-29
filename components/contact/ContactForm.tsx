@@ -464,7 +464,7 @@ export default function Contact({
                     <textarea
                       id="message"
                       name="message"
-                      rows={3}
+                      rows={5}
                       required
                       disabled={isSubmitting}
                       className="block w-full rounded-md bg-text px-3.5 py-2 text-base text-text-secondary outline-1 -outline-offset-1 outline-text-secondary/60 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"

@@ -29,6 +29,9 @@ export default function Rooms() {
               living room is ideal for unwinding and spending quality time
               together. The large windows allow plenty of natural light to fill the
               room and offer stunning views of the surrounding landscape.
+              <br />
+              Meals for all the family can be enjoyed at the large dining table,
+              which comfortably seats 4-6 guests.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -56,7 +59,7 @@ export default function Rooms() {
           </div>
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
-              src="/window.webp"
+              src="/dining_4.avif"
               alt="Window"
               fill
               className="object-cover"
@@ -80,13 +83,11 @@ export default function Rooms() {
               including, a fridge/freezer, an electric cooker, an induction hob and microwave. A washing machine is also
               fitted and a dryer can be found with other cleaning essentials in the
               hallway cupboard near the front door.
-              <br />
-              Meals for all the family can be enjoyed at the large dining table,
-              which comfortably seats 4-6 guests.
+              
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/kitchen_1.avif"
                 alt="Kitchen"
@@ -138,7 +139,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom2_4.avif"
                 alt="Master bedroom"
@@ -185,7 +186,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom1_4.avif"
                 alt="Double bedroom"
