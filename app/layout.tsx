@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari, Josefin_Sans } from "next/font/google";
 import "./globals.css";
-import Header from "../components/layout/Header";
-import Footer from "../components/layout/Footer";
+import Header from "../components/Layout/Header";
+import Footer from "../components/Layout/Footer";
 
 
 const notoSans = Noto_Sans_Gothic({
