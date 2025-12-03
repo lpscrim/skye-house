@@ -2,7 +2,7 @@
 import Button from "../UI/Button";
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import AnimateText from "../animations/AnimateText";
+import AnimateText from "../Animations/AnimateText";
 import ContactButton from "../contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
 import { usePathname } from "next/navigation";

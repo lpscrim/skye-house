@@ -1,5 +1,5 @@
 import Hero from "@/components/Home/Hero";
-import About from "@/components/Home/About";
+import About from "@/components/Home/About_";
 
 export default function Home() {
   return (
