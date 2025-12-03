@@ -168,7 +168,7 @@ export default function About() {
           <div className="w-full flex mx-auto mt-6 justify-center">
         <Button>
           <Link
-            href="/"
+            href="/book"
             className="text-accent bg-foreground rounded-sm px-4 py-2 transistion-all duration-500"
           >
             VIEW CALENDAR
