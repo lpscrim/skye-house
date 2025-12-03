@@ -15,10 +15,11 @@ export default function Header() {
 
     const handleScroll = () => {
       if (pathname === "/rooms" || pathname === "/book") {
-      setIsFixed(true);
-      return;
-    }
-      const heroHeight = window.innerHeight;
+        setIsFixed(true);
+        return;
+      }
+      const hero = document.getElementById("hero");
+      const heroHeight = hero ? hero.offsetHeight : window.innerHeight; 
       setIsFixed(window.scrollY >= heroHeight - 52);
     };
 
