@@ -1,5 +1,5 @@
 "use client";
-import Button from "../ui/Button";
+import Button from "../UI/Button";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import AnimateText from "../Animations/AnimateText";
