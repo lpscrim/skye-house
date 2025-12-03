@@ -2,7 +2,7 @@
 
 import React from "react";
 import { useState } from "react";
-import Contact from "@/components/contact/ContactForm";
+import Contact from "@/components/bontact/ContactForm";
 import Button from "@/components/UI/Button";
 
 export default function ContactButton({
