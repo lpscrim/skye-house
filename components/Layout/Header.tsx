@@ -64,9 +64,7 @@ export default function Header() {
             <div className="hidden sm:block mt-1 font-light text-md lg:text-lg text-accent font-itc-eras text-center tracking-widest">
               <AnimateText text="Hillside House" />
             </div>
-            <div className="block sm:hidden mt-1 font-light text-sm text-accent font-itc-eras text-center tracking-widest">
-              <AnimateText text="HH" />
-            </div>
+
           </div>
           <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-7 items-center flex ">
             <Button>

@@ -17,11 +17,11 @@ export default function Book() {
               Hillside House is available to rent throughout the year and we look forward to welcoming you soon.
               If you have any questions or wish to discuss booking, please contact us via email or phone.
             </p>
-            <p className="flex flex-row text-red-500 bg-transparent mt-12 text-xl max-w-3xl font-semibold mx-auto">
-              Calendar coming soon, Please {" "}<ContactButton className="px-1 border mx-1 rounded-sm"> Contact Us</ContactButton>
+            <p className="flex flex-col md:flex-row text-red-500 bg-transparent mt-12 text-xl max-w-3xl font-semibold mx-auto text-center">
+              Calendar coming soon, Please {" "}<ContactButton className="px-1 border mx-1 rounded-sm mx-auto"> Contact Us</ContactButton>
                {" "} to book directly for a cheaper price.
             </p>
-            <p className="text-foreground mt-10 max-w-xl text-lg font-medium leading-relaxed mx-auto">
+            <p className="text-foreground mt-10 max-w-xl text-lg font-medium leading-relaxed mx-auto text-center">
               Or book {" "}
               <Link
                 href="https://www.airbnb.com/rooms/903675085739112721"
