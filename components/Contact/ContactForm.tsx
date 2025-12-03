@@ -302,12 +302,12 @@ export default function Contact({
       />
 
       <div className="fixed inset-0 z-10 w-lvw overflow-y-auto">
-        <div style={{ overflowY: 'auto' }} className="flex mx-4 min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0">
+        <div style={{ overflowY: 'auto' }} className="flex mx-2 sm:mx-4 min-h-full items-end justify-center text-center sm:items-center ">
           <DialogPanel
             transition
             className="isolate relative bg-background py-30 lg:px-8 transform overflow-hidden rounded-lg bg-text px-8 pt-5 pb-4 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:my-8 sm:w-full sm:max-w-3xl sm:p-6 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
           >
-            <div className="absolute right-10">
+            <div className="absolute right-5 sm:right-10">
               <Button onClick={handleClose}>
                 <p className="rounded-md py-1 px-3 bg-secondary/80 hover:bg-text-secondary/30 text-background cursor-pointer transition-all">
                   X

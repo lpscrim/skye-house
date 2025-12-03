@@ -92,9 +92,9 @@ export default function Header() {
               </Link>
             </Button>
           </div>
-          <div className="flex items-center absolute right-4 sm:right-0 gap-x-4 xl:pr-10">
+          <div className="flex items-center absolute right-3 sm:right-0 gap-x-4 xl:pr-10 mt-0.5">
             <ContactButton className="rounded-md shadow-none hover:shadow-none ">
-              <EnvelopeIcon className="size-6 lg:size-7" />
+              <EnvelopeIcon className="size-5 sm:size-6 lg:size-7" />
             </ContactButton>
           </div>
         </div>

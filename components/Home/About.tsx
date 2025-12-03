@@ -4,7 +4,7 @@ import Button from "../UI/Button";
 
 export default function About() {
   return (
-    <section id="about" className="container mx-auto space-y-4 px-2 pt-12">
+    <section id="about" className="container mx-auto space-y-4 px-0 sm:px-2 pt-12">
       <div className="pb-8 md:pb-12">
         <div className="flex flex-col gap-y-12 items-center mx-auto lg:flex-row lg:items-start lg:justify-between py-8">
           <div className="flex-1 px-6 ">
@@ -113,7 +113,7 @@ export default function About() {
       </div>
       <div className="py-0 xl:py-16 space-y-4">
         <div className="grid grid-cols-1 gap-4 xl:grid-cols-2 md:items-start md:justify-between">
-          <div className="max-w-4xl mx-2 sm:mx-auto bg-foreground text-background rounded-md mb-8 md:mb-12 h-full ">
+          <div className="max-w-4xl sm:mx-auto bg-foreground text-background rounded-md mb-8 md:mb-12 h-full ">
             <h2 className=" text-lg pt-11 pb-6 px-6 sm:px-14 font-semibold tracking-wide">
               LOCATION
             </h2>
@@ -152,7 +152,7 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-4xl sm:mx-auto border px-4 py-10 mx-6 rounded-md mt-16 space-y-4">
+        <div className="max-w-4xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
           <h2 className="text-foreground text-lg pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
