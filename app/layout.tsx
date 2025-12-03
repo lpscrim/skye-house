@@ -3,6 +3,7 @@ import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari, Josefin_Sans } from "
 import "./globals.css";
 import Header from "../components/Layout/Header";
 import Footer from "../components/Layout/Footer";
+import LenisScroll from "../components/Animations/LenisScroll";
 
 
 const notoSans = Noto_Sans_Gothic({
@@ -79,6 +80,7 @@ export default function RootLayout({
       <body
         className={` min-h-lvh overflow-x-hidden ${josefinSans.variable} ${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
       >
+        <LenisScroll />
         <Header />
         {children}
         <Footer />
