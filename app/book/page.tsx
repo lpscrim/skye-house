@@ -20,7 +20,7 @@ export default function Book() {
           <div
             style={{ minWidth: 320, maxWidth: 500, width: "100%", minHeight: 400 }}
             dangerouslySetInnerHTML={{
-              __html: `<hostex-booking-widget listing-id="114751" id="eyJob3N0X2lkIjoiMTAzNjI0Iiwid2lkZ2V0X2hvc3QiOiJodHRwczovL3cuaG9zdGV4Ym9va2luZy5zaXRlIn0="></hostex-booking-widget>`,
+              __html: `<hostex-booking-widget listing-id="114752" id="eyJob3N0X2lkIjoiMTAzNjI0Iiwid2lkZ2V0X2hvc3QiOiJodHRwczovL3cuaG9zdGV4Ym9va2luZy5zaXRlIn0="></hostex-booking-widget>`,
             }}
           />
         )}
