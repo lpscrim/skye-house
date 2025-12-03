@@ -13,7 +13,7 @@ export default function BookingWidget() {
         strategy="afterInteractive"
         onLoad={() => setWidgetReady(true)}
       />
-      <div className="w-full flex justify-center items-start">
+      <div className="absolute w-full flex justify-center items-start">
         {widgetReady && (
           <div
             style={{
