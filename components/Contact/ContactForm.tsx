@@ -286,6 +286,7 @@ export default function Contact({
         throw new Error("Form submission failed");
       }
     } catch (error) {
+      console.error(error);
       setSubmitMessage(
         "Sorry, there was an error sending your message. Please try again."
       );
@@ -302,28 +303,27 @@ export default function Contact({
       />
 
       <div className="fixed inset-0 z-10 w-lvw overflow-y-auto">
-        <div style={{ overflowY: 'auto' }} className="flex mx-2 sm:mx-4 min-h-full items-end justify-center text-center sm:items-center ">
+        <div style={{ overflowY: 'auto' }} className="flex mx-2 sm:mx-4 my-6 sm:my-2 min-h-svh items-start justify-center text-center sm:items-center ">
           <DialogPanel
             transition
-            className="isolate relative bg-background py-30 lg:px-8 transform overflow-hidden rounded-sm bg-text px-8 pt-5 pb-4 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:my-8 sm:w-full sm:max-w-3xl sm:p-6 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
+            className="isolate relative bg-background transform overflow-hidden rounded-sm px-8 py-6 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:my-8 sm:w-full sm:max-w-3xl sm:p-6 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
           >
             <div className="absolute right-5 sm:right-10">
               <Button onClick={handleClose}>
-                <p className="rounded-sm py-1 px-3 bg-secondary/80 hover:bg-text-secondary/30 text-background cursor-pointer transition-all">
+                <p className="rounded-sm py-1 px-3 bg-secondary/80 hover:bg-foreground/30 text-background cursor-pointer transition-all">
                   X
                 </p>
               </Button>
             </div>
 
             <div className="mx-auto max-w-2xl text-center">
-              <DialogTitle className="text-4xl font-semibold tracking-tight text-balance text-text-secondary sm:text-5xl">
+              <DialogTitle className="text-4xl font-semibold tracking-tight text-balance text-foreground sm:text-5xl">
                 Contact us
               </DialogTitle>
-              <p className="mt-6 text-lg/8 text-text-secondary">
+              <p className="mt-6 text-base/8 sm:text-lg/8 text-foreground">
                 Please send us an email with any questions you have!
                 <br />
                 Or call us on <u>***</u>
-   
               </p>
             </div>
 
@@ -345,7 +345,7 @@ export default function Contact({
               data-netlify="true"
               data-netlify-honeypot="bot-field"
               onSubmit={handleSubmit}
-              className="mx-auto mt-14 max-w-6xl sm:mt-16"
+              className="mx-auto mt-8 max-w-6xl sm:mt-16"
             >
               <input type="hidden" name="form-name" value="contact-2" />
 
@@ -355,7 +355,7 @@ export default function Contact({
                 <div>
                   <label
                     htmlFor="first-name"
-                    className="block text-sm/6 font-semibold text-text-secondary"
+                    className="block text-sm/6 font-semibold text-foreground"
                   >
                     First name
                   </label>
@@ -367,7 +367,7 @@ export default function Contact({
                       required
                       autoComplete="given-name"
                       disabled={isSubmitting}
-                      className="block w-full rounded-md bg-text px-3.5 py-2 text-base text-text-secondary outline-1 -outline-offset-1 outline-text-secondary/60 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
+                      className="block w-full rounded-md bg-background px-3.5 py-2 text-base text-foreground outline-1 -outline-offset-1 outline-foreground/60 placeholder:text-foreground/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
                     />
                   </div>
                 </div>
@@ -375,7 +375,7 @@ export default function Contact({
                 <div>
                   <label
                     htmlFor="last-name"
-                    className="block text-sm/6 font-semibold text-text-secondary"
+                    className="block text-sm/6 font-semibold text-foreground"
                   >
                     Last name
                   </label>
@@ -387,7 +387,7 @@ export default function Contact({
                       required
                       autoComplete="family-name"
                       disabled={isSubmitting}
-                      className="block w-full rounded-md bg-text px-3.5 py-2 text-base text-text-secondary outline-1 -outline-offset-1 outline-text-secondary/60 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
+                      className="block w-full rounded-md bg-background px-3.5 py-2 text-base text-foreground outline-1 -outline-offset-1 outline-foreground/60 placeholder:text-foreground/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
                     />
                   </div>
                 </div>
@@ -396,7 +396,7 @@ export default function Contact({
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="email"
-                    className="block text-sm/6 font-semibold text-text-secondary"
+                    className="block text-sm/6 font-semibold text-foreground"
                   >
                     Email
                   </label>
@@ -408,7 +408,7 @@ export default function Contact({
                       required
                       autoComplete="email"
                       disabled={isSubmitting}
-                      className="block w-full rounded-md bg-text px-3.5 py-2 text-base text-text-secondary outline-1 -outline-offset-1 outline-text-secondary/60 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
+                      className="block w-full rounded-md bg-background px-3.5 py-2 text-base text-foreground outline-1 -outline-offset-1 outline-foreground/60 placeholder:text-foreground/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
                     />
                   </div>
                 </div>
@@ -416,12 +416,12 @@ export default function Contact({
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="phone-number"
-                    className="block text-sm/6 font-semibold text-text-secondary"
+                    className="block text-sm/6 font-semibold text-foreground"
                   >
                     Phone number
                   </label>
                   <div className="mt-2.5">
-                    <div className="flex rounded-md bg-text outline-1 -outline-offset-1 outline-text-secondary/60 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-accent">
+                    <div className="flex rounded-md bg-background outline-1 -outline-offset-1 outline-foreground/60 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-accent">
                       <div className="grid shrink-0 grid-cols-1 focus-within:relative">
                         <select
                           id="country"
@@ -429,7 +429,7 @@ export default function Contact({
                           autoComplete="country"
                           aria-label="Country"
                           disabled={isSubmitting}
-                          className="col-start-1 row-start-1 w-full appearance-none rounded-md py-2 pr-7 pl-3.5 text-base text-gray-500 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent sm:text-sm/6 disabled:opacity-50"
+                          className="col-start-1 row-start-1 w-full appearance-none rounded-md py-2 pr-7 pl-3.5 text-base text-gray-500 placeholder:text-foreground/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent sm:text-sm/6 disabled:opacity-50"
                           defaultValue="UK"
                         >
                           {countryOptions.map((country) => (
@@ -447,7 +447,7 @@ export default function Contact({
                         type="text"
                         placeholder="07123456789"
                         disabled={isSubmitting}
-                        className="block min-w-0 grow py-1.5 pr-3 pl-1 text-base text-text-secondary placeholder:text-text-secondary/50 focus:outline-none sm:text-sm/6 disabled:opacity-50"
+                        className="block min-w-0 grow py-1.5 pr-3 pl-1 text-base text-foreground placeholder:text-foreground/50 focus:outline-none sm:text-sm/6 disabled:opacity-50"
                       />
                     </div>
                   </div>
@@ -456,7 +456,7 @@ export default function Contact({
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="message"
-                    className="block text-sm/6 font-semibold text-text-secondary"
+                    className="block text-sm/6 font-semibold text-foreground"
                   >
                     Message
                   </label>
@@ -464,10 +464,10 @@ export default function Contact({
                     <textarea
                       id="message"
                       name="message"
-                      rows={5}
+                      rows={3}
                       required
                       disabled={isSubmitting}
-                      className="block w-full rounded-md bg-text px-3.5 py-2 text-base text-text-secondary outline-1 -outline-offset-1 outline-text-secondary/60 placeholder:text-text-secondary/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
+                      className="block w-full rounded-md bg-background px-3.5 py-2 text-base text-foreground outline-1 -outline-offset-1 outline-foreground/60 placeholder:text-foreground/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent disabled:opacity-50"
                     />
                   </div>
                 </div>
