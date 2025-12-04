@@ -316,11 +316,15 @@ export default function Contact({
               </Button>
             </div>
 
-            <div className="mx-auto max-w-2xl text-center">
+            <div className="mx-auto max-w-2xl min-w-[80lvw] sm:min-w-0 text-center">
               <DialogTitle className="text-4xl font-semibold tracking-tight text-balance text-foreground sm:text-5xl">
                 Contact us
               </DialogTitle>
-              <p className="mt-6 text-base/8 sm:text-lg/8 text-foreground">
+              <p className="block sm:hidden mt-6 text-base/8 sm:text-lg/8 text-foreground">
+                
+                Or call us on <u>***</u>
+              </p>
+              <p className="hidden sm:block mt-6 text-base/8 sm:text-lg/8 text-foreground">
                 Please send us an email with any questions you have!
                 <br />
                 Or call us on <u>***</u>
