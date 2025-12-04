@@ -137,7 +137,7 @@ export default function TextAnimation() {
           rel="noopener noreferrer" 
           onClick={handleClick}
         >
-          <h2 id="lpscrim" className=" text-center text-sm will-change-transform cursor-pointer">
+          <h2 id="lpscrim" className=" text-center text-sm will-change-transform cursor-pointer mt-0.5">
             Lewis Scrimgeour 
           </h2>
         </Link>
