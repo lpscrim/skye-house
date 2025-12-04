@@ -25,13 +25,13 @@ export default function Rooms() {
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The spacious living room is the perfect place to relax after a
               day exploring the Isle of Skye. With comfortable seating for all
-              guests, a wall-mounted TV and a selection of books and games, the
+              guests, a wall-mounted TV, and a selection of books and games, the
               living room is ideal for unwinding and spending quality time
               together. The large windows allow plenty of natural light to fill the
               room and offer stunning views of the surrounding landscape.
               <br />
-              Meals for all the family can be enjoyed at the large dining table,
-              which comfortably seats 4-6 guests.
+              Meals for the whole family can be enjoyed at the large dining table,
+              which comfortably seats 4–6 guests.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -72,18 +72,17 @@ export default function Rooms() {
 
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
-          <div className=" px-4 py-2">
+          <div className="px-4 py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Kitchen
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The large, bright and well equipped kitchen has everything you
+              The large, bright, and well-equipped kitchen has everything you
               will need to enjoy a self-catering holiday in Skye,
-              including, a fridge/freezer, an electric cooker, an induction hob and microwave. A washing machine is also
-              fitted and a dryer can be found with other cleaning essentials in the
+              including a fridge/freezer, an electric cooker, an induction hob, and a microwave. A washing machine is also
+              fitted, and a dryer can be found with other cleaning essentials in the
               hallway cupboard near the front door.
-              
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -126,15 +125,14 @@ export default function Rooms() {
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
-              Master bedroom
+              Master Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
-              
             </p>
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The Master Bedroom is the largest of the three bedrooms, featuring a
-              comfortable king-size bed, a large mirror, side tables amd a chair. The room also has a
+              comfortable king-size bed, a large mirror, side tables, and a chair. The room also has a
               large window, letting in lots of natural light.
             </p>
           </div>
@@ -177,12 +175,12 @@ export default function Rooms() {
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="px-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
-              Double bedroom
+              Double Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
-             With views to the front of the property, the second bedroom is a comfortable double bedroom
-             with a king-size bed, bedside cabinets and a wardrobe.
+              With views to the front of the property, the second bedroom is a comfortable double bedroom
+              with a king-size bed, bedside cabinets, and a wardrobe.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -225,12 +223,12 @@ export default function Rooms() {
         <div className="flex flex-col gap-y-8 lg:items-start lg:justify-between">
           <div className="px-4 w-full">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
-              Twin bedroom
+              Twin Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The second bedroom is a good sized twin bedroom with two full size
-              single beds. The bedroom also has a bedside cabinates
+              The third bedroom is a good-sized twin bedroom with two full-size
+              single beds. The bedroom also has bedside cabinets
               and is located next door to the family bathroom.
             </p>
           </div>
@@ -279,7 +277,7 @@ export default function Rooms() {
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <p className="px-4 text-lg xl:text-xl text-foreground">
             The family bathroom is bright and well supplied, featuring a bath with
-            shower overhead and a wash-basin.
+            shower overhead and a washbasin.
           </p>
         </div>
         <div className="w-full relative aspect-video">
@@ -290,7 +288,6 @@ export default function Rooms() {
             sizes="(min-width: 1024px) 500px, 100vw"
             className="rounded-sm object-cover"
           />
-          
         </div>
       </div>
 
@@ -337,7 +334,7 @@ export default function Rooms() {
           <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
             The property is located in Elgol, a picturesque village on the
             Isle of Skye. Elgol is known for its stunning views of the Cuillin
-            mountain range and its proximity to some of Skye`s most beautiful
+            mountain range and its proximity to some of Skye’s most beautiful
             beaches and hiking trails.
           </p>
           <p className="px-4 text-lg xl:text-xl text-foreground">
@@ -361,7 +358,7 @@ export default function Rooms() {
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
               src="/outside_5.avif"
-              alt="skye landscape"
+              alt="Skye landscape"
               fill
               className="rounded-sm object-cover"
             />
@@ -382,10 +379,10 @@ export default function Rooms() {
           <li>Two bathrooms</li>
           <li>Countryside setting</li>
           <li>Modern renovation</li>
-          <li>Off road parking for two cars</li>
+          <li>Off-road parking for two cars</li>
           <li>TV in living room</li>
-          <li>Playstation</li>
-          <li>Wifi</li>
+          <li>PlayStation</li>
+          <li>WiFi</li>
           <li>Fridge/freezer</li>
           <li>Washing machine</li>
           <li>Electric cooker</li>
