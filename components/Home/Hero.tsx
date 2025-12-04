@@ -5,7 +5,7 @@ import Image from "next/image";
         <section id="hero" className="w-lvw flex flex-col items-center justify-center ">
         <div className="w-lvw h-svh relative">  
           <Image
-            src="/livingroom_1.avif"
+            src="/main1.jfif"
             alt="living room"
             fill
             className=" object-cover brightness-115"
