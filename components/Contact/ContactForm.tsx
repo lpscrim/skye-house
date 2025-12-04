@@ -322,12 +322,12 @@ export default function Contact({
               </DialogTitle>
               <p className="block sm:hidden mt-6 text-base/8 sm:text-lg/8 text-foreground">
                 
-                Or call us on <u>***</u>
+                Or call us on <u>+447934023720</u>
               </p>
               <p className="hidden sm:block mt-6 text-base/8 sm:text-lg/8 text-foreground">
                 Please send us an email with any questions you have!
                 <br />
-                Or call us on <u>***</u>
+                Or call us on <u>+447934023720</u>
               </p>
             </div>
 
