@@ -17,7 +17,7 @@ export default function Rooms() {
       </div>
       <div className="space-y-4 pt-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="px-4">
+          <div className="px-6 py-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Living Room
             </h2>
@@ -71,8 +71,8 @@ export default function Rooms() {
       </div>
 
       <div className="space-y-4">
-        <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
-          <div className="px-4 py-2">
+        <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between ">
+          <div className="px-4 py-2 mx-auto">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Kitchen
             </h2>
@@ -86,7 +86,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/kitchen_1.avif"
                 alt="Kitchen"
@@ -123,7 +123,7 @@ export default function Rooms() {
 
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="px-4">
+          <div className="px-4 py-2 mx-auto">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Master Bedroom
             </h2>
@@ -173,7 +173,7 @@ export default function Rooms() {
       </div>
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="px-4">
+          <div className="px-4 py-2 mx-auto">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Double Bedroom
             </h2>
@@ -221,7 +221,7 @@ export default function Rooms() {
 
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:items-start lg:justify-between">
-          <div className="px-4 w-full">
+          <div className="px-4 w-full py-2 ">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Twin Bedroom
             </h2>
