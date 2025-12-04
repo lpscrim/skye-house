@@ -17,7 +17,7 @@ export default function ContactButton({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="z-999">
+    <div className="z-99">
       <Button
         className={className}
         onClick={() => setOpen(true)}
