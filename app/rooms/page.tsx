@@ -360,7 +360,7 @@ export default function Rooms() {
           </div>
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
-              src="/skye_3.avif"
+              src="/outside_5.avif"
               alt="skye landscape"
               fill
               className="rounded-sm object-cover"
