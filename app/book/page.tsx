@@ -11,7 +11,7 @@ export default function Book() {
             <h1 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
               Booking Hillside House
             </h1>
-            <p className="text-foreground/20 mt-8 mx-auto max-w-2xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground/20 mt-8 mx-auto max-w-2xl text-lg xl:text-xl font-medium leading-relaxed line-through">
               Booking Hillside House is quick and easy with our online booking calendar. 
               Simply select your arrival day and the number of nights you wish to stay to be directed to our online booking form.
               Hillside House is available to rent throughout the year and we look forward to welcoming you soon.
