@@ -376,7 +376,6 @@ export default function Rooms() {
           <li>Sleeps six</li>
           <li>Three bedrooms</li>
           <li>Dog friendly</li>
-          <li>Two bathrooms</li>
           <li>Countryside setting</li>
           <li>Modern renovation</li>
           <li>Off-road parking for two cars</li>
