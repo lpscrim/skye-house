@@ -318,7 +318,7 @@ export default function Contact({
 
             <div className="mx-auto max-w-2xl min-w-[80lvw] sm:min-w-0 text-center">
               <DialogTitle className="text-4xl font-semibold tracking-tight text-balance text-foreground sm:text-5xl">
-                Contact us
+                Message us
               </DialogTitle>
               <p className="block sm:hidden mt-6 text-base/8 sm:text-lg/8 text-foreground">
                 
