@@ -301,14 +301,12 @@ export default function Rooms() {
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
-            The enclosed courtyard at The Shippon is a hidden gem. Accessed
-            either via the car parking area or the kitchen, the paved courtyard
-            is wonderfully private and comes with its own outside lighting.
+            The property benefits from a private enclosed garden to the rear,
+            featuring a spectacular view of the Cuillin mountains. There is a
+            patio area with garden furniture for outdoor dining.
           </p>
           <p className="px-4 text-lg xl:text-xl text-foreground">
-            The hot tub is located under its own roof meaning it can be used in
-            all weathers, there is also a comfy armchair for relaxing and a
-            table seating four for alfresco dinners or summer evening BBQs.
+            At the front of the property, there is off-road parking for two cars.
           </p>
         </div>
         <div className="flex flex-col lg:flex-row gap-4">
