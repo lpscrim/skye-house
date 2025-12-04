@@ -18,7 +18,7 @@ export default function Book() {
               If you have any questions or wish to discuss booking, please contact us via email or phone.
             </p>
             <p className=" flex flex-col xl:flex-row text-red-500 bg-transparent mt-12 text-xl max-w-3xl font-semibold mx-auto text-center">
-              Calendar coming soon, Please {" "}<ContactButton className="z-10 px-1 border rounded-sm mx-auto "> Contact Us</ContactButton>
+              Calendar coming soon, Please {" "}<ContactButton className="z-10 px-1 xl:mx-1 border rounded-sm mx-auto "> Contact Us</ContactButton>
                {" "} to book directly for a cheaper price.
             </p>
             <p className="text-foreground mt-10 max-w-xl text-lg font-medium leading-relaxed mx-auto text-center">
