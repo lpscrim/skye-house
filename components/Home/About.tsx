@@ -12,7 +12,13 @@ export default function About() {
               Cosy House on Skye
             </h1>
             <p className="text-foreground mt-8 mx-auto max-w-4xl text-lg xl:text-xl font-medium leading-relaxed ">
-              Hillside House in Elgol offers a spacious holiday home with three bedrooms and a bathroom. The property is pet-friendly and includes a fully equipped kitchen, dining area, and comfortable living spaces. Guests can enjoy stunning views of the surrounding landscape, including the Isle of Skye`s iconic Cuillin mountains and coastline. The house is ideal for families or groups seeking a peaceful retreat in a beautiful location.
+              Hillside House in Elgol offers a spacious holiday home with three
+              bedrooms and a bathroom. The property is pet-friendly and includes a
+              fully equipped kitchen, dining area, and comfortable living spaces.
+              Guests can enjoy stunning views of the surrounding landscape,
+              including the Isle of Skye`s iconic Cuillin mountains and coastline.
+              The house is ideal for families or groups seeking a peaceful retreat
+              in a beautiful location.
             </p>
           </div>
           <div className="w-full max-w-md space-y-4 my-auto px-6">
@@ -118,7 +124,11 @@ export default function About() {
               LOCATION
             </h2>
             <p className=" text-lg font-medium leading-relaxed px-8 sm:px-18 pb-10">
-              Elgol is a charming village on the Isle of Skye, known for its stunning coastal views and proximity to the Cuillin mountain range. It offers a tranquil setting with opportunities for hiking, wildlife watching, and exploring nearby attractions such as Loch Coruisk and the Skye Boat Trips.
+              Elgol is a charming village on the Isle of Skye, known for its
+              stunning coastal views and proximity to the Cuillin mountain range.
+              It offers a tranquil setting with opportunities for hiking, wildlife
+              watching, and exploring nearby attractions such as Loch Coruisk and
+              Skye Boat Trips.
             </p>
           </div>
           <div className="w-full bg-secondary/30 relative justify-center mx-auto aspect-video overflow-hidden rounded-sm h-full">
@@ -158,18 +168,18 @@ export default function About() {
           </h2>
           <p className="text-foreground text-lg font-medium leading-relaxed px-6 ">
             Booking Hillside House is quick and easy with our online booking
-            calendar. Simply select your arrival day followed by the number of
-            nights you wish to stay to be directed to our online booking form.
-            Hillside House is available to rent throughout the year and we look
+            calendar. Simply select your arrival day, followed by the number of
+            nights you wish to stay, to be directed to our online booking form.
+            Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
-            questions or wish to discuss booking Hillside House please contact
+            questions or wish to discuss booking Hillside House, please contact
             us via email or on ***.
           </p>
           <div className="w-full flex mx-auto mt-6 justify-center">
         <Button>
           <Link
             href="/book"
-            className="text-accent bg-foreground rounded-sm px-4 py-2 transistion-all duration-500"
+            className="text-accent bg-foreground rounded-sm px-4 py-2 transition-all duration-500"
           >
             VIEW CALENDAR
           </Link>
