@@ -21,7 +21,7 @@ export default function ContactButton({
   return (
     <div className="z-99">
       <Button
-        aria-label={aria}
+        aria={aria}
         className={className}
         onClick={() => setOpen(true)}
         style={style}

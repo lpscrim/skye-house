@@ -5,6 +5,7 @@ export default function Button({
   className = "",
   style,
   disabled = false,
+  aria,
 }: {
   children: React.ReactNode;
   onClick?: () => void;
@@ -12,6 +13,7 @@ export default function Button({
   className?: string;
   style?: React.CSSProperties;
   disabled?: boolean;
+  aria?: string;
 }) {
   return (
     <button
@@ -20,6 +22,7 @@ export default function Button({
       type={type}
       style={style}
       disabled={disabled}
+      aria-label={aria}
     >
       {children}
     </button>
