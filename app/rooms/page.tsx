@@ -40,6 +40,8 @@ export default function Rooms() {
                 src="/livingroom_2.avif"
                 alt="Living room"
                 fill
+                loading="eager"
+                sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
               <div className="bg-background/0 absolute inset-0" />
@@ -52,8 +54,8 @@ export default function Rooms() {
               src="/livingroom_3.avif"
               alt="Living room"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/0 absolute inset-0 " />
           </div>
@@ -62,8 +64,8 @@ export default function Rooms() {
               src="/dining_4.avif"
               alt="Window"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/15 absolute inset-0 " />
           </div>
@@ -91,6 +93,7 @@ export default function Rooms() {
                 src="/kitchen_1.avif"
                 alt="Kitchen"
                 fill
+                sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
               <div className="bg-background/5 absolute inset-0 " />
@@ -103,8 +106,8 @@ export default function Rooms() {
               src="/kitchen_2.avif"
               alt="Kitchen"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -113,8 +116,8 @@ export default function Rooms() {
               src="/kitchen_3.avif"
               alt="Kitchen"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -142,6 +145,7 @@ export default function Rooms() {
                 src="/bedroom2_4.avif"
                 alt="Master bedroom"
                 fill
+                sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
               <div className="bg-background/5 absolute inset-0 " />
@@ -154,8 +158,8 @@ export default function Rooms() {
               src="/bedroom2_1.avif"
               alt="Master bedroom"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -164,8 +168,8 @@ export default function Rooms() {
               src="/bedroom2_2.avif"
               alt="Master bedroom"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -189,6 +193,7 @@ export default function Rooms() {
                 src="/bedroom1_4.avif"
                 alt="Double bedroom"
                 fill
+                sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
               <div className="bg-background/5 absolute inset-0 " />
@@ -201,8 +206,8 @@ export default function Rooms() {
               src="/bedroom1_3.avif"
               alt="Double bedroom"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -211,8 +216,8 @@ export default function Rooms() {
               src="/bedroom1_2.avif"
               alt="Double bedroom"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -238,8 +243,8 @@ export default function Rooms() {
                 src="/bedroom3_3.avif"
                 alt="Twin bedroom"
                 fill
-                className="object-cover"
                 sizes="(min-width: 1024px) 500px, 100vw"
+                className="object-cover"
               />
               <div className="bg-background/5 absolute inset-0 " />
             </div>
@@ -251,8 +256,8 @@ export default function Rooms() {
               src="/bedroom3_2.avif"
               alt="Twin bedroom"
               fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -261,8 +266,8 @@ export default function Rooms() {
               src="/bedroom3_4.avif"
               alt="Twin bedroom"
               fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
-              sizes="100vw"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
@@ -312,6 +317,7 @@ export default function Rooms() {
               src="/outside_2.avif"
               alt=""
               fill
+              sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
           </div>
@@ -320,6 +326,7 @@ export default function Rooms() {
               src="/outside_4.avif"
               alt=""
               fill
+              sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
           </div>
@@ -351,6 +358,7 @@ export default function Rooms() {
               src="/skye_1.avif"
               alt="Elgol harbour"
               fill
+              sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -360,6 +368,7 @@ export default function Rooms() {
               src="/outside_5.avif"
               alt="Skye landscape"
               fill
+              sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>

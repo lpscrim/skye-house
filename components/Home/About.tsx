@@ -56,8 +56,9 @@ export default function About() {
           <div className="md:col-span-2 bg-secondary/30 relative aspect-video md:aspect-auto overflow-hidden rounded-sm">
             <Image
               src="/window2.svg"
-              alt=""
+              alt="Window view in Hillside House"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="h-full w-full object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -65,8 +66,9 @@ export default function About() {
           <div className="hidden md:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/window.webp"
-              alt=""
+              alt="Window view in Hillside House"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="h-full w-full object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -78,8 +80,9 @@ export default function About() {
           <div className=" hidden md:flex bg-secondary/30 relative aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/hall_1.avif"
-              alt=""
+              alt="Hallway in Hillside House"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="h-full w-full object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -87,8 +90,9 @@ export default function About() {
           <div className="md:col-span-2 bg-secondary/30 relative aspect-video md:aspect-auto overflow-hidden rounded-sm">
             <Image
               src="/bedroom2_1.avif"
-              alt=""
+              alt="Bedroom in Hillside House"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="h-full w-full object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -100,8 +104,9 @@ export default function About() {
           <div className="md:col-span-2 bg-secondary/30 aspect-video md:aspect-auto relative overflow-hidden rounded-sm">
             <Image
               src="/dining_4.avif"
-              alt=""
+              alt="Dining area in Hillside House"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="h-full w-full object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -109,8 +114,9 @@ export default function About() {
           <div className="hidden md:flex bg-secondary/30 relative aspect-video md:aspect-3/4 overflow-hidden rounded-sm">
             <Image
               src="/bedroom1_4.avif"
-              alt=""
+              alt="Bedroom view in Hillside House"
               fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="h-full w-full object-cover"
             />
             <div className="bg-background/5 absolute inset-0"></div>
@@ -134,8 +140,9 @@ export default function About() {
           <div className="w-full bg-secondary/30 relative justify-center mx-auto aspect-video overflow-hidden rounded-sm h-full">
             <Image
               src="/skye_1.avif"
-              alt=""
+              alt="Scenic view of the Isle of Skye"
               fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="h-full w-full object-cover"
             />
           </div>
@@ -145,8 +152,10 @@ export default function About() {
             <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
               <Image
                 src="/exterior1.svg"
-                alt=""
+                alt="Exterior view of Hillside House"
                 fill
+                quality={75}
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="h-full w-full object-cover"
               />
               <div className="bg-background/5 absolute inset-0"></div>
@@ -154,8 +163,9 @@ export default function About() {
             <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
               <Image
                 src="/coo.jpg"
-                alt=""
+                alt="Highland cow near Hillside House"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="h-full w-full object-cover"
               />
               <div className="bg-background/5 absolute inset-0"></div>

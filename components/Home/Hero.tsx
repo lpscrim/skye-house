@@ -8,6 +8,7 @@ import Image from "next/image";
             src="/main1.jfif"
             alt="living room"
             fill
+            loading="eager"
             className=" object-cover brightness-115"
           />
         </div>
