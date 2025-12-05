@@ -142,6 +142,7 @@ export default function About() {
               src="/skye_1.avif"
               alt="Scenic view of the Isle of Skye"
               fill
+              quality={75}
               sizes="(max-width: 768px) 100vw, 50vw"
               className="h-full w-full object-cover"
             />
@@ -165,6 +166,7 @@ export default function About() {
                 src="/coo.jpg"
                 alt="Highland cow near Hillside House"
                 fill
+                quality={75}
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="h-full w-full object-cover"
               />
