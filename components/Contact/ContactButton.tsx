@@ -9,16 +9,19 @@ export default function ContactButton({
   children,
   className,
   style,
+  aria,
 }: Readonly<{
   children: React.ReactNode;
   className?: string;
   style?: React.CSSProperties;
+  aria?: string;
 }>) {
   const [open, setOpen] = useState(false);
 
   return (
     <div className="z-99">
       <Button
+        aria-label={aria}
         className={className}
         onClick={() => setOpen(true)}
         style={style}
