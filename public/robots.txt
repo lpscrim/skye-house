@@ -1,0 +1,3 @@
+User-Agent: *
+Allow: /
+Sitemap: https://hillside-house.co.uk/sitemap.xml
