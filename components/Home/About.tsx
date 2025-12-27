@@ -187,7 +187,7 @@ export default function About() {
             href="mailto:hillsidehouse@gmail.com"
             className="hover:underline transition"
           >
-            <span className="underline">email:</span>{" "}
+            <span className="underline">email</span>{" "}
 
           </a> or on +447934023720.
           </p>
