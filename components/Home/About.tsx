@@ -179,9 +179,7 @@ export default function About() {
             BOOKING
           </h2>
           <p className="text-foreground text-lg font-medium leading-relaxed px-6 ">
-            Booking Hillside House is quick and easy with our online booking
-            calendar. Simply select your arrival day, followed by the number of
-            nights you wish to stay, to be directed to our online booking form.
+
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
             questions or wish to discuss booking Hillside House, please contact
