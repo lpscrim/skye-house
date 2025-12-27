@@ -1,28 +1,29 @@
-import { MetadataRoute } from 'next'
+import type { MetadataRoute } from "next";
+
+import { getSiteUrl } from "./lib/siteUrl";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://hillside-house.co.uk' // Update to actual domain
+  const baseUrl = getSiteUrl();
+  const lastModified = new Date();
 
-  const staticPages = [
+  return [
     {
       url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
+      lastModified,
+      changeFrequency: "monthly",
       priority: 1,
     },
     {
       url: `${baseUrl}/rooms`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
+      lastModified,
+      changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/book`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
+      lastModified,
+      changeFrequency: "monthly",
       priority: 0.8,
     },
-  ]
-
-  return staticPages
+  ];
 }

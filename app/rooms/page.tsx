@@ -1,4 +1,21 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "Rooms & Features | Hillside House",
+  description:
+    "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
+  alternates: {
+    canonical: "/rooms",
+  },
+  openGraph: {
+    title: "Rooms & Features | Hillside House",
+    description:
+      "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
+    url: "/rooms",
+    type: "website",
+  },
+};
 
 export default function Rooms() {
   return (

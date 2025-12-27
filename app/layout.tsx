@@ -5,6 +5,8 @@ import Header from "../components/Layout/Header";
 import Footer from "../components/Layout/Footer";
 import LenisScroll from "../components/Animations/LenisScroll";
 
+import { getSiteUrl } from "./lib/siteUrl";
+
 
 const notoSans = Noto_Sans_Gothic({
   variable: "--font-noto-sans",
@@ -45,6 +47,11 @@ export const metadata: Metadata = {
   title: "Hillside House",
   description: "HillSide House Rental property in Elgol, Skye, Scotland.",
 
+  metadataBase: new URL(getSiteUrl()),
+  alternates: {
+    canonical: "/",
+  },
+
   keywords: 'B and B, BnB, Bed and Breakfast, Skye, Isle of Skye, Elgol, Hillside House, Holiday Rental, Vacation Rental, Scottish Highlands, Cozy Accommodation, Scenic Views, Outdoor Activities, Hiking, Fishing, Nature Retreat, Family Friendly, Pet Friendly, Self-Catering, Traditional Scottish Experience',
   authors: [
     { name: 'Hillside House' },
@@ -62,7 +69,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Hillside House',
     description: 'HillSide House Rental property in Elgol, Skye, Scotland.',
-    url: 'https://hillside-house.co.uk', /* Update to actual URL */
+    url: "/",
     siteName: 'Hillside House',
     locale: 'en_GB',
     type: 'website',
@@ -77,9 +84,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <meta name="description" content="HillSide House Rental property in Elgol, Skye, Scotland." />
-      </head>
       <body
         className={` min-h-lvh overflow-x-hidden ${josefinSans.variable} ${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
       >

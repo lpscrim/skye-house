@@ -1,6 +1,23 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import BookingWidget from "@/components/Book/BookingWidget";
 import ContactButton from "@/components/Contact/ContactButton";
+
+export const metadata: Metadata = {
+  title: "Book Your Stay | Hillside House",
+  description:
+    "Book your stay at Hillside House in Elgol, Isle of Skye. Contact us directly to reserve dates or book instantly via Airbnb.",
+  alternates: {
+    canonical: "/book",
+  },
+  openGraph: {
+    title: "Book Your Stay | Hillside House",
+    description:
+      "Book your stay at Hillside House in Elgol, Isle of Skye. Contact us directly to reserve dates or book instantly via Airbnb.",
+    url: "/book",
+    type: "website",
+  },
+};
 
 export default function Book() {
   return (
