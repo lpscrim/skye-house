@@ -185,7 +185,13 @@ export default function About() {
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
             questions or wish to discuss booking Hillside House, please contact
-            us via email or on ***.
+            us via <a
+            href="mailto:hillsidehouse@gmail.com"
+            className="hover:underline transition"
+          >
+            <span className="font-semibold text-xs sm:text-sm">email:</span>{" "}
+
+          </a> or on +447934023720.
           </p>
           <div className="w-full flex mx-auto mt-6 justify-center">
         <Button>
