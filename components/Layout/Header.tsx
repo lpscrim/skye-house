@@ -62,7 +62,7 @@ export default function Header() {
               isFixed ? "opacity-100" : "opacity-0"
             } flex xl:pl-10 items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}
           >
-            <div className="hidden sm:block mt-1 font-light text-md lg:text-lg text-accent font-itc-eras text-center tracking-widest">
+            <div className="hidden xl:block mt-1 font-light text-md lg:text-lg text-accent font-itc-eras text-center tracking-widest">
               <AnimateText text="Hillside House" />
             </div>
 
@@ -87,7 +87,7 @@ export default function Header() {
             <Button>
               <Link
                 href="/book"
-                className="hover:brightness-150 rounded-xs pt-1 px-2 animated-border transistion-all duration-500"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
               >
                 BOOK
               </Link>
