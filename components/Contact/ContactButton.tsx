@@ -19,7 +19,7 @@ export default function ContactButton({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="z-99">
+    <span className="inline-flex">
       <Button
         aria={aria}
         className={className}
@@ -30,6 +30,6 @@ export default function ContactButton({
       </Button>
 
       <Contact open={open} setOpen={setOpen} />
-    </div>
+    </span>
   );
 }

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Button from "../UI/Button";
+import ContactButton from "../Contact/ContactButton";
 
 export default function About() {
   return (
@@ -182,14 +183,13 @@ export default function About() {
 
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
-            questions or wish to discuss booking Hillside House, please contact
-            us via <a
-            href="mailto:hillsidehouse@gmail.com"
-            className="hover:underline transition"
-          >
-            <span className="underline">email</span>{" "}
-
-          </a> or on +447934023720.
+            questions or wish to discuss booking Hillside House, please 
+            <ContactButton aria="Contact" aria-label="Contact" className="ml-2 mr-1 px-2 border rounded-md shadow-none hover:bg-accent transition-all duration-300">
+              <span className="">contact us</span>
+            </ContactButton> or call on 
+            <a href="tel:+447934023720" className="hover:underline transition mx-2">
+            +447934023720
+          </a>.
           </p>
           <div className="w-full flex mx-auto mt-6 justify-center">
         <Button>
@@ -197,7 +197,7 @@ export default function About() {
             href="/book"
             className="text-accent bg-foreground rounded-sm px-4 py-2 transition-all duration-500"
           >
-            VIEW CALENDAR
+            BOOK
           </Link>
         </Button>
         </div>
