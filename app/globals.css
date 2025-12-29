@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "../public/font/itc-eras-ultra-webfont/style.css";
+@import "../public/font/simplifica-webfont/style.css";
 
 
 @theme {
@@ -39,6 +40,7 @@
   --font-roboto: var(--font-roboto);
   --font-noto-sans: var(--font-noto-sans);
   --font-itc-eras: 'ITC Eras Light Regular', sans-serif;
+  --font-simplifica: 'Simplifica', sans-serif;
 }
 
 body {
@@ -57,8 +59,14 @@ H1, H2, H6 {
 }
 
 #title {
-  font-family: var(--font-itc-eras), Helvetica, sans-serif;
+  font-family: var(--font-simplifica), Helvetica, sans-serif;
   font-weight: 500;
+  letter-spacing: 0.4rem;
+}
+#subtitle {
+  font-family: var(--font-simplifica), Helvetica, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
 }
 
 

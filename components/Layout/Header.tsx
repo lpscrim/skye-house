@@ -38,7 +38,7 @@ export default function Header() {
       <div
         className={`${
           isFixed ? "hidden" : "block"
-        } w-full bg-foreground/75 pt-10 pb-4 pointer-events-none`}
+        } w-full bg-foreground/89 pt-10 pb-4 pointer-events-none`}
       >
         <div
           id="title"
@@ -46,13 +46,13 @@ export default function Header() {
         >
           <AnimateText text="Hillside House" />
         </div>
-        <div className="text-center mt-3 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/70 italic">
+        <div id="subtitle" className="text-center mt-3 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/70 italic">
           <AnimateText text="Elgol, Isle of Skye" />
         </div>
       </div>
       <nav
         aria-label="Global"
-        className="bg-foreground/75 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-4 sm:px-8 max"
+        className="bg-foreground/89 mx-auto flex w-full items-center overflow-hidden justify-end px-2 py-4 sm:px-8 max"
       >
         <div
           className={`flex text-accent w-full items-center justify-center  relative`}
@@ -96,8 +96,8 @@ export default function Header() {
               <EnvelopeIcon className="size-5 sm:size-6 lg:size-7" />
             </ContactButton>
           </div>
-          <div className="flex items-center absolute right-3 sm:right-0 gap-x-4 xl:pr-10 mt-0.5">
-            <ContactButton aria="Contact" aria-label="Contact" className="hidden sm:block rounded-md shadow-none hover:shadow-none">
+          <div className="hidden sm:flex items-center absolute right-3 sm:right-0 gap-x-4 xl:pr-10 mt-0.5">
+            <ContactButton aria="Contact" aria-label="Contact" className="rounded-md shadow-none hover:shadow-none">
               <EnvelopeIcon className="size-5 sm:size-6 lg:size-7" />
             </ContactButton>
           </div>
