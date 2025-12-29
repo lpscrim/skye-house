@@ -62,12 +62,12 @@ export default function Header() {
               isFixed ? "opacity-100" : "opacity-0"
             } flex xl:pl-10 items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}
           >
-            <div className="hidden xl:block mt-1 font-light text-md lg:text-lg text-accent font-itc-eras text-center tracking-widest">
+            <div className="hidden xl:block mt-1 font-light text-md lg:text-lg text-accent font-simplifica text-center tracking-widest">
               <AnimateText text="Hillside House" />
             </div>
 
           </div>
-          <div className="font-josefin-sans  mt-1 text-base/6 lg:text-lg/6 gap-x-8 items-center flex">
+          <div className="font-josefin-sans ml-5 mt-1 text-base/6 lg:text-lg/6 gap-x-8 items-center flex">
             <Button>
               <Link
                 href="/"
@@ -96,7 +96,7 @@ export default function Header() {
               <EnvelopeIcon className="size-5 sm:size-6 lg:size-7" />
             </ContactButton>
           </div>
-          <div className="hidden sm:flex items-center absolute right-3 sm:right-0 gap-x-4 xl:pr-10 mt-0.5">
+          <div className="hidden sm:flex items-center absolute right-3 sm:right-0 xl:pr-10 mt-0.5">
             <ContactButton aria="Contact" aria-label="Contact" className="rounded-md shadow-none hover:shadow-none">
               <EnvelopeIcon className="size-5 sm:size-6 lg:size-7" />
             </ContactButton>
