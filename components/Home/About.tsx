@@ -184,7 +184,7 @@ export default function About() {
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
             questions or wish to discuss booking Hillside House, please 
-            <ContactButton aria="Contact" aria-label="Contact" className="px-2 rounded-md shadow-none hover:bg-accent transition-all duration-300">
+            <ContactButton aria="Contact" aria-label="Contact" className="px-2 ml-1 rounded-md shadow-none hover:bg-accent transition-all duration-300">
               <span>contact us</span>
             </ContactButton> or call on 
             <a href="tel:+447934023720" className="hover:underline transition mx-2">
