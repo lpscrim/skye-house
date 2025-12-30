@@ -175,7 +175,7 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-4xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
+        <div className="max-w-3xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
           <h2 className="text-foreground text-lg pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
@@ -184,8 +184,8 @@ export default function About() {
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
             questions or wish to discuss booking Hillside House, please 
-            <ContactButton aria="Contact" aria-label="Contact" className="ml-2 mr-1 px-2 border rounded-md shadow-none hover:bg-accent transition-all duration-300">
-              <span className="">contact us</span>
+            <ContactButton aria="Contact" aria-label="Contact" className="px-2 rounded-md shadow-none hover:bg-accent transition-all duration-300">
+              <span>contact us</span>
             </ContactButton> or call on 
             <a href="tel:+447934023720" className="hover:underline transition mx-2">
             +447934023720
