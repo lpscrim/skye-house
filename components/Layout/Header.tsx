@@ -67,7 +67,7 @@ export default function Header() {
             </div>
 
           </div>
-          <div className="font-josefin-sans ml-5 mt-1 text-base/6 lg:text-lg/6 gap-x-8 items-center flex">
+          <div className="nav ml-5 xl:ml-12 mt-1 text-base/6 lg:text-lg/6 gap-x-8 xl:gap-x-16 items-center flex">
             <Button>
               <Link
                 href="/"

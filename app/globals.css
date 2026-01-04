@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@import "../public/font/itc-eras-ultra-webfont/style.css";
 @import "../public/font/simplifica-webfont/style.css";
+@import "../public/font/Jost/style.css";
 
 
 @theme {
@@ -16,11 +16,8 @@
   --font-mono: var(--font-geist-mono);
   --font-karla: var(--font-karla);
   --font-josefin-sans: var(--font-josefin-sans);
-  --font-anek-devanagari: var(--font-anek-devanagari);
-  --font-roboto: var(--font-roboto);
-  --font-noto-sans: var(--font-noto-sans);
-  --font-itc-eras: 'ITC Eras Light Regular', sans-serif;
-
+  --font-simplifica: 'Simplifica', sans-serif;
+  --font-jost: 'Jost', sans-serif;
 }
 
 :root {
@@ -36,11 +33,8 @@
   --font-mono: var(--font-geist-mono);
   --font-karla: var(--font-karla);
   --font-josefin-sans: var(--font-josefin-sans);
-  --font-anek-devanagari: var(--font-anek-devanagari);
-  --font-roboto: var(--font-roboto);
-  --font-noto-sans: var(--font-noto-sans);
-  --font-itc-eras: 'ITC Eras Light Regular', sans-serif;
   --font-simplifica: 'Simplifica', sans-serif;
+  --font-jost: 'Jost', sans-serif;
 }
 
 body {
@@ -49,13 +43,15 @@ body {
   font-family: var(--font-karla), Helvetica, sans-serif;
 }
 
- H3, H4, H5 {
-  font-family: var(--font-geist-sans), Helvetica, sans-serif;
-}
-
-H1, H2, H6 {
+H1, H2, H6, H3, H4, H5 {
   font-family: var(--font-josefin-sans), Helvetica, sans-serif;
   
+}
+
+.nav {
+  font-family: var(--font-jost), Helvetica, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.075rem;
 }
 
 #title {

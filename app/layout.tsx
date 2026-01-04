@@ -8,32 +8,11 @@ import LenisScroll from "../components/Animations/LenisScroll";
 import { getSiteUrl } from "./lib/siteUrl";
 
 
-const notoSans = Noto_Sans_Gothic({
-  variable: "--font-noto-sans",
-  subsets: ["latin"],
-  weight: ["400"],
-  display: 'swap',
-});
-
-const roboto = Roboto({
-  variable: "--font-roboto",
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  display: 'swap',
-});
-
 const karla = Karla({
   variable: "--font-karla",
   subsets: ["latin"],
   weight: ["400", "600"],
   display: 'swap',
-});
-
-const anekDevanagari = Anek_Devanagari({
-  variable: "--font-anek-devanagari",
-  subsets: ["latin"],
-  weight: ["200", "400", "600"],
-  display: 'block',
 });
 
 const josefinSans = Josefin_Sans({
@@ -85,7 +64,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`bg-foreground min-h-lvh overflow-x-hidden ${josefinSans.variable} ${anekDevanagari.variable} ${notoSans.variable} ${roboto.variable} ${karla.variable} antialiased`}
+        className={`bg-foreground min-h-lvh overflow-x-hidden ${josefinSans.variable} ${karla.variable} antialiased`}
       >
         <LenisScroll />
         <Header />

@@ -5,14 +5,14 @@ import ContactButton from "../Contact/ContactButton";
 
 export default function About() {
   return (
-    <section id="about" className="container mx-auto space-y-4 px-0 sm:px-2 pt-12">
+    <section id="about" className="container mx-auto space-y-4 px-0 sm:px-2 pt-12 lg:pt-24">
       <div className="pb-8 md:pb-12">
         <div className="flex flex-col gap-y-12 items-center mx-auto lg:flex-row lg:items-start lg:justify-between py-8">
           <div className="flex-1 px-6 ">
-            <h1 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
+            <h1 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl xl:text-6xl">
               Cosy House on Skye
             </h1>
-            <p className="text-foreground mt-8 mx-auto max-w-4xl text-lg xl:text-xl font-medium leading-relaxed ">
+            <p className="text-foreground mt-8 xl:mt-14 mx-auto max-w-4xl text-lg xl:text-xl font-medium leading-relaxed ">
               Hillside House in Elgol offers a spacious holiday home with three
               bedrooms and a bathroom. The property is pet-friendly and includes a
               fully equipped kitchen, dining area, and comfortable living spaces.
@@ -127,10 +127,10 @@ export default function About() {
       <div className="py-0 xl:py-16 space-y-4">
         <div className="grid grid-cols-1 gap-4 xl:grid-cols-2 md:items-start md:justify-between">
           <div className="max-w-4xl sm:mx-auto bg-foreground text-background rounded-md mb-8 md:mb-12 h-full ">
-            <h2 className=" text-lg pt-11 pb-6 px-6 sm:px-14 font-semibold tracking-wide">
+            <h2 className=" text-lg xl:text-xl pt-11 pb-6 px-6 sm:px-14 font-semibold tracking-wide">
               LOCATION
             </h2>
-            <p className=" text-lg font-medium leading-relaxed px-8 sm:px-18 pb-10">
+            <p className=" text-lg xl:text-xl font-medium leading-relaxed px-8 sm:px-18 pb-10">
               Elgol is a charming village on the Isle of Skye, known for its
               stunning coastal views and proximity to the Cuillin mountain range.
               It offers a tranquil setting with opportunities for hiking, wildlife
@@ -176,10 +176,10 @@ export default function About() {
           </div>
         </div>
         <div className="max-w-3xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
-          <h2 className="text-foreground text-lg pb-2 px-4 font-semibold tracking-wide">
+          <h2 className="text-foreground text-lg xl:text-xl pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
-          <p className="text-foreground text-lg font-medium leading-relaxed px-6 ">
+          <p className="text-foreground text-lg xl:text-xl font-medium leading-relaxed px-6 ">
 
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
