@@ -7,14 +7,14 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row gap-2 sm:gap-8 items-center">
           <a
             href="mailto:hillsidehouse@gmail.com"
-            className="hover:underline transition"
+            className="hover:underline transition text-sm sm:text-base"
           >
-            <span className="font-semibold text-xs sm:text-sm">Email:</span>{" "}
+            <span className="font-semibold ">Email:</span>{" "}
             hillsidehouse@gmail.com
           </a>
           <span className="hidden sm:inline-block text-accent/40">|</span>
-          <a href="tel:+447934023720" className="hover:underline transition">
-            <span className="font-semibold text-xs sm:text-sm">Phone:</span>{" "}
+          <a href="tel:+447934023720" className="hover:underline transition text-sm sm:text-base">
+            <span className="font-semibold ">Phone:</span>{" "}
             +447934023720
           </a>
         </div>
