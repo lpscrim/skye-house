@@ -16,7 +16,7 @@ import Image from "next/image";
             alt="living room"
             fill
             loading="eager"
-            className=" object-cover brightness-115 object-[60%_center] hidden sm:block"
+            className=" object-cover brightness-105 object-[60%_center] hidden sm:block"
           />
         </div>
         </section>
