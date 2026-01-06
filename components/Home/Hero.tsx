@@ -5,7 +5,7 @@ import Image from "next/image";
         <section id="hero" className="w-lvw flex flex-col items-center justify-center ">
         <div className="w-lvw h-svh relative">  
           <Image
-            src="/Hero_1.webp"
+            src="/Hero_2.webp"
             alt="living room"
             fill
             loading="eager"
