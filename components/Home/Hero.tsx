@@ -4,13 +4,19 @@ import Image from "next/image";
       return (
         <section id="hero" className="w-lvw flex flex-col items-center justify-center ">
         <div className="w-lvw h-svh relative">  
-
+          <Image
+            src="/Hero_1.webp"
+            alt="living room"
+            fill
+            loading="eager"
+            className=" object-cover brightness-115 object-[70%_center] sm:hidden"
+          />
           <Image
             src="/main1.webp"
             alt="living room"
             fill
             loading="eager"
-            className=" object-cover brightness-115 object-[66%_center]"
+            className=" object-cover brightness-115 object-[60%_center] hidden sm:block"
           />
         </div>
         </section>
