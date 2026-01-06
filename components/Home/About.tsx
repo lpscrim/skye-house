@@ -59,6 +59,7 @@ export default function About() {
               src="/window2.svg"
               alt="Window view in Hillside House"
               fill
+              priority
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="h-full w-full object-cover"
             />
@@ -69,6 +70,7 @@ export default function About() {
               src="/window.webp"
               alt="Window view in Hillside House"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="h-full w-full object-cover"
             />
@@ -83,6 +85,7 @@ export default function About() {
               src="/hall_1.avif"
               alt="Hallway in Hillside House"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="h-full w-full object-cover"
             />
@@ -93,6 +96,7 @@ export default function About() {
               src="/bedroom2_1.avif"
               alt="Bedroom in Hillside House"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="h-full w-full object-cover"
             />
@@ -107,6 +111,7 @@ export default function About() {
               src="/dining_4.avif"
               alt="Dining area in Hillside House"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="h-full w-full object-cover"
             />
@@ -117,6 +122,7 @@ export default function About() {
               src="/bedroom1_4.avif"
               alt="Bedroom view in Hillside House"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="h-full w-full object-cover"
             />
@@ -143,7 +149,7 @@ export default function About() {
               src="/skye_1.avif"
               alt="Scenic view of the Isle of Skye"
               fill
-              quality={75}
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, 50vw"
               className="h-full w-full object-cover"
             />
@@ -156,7 +162,7 @@ export default function About() {
                 src="/exterior1.svg"
                 alt="Exterior view of Hillside House"
                 fill
-                quality={75}
+                loading="lazy"
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="h-full w-full object-cover"
               />
@@ -167,7 +173,7 @@ export default function About() {
                 src="/coo.jpg"
                 alt="Highland cow near Hillside House"
                 fill
-                quality={75}
+                loading="lazy"
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="h-full w-full object-cover"
               />
