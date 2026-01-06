@@ -6,11 +6,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto flex flex-col gap-6 items-center">
         <div className="flex flex-col sm:flex-row gap-2 sm:gap-8 items-center">
           <a
-            href="mailto:hillsidehouse@gmail.com"
+            href="mailto: hillsidehouse.elgol@gmail.com"
             className="hover:underline transition text-sm sm:text-base"
           >
             <span className="font-semibold ">Email:</span>{" "}
-            hillsidehouse@gmail.com
+             hillsidehouse.elgol@gmail.com
           </a>
           <span className="hidden sm:inline-block text-accent/40">|</span>
           <a href="tel:+447934023720" className="hover:underline transition text-sm sm:text-base">
