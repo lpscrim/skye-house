@@ -9,7 +9,7 @@ import Image from "next/image";
             alt="living room"
             fill
             loading="eager"
-            className=" object-cover brightness-115 object-[70%_center] sm:hidden"
+            className=" object-cover brightness-105 object-[70%_center] sm:hidden"
           />
           <Image
             src="/main1.webp"
