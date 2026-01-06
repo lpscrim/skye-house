@@ -57,7 +57,7 @@ export default function Rooms() {
                 src="/livingroom_2.avif"
                 alt="Living room"
                 fill
-                loading="eager"
+                priority
                 sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
@@ -162,6 +162,7 @@ export default function Rooms() {
                 src="/bedroom2_4.avif"
                 alt="Master bedroom"
                 fill
+                loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
@@ -175,6 +176,7 @@ export default function Rooms() {
               src="/bedroom2_1.avif"
               alt="Master bedroom"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
             />
@@ -185,6 +187,7 @@ export default function Rooms() {
               src="/bedroom2_2.avif"
               alt="Master bedroom"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
             />
@@ -210,6 +213,7 @@ export default function Rooms() {
                 src="/bedroom1_4.avif"
                 alt="Double bedroom"
                 fill
+                loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
@@ -223,6 +227,7 @@ export default function Rooms() {
               src="/bedroom1_3.avif"
               alt="Double bedroom"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
             />
@@ -233,6 +238,7 @@ export default function Rooms() {
               src="/bedroom1_2.avif"
               alt="Double bedroom"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
             />
@@ -260,6 +266,7 @@ export default function Rooms() {
                 src="/bedroom3_3.avif"
                 alt="Twin bedroom"
                 fill
+                loading="lazy"
                 sizes="(min-width: 1024px) 500px, 100vw"
                 className="object-cover"
               />
@@ -273,6 +280,7 @@ export default function Rooms() {
               src="/bedroom3_2.avif"
               alt="Twin bedroom"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
             />
@@ -283,6 +291,7 @@ export default function Rooms() {
               src="/bedroom3_4.avif"
               alt="Twin bedroom"
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
             />
@@ -307,6 +316,7 @@ export default function Rooms() {
             src="/bathroom_3.avif"
             alt="Bathroom"
             fill
+            loading="lazy"
             sizes="(min-width: 1024px) 500px, 100vw"
             className="rounded-sm object-cover"
           />
@@ -334,6 +344,7 @@ export default function Rooms() {
               src="/outside_2.avif"
               alt=""
               fill
+              loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
@@ -343,6 +354,7 @@ export default function Rooms() {
               src="/outside_4.avif"
               alt=""
               fill
+              loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
@@ -375,6 +387,7 @@ export default function Rooms() {
               src="/skye_1.avif"
               alt="Elgol harbour"
               fill
+              loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
@@ -385,6 +398,7 @@ export default function Rooms() {
               src="/outside_5.avif"
               alt="Skye landscape"
               fill
+              loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
               className="rounded-sm object-cover"
             />
