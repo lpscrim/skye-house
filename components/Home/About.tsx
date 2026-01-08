@@ -186,25 +186,28 @@ export default function About() {
             BOOKING
           </h2>
           <p className="text-foreground text-lg xl:text-xl font-medium leading-relaxed px-6 ">
-
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
-            questions or wish to book Hillside House directly, please click below. 
-            Otherwise if you want to secure your stay immediately, you can visit our page at 
-            <Link 
-                href="https://www.airbnb.com/rooms/903675085739112721"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline ml-1">airbnb.
-            </Link>
+            questions or wish to book Hillside House directly, please get in touch below.
           </p>
           <div className="w-full flex mx-auto mt-6 justify-center">
-          <ContactButton aria="Contact" aria-label="Contact"
-            className="text-accent font-semibold bg-foreground rounded-sm px-4 my-6 py-2 transition-all duration-500"
-          >
-            BOOK NOW
-          </ContactButton>
-        </div>
+            <ContactButton aria="Contact" aria-label="Contact"
+              className="text-accent font-semibold bg-foreground rounded-sm px-6 my-6 py-3 transition-all duration-500"
+            >
+              BOOK NOW
+            </ContactButton>
+          </div>
+          <p className="text-foreground/60 text-sm text-center px-6">
+            To secure immediately you can visit us at {" "}
+            <Link 
+              href="https://www.airbnb.com/rooms/903675085739112721"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-foreground transition-colors"
+            >
+              Airbnb
+            </Link>
+          </p>
         </div>
         
       </div>
