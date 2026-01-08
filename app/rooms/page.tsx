@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function Rooms() {
   return (
-    <section id="rooms" className="container mx-auto space-y-16 px-2 pt-12">
+    <section id="rooms" className="container mx-auto space-y-16 px-2 py-16 lg:py-32">
       <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
         <div className="px-4 ">
           <h2 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">

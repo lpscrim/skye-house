@@ -2,7 +2,7 @@ import AnimateMe from "../Animations/AnimateMe";
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-foreground/90 text-background pb-6 pt-10 px-4 sm:px-8 mt-12 sm:mt-16">
+    <footer className="w-full bg-foreground/90 text-background pb-6 pt-10 px-4 sm:px-8">
       <div className="max-w-7xl mx-auto flex flex-col gap-6 items-center">
         <div className="flex flex-col sm:flex-row gap-2 sm:gap-8 items-center">
           <a

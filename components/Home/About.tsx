@@ -1,12 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import Button from "../UI/Button";
 import ContactButton from "../Contact/ContactButton";
 
 export default function About() {
   return (
     <section id="about" className="container mx-auto space-y-4 px-0 sm:px-2 pt-12 lg:pt-24">
-      <div className="pb-8 md:pb-12">
+      <div className="">
         <div className="flex flex-col gap-y-12 items-center mx-auto lg:flex-row lg:items-start lg:justify-between py-8">
           <div className="flex-1 px-6 ">
             <h1 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl xl:text-6xl">
@@ -181,7 +180,7 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div id="book" className="max-w-3xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
+        <div id="book" className="max-w-3xl bg-white/50 sm:mx-auto border px-4 py-10 rounded-md my-16 lg:my-32 space-y-4">
           <h2 className="text-foreground text-lg xl:text-xl pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
