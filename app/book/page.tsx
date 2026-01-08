@@ -44,7 +44,7 @@ export default function Book() {
                 href="https://www.airbnb.com/rooms/903675085739112721"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-secondary underline hover:text-foreground /80 transition"
+                className="text-secondary underline hover:text-foreground/80 transition"
               >Here</Link> {" "}
               via Airbnb to immediately reserve your dates.
             </p>

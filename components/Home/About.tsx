@@ -181,7 +181,7 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="max-w-3xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
+        <div id="book" className="max-w-3xl sm:mx-auto border px-4 py-10 rounded-md mt-16 space-y-4">
           <h2 className="text-foreground text-lg xl:text-xl pb-2 px-4 font-semibold tracking-wide">
             BOOKING
           </h2>
@@ -189,23 +189,21 @@ export default function About() {
 
             Hillside House is available to rent throughout the year, and we look
             forward to welcoming you in the near future. If you have any
-            questions or wish to discuss booking Hillside House, please 
-            <ContactButton aria="Contact" aria-label="Contact" className="px-2 ml-1 rounded-md shadow-none hover:bg-accent transition-all duration-300">
-              <span>contact us</span>
-            </ContactButton> or call on 
-            <a href="tel:+447934023720" className="hover:underline transition mx-2">
-            +447934023720
-          </a>.
+            questions or wish to book Hillside House directly, please click below. 
+            Otherwise if you want to secure your stay immediately, you can visit our page at 
+            <Link 
+                href="https://www.airbnb.com/rooms/903675085739112721"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline ml-1">airbnb.
+            </Link>
           </p>
           <div className="w-full flex mx-auto mt-6 justify-center">
-        <Button>
-          <Link
-            href="/book"
-            className="text-accent bg-foreground rounded-sm px-4 py-2 transition-all duration-500"
+          <ContactButton aria="Contact" aria-label="Contact"
+            className="text-accent font-semibold bg-foreground rounded-sm px-4 my-6 py-2 transition-all duration-500"
           >
-            BOOK
-          </Link>
-        </Button>
+            BOOK NOW
+          </ContactButton>
         </div>
         </div>
         
