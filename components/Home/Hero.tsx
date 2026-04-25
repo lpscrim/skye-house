@@ -1,24 +1,18 @@
-import Image from "next/image";
-
-    export default function Hero() {
-      return (
-        <section id="hero" className="w-lvw flex flex-col items-center justify-center ">
-        <div className="w-lvw h-svh relative">  
-          <Image
+export default function Hero() {
+  return (
+    <section id="hero" className="flex w-lvw flex-col items-center justify-center">
+      <div className="relative h-svh w-lvw overflow-hidden">
+        <h1 className="sr-only">Hillside House in Elgol, Isle of Skye</h1>
+        <picture>
+          <source media="(min-width: 640px)" srcSet="/main1.webp" />
+          <img
             src="/Hero_2.webp"
-            alt="living room"
-            fill
-            loading="eager"
-            className=" object-cover brightness-105 object-[70%_center] sm:hidden"
+            alt="Interior of Hillside House living room"
+            fetchPriority="high"
+            className="h-full w-full object-cover object-[70%_center] brightness-105 sm:object-[60%_center]"
           />
-          <Image
-            src="/main1.webp"
-            alt="living room"
-            fill
-            loading="eager"
-            className=" object-cover brightness-105 object-[60%_center] hidden sm:block"
-          />
-        </div>
-        </section>
-        );
-    }
+        </picture>
+      </div>
+    </section>
+  );
+}

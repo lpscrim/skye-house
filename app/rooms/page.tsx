@@ -22,9 +22,9 @@ export default function Rooms() {
     <section id="rooms" className="container mx-auto space-y-16 px-2 py-16 lg:py-32">
       <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
         <div className="px-4 ">
-          <h2 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
+          <h1 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
             Rooms & Features
-          </h2>
+          </h1>
           <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
             Hillside House in Elgol offers a spacious holiday home with three
             bedrooms and a bathroom. The property is pet-friendly and includes a
@@ -148,8 +148,6 @@ export default function Rooms() {
               Master Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
-            </p>
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The Master Bedroom is the largest of the three bedrooms, featuring a
               comfortable king-size bed, a large mirror, side tables, and a chair. The room also has a
@@ -342,7 +340,7 @@ export default function Rooms() {
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
               src="/outside_2.avif"
-              alt=""
+              alt="Rear garden with patio area at Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
@@ -352,7 +350,7 @@ export default function Rooms() {
           <div className="relative w-full lg:aspect-square aspect-video">
             <Image
               src="/outside_4.avif"
-              alt=""
+              alt="Outdoor view toward the Cuillin mountains from Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
