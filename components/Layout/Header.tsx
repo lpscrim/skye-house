@@ -70,7 +70,7 @@ export default function Header() {
             <Button>
               <Link
                 href="/"
-                className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 transition-all duration-500"
               >
                 HOME
               </Link>
@@ -78,7 +78,7 @@ export default function Header() {
             <Button>
               <Link
                 href="/rooms"
-                className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 transition-all duration-500"
               >
                 ROOMS
               </Link>
@@ -86,7 +86,7 @@ export default function Header() {
             <Button>
               <Link
                 href="/#book"
-                className="hover:brightness-150 rounded-xs pt-1 px-2 transistion-all duration-500"
+                className="hover:brightness-150 rounded-xs pt-1 px-2 transition-all duration-500"
               >
                 BOOK
               </Link>
