@@ -40,12 +40,7 @@ export default function About() {
             </div>
             <div className="flex items-center justify-between">
               <span className="text-foreground font-medium">YEAR ROUND</span>
-              <Link
-                href="/#book"
-                className="underline-offset-4 hover:underline text-foreground hover:text-primary font-medium p-0 h-auto"
-              >
-                VIEW DETAILS
-              </Link>
+          
             </div>
           </div>
         </div>
