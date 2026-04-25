@@ -14,7 +14,7 @@ export default function Header() {
   useEffect(() => {
 
     const handleScroll = () => {
-      if (pathname === "/rooms" || pathname === "/book") {
+      if (pathname === "/rooms") {
         setIsFixed(true);
         return;
       }
