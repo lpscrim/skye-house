@@ -28,7 +28,8 @@ export default function TextAnimation() {
   };
 
   useEffect(() => {
-    if (!animationRef.current) return;
+    const rootElement = animationRef.current;
+    if (!rootElement) return;
 
     scopeRef.current = createScope({
       root: '#horizontal-split',
@@ -94,11 +95,8 @@ export default function TextAnimation() {
       }
       
       if (scopeRef.current) {
-        const root = animationRef.current;
-        if (root) {
-          root.removeEventListener('pointerenter', scopeRef.current.methods?.onEnter);
-          root.removeEventListener('pointerleave', scopeRef.current.methods?.onLeave);
-        }
+        rootElement.removeEventListener('pointerenter', scopeRef.current.methods?.onEnter);
+        rootElement.removeEventListener('pointerleave', scopeRef.current.methods?.onLeave);
       }
     };
   }, []);

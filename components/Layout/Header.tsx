@@ -2,7 +2,6 @@
 import Button from "../UI/Button";
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import AnimateText from "../Animations/AnimateText";
 import ContactButton from "../Contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
 import { usePathname } from "next/navigation";
@@ -44,10 +43,10 @@ export default function Header() {
           id="title"
           className="text-5xl/6 md:text-6xl/8 lg:text-7xl/12 tracking-wider text-center text-background "
         >
-          <AnimateText text="Hillside House" />
+          Hillside House
         </div>
         <div id="subtitle" className="text-center mt-3 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/70 italic">
-          <AnimateText text="Elgol, Isle of Skye" />
+          Elgol, Isle of Skye
         </div>
       </div>
       <nav
@@ -63,7 +62,7 @@ export default function Header() {
             } flex xl:pl-10 items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}
           >
             <div className="hidden xl:block mt-1 font-light text-md lg:text-lg text-accent font-simplifica text-center tracking-widest">
-              <AnimateText text="Hillside House" />
+              Hillside House
             </div>
 
           </div>

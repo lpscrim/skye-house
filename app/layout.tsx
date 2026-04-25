@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Karla, Noto_Sans_Gothic, Roboto, Anek_Devanagari, Josefin_Sans } from "next/font/google";
+import { Karla, Josefin_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Layout/Header";
 import Footer from "../components/Layout/Footer";
