@@ -1,6 +1,6 @@
 "use client";
 import Button from "../UI/Button";
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import ContactButton from "../Contact/ContactButton";
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
@@ -11,32 +11,38 @@ export default function Header() {
   const pathname = usePathname();
 
   useEffect(() => {
-
     const handleScroll = () => {
       if (pathname === "/rooms") {
         setIsFixed(true);
         return;
       }
+
       const hero = document.getElementById("hero");
-      const heroHeight = hero ? hero.offsetHeight : window.innerHeight; 
-      setIsFixed(window.scrollY >= heroHeight - 60);
+      const heroHeight = hero ? hero.offsetHeight : window.innerHeight;
+      setIsFixed(window.scrollY >= heroHeight - 62);
     };
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("resize", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     handleScroll();
 
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("resize", handleScroll);
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, [pathname]);
 
   return (
     <header
       className={`${
-        isFixed ? "fixed top-0 bg-foreground/80" : "absolute bottom-0 "
-      } left-0 z-200 w-lvw  text-background transition-all duration-300`}
+        isFixed ? "fixed top-0 bg-foreground/80" : "absolute bottom-0"
+      } left-0 z-200 w-lvw text-background transition-all duration-300`}
     >
       <div
         className={`${
-          isFixed ? "hidden" : "block"
+          isFixed
+            ? "hidden"
+            : "block"
         } w-full bg-foreground/89 pt-10 pb-4 pointer-events-none`}
       >
         <div
