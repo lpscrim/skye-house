@@ -19,7 +19,7 @@ export default function Header() {
       }
       const hero = document.getElementById("hero");
       const heroHeight = hero ? hero.offsetHeight : window.innerHeight; 
-      setIsFixed(window.scrollY >= heroHeight - 52);
+      setIsFixed(window.scrollY >= heroHeight - 60);
     };
 
     window.addEventListener("scroll", handleScroll);
