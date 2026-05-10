@@ -56,23 +56,23 @@ export default function About() {
           <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm md:col-span-2 md:aspect-auto">
               <Image
-                src="/window2.svg"
+                src="/livingroom_2.avif"
                 alt="Window view from inside Hillside House"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-top"
               />
               <div className="bg-background/5 absolute inset-0"></div>
             </div>
             <div className="bg-secondary/30 relative hidden aspect-3/4 overflow-hidden rounded-sm md:flex">
               <Image
-                src="/window.webp"
+                src="/window2.avif"
                 alt="View across the Skye landscape from the house"
                 fill
                 loading="lazy"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-top"
               />
               <div className="bg-background/5 absolute inset-0"></div>
             </div>
@@ -163,7 +163,7 @@ export default function About() {
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
                 <Image
-                  src="/exterior1.svg"
+                  src="/exterior1.avif"
                   alt="Exterior view of Hillside House"
                   fill
                   loading="lazy"
@@ -174,7 +174,7 @@ export default function About() {
               </div>
               <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
                 <Image
-                  src="/coo.jpg"
+                  src="/coo.avif"
                   alt="Highland cow near Hillside House"
                   fill
                   loading="lazy"
