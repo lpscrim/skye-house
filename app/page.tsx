@@ -1,6 +1,8 @@
 import Hero from "@/components/Home/Hero";
 import About from "@/components/Home/About";
 
+export const dynamic = "force-static";
+
 export default function Home() {
   return (
     <div className="flex w-lvw font-sans">
