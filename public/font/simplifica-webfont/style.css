@@ -4,6 +4,6 @@
     font-family: 'Simplifica';
     font-style: normal;
     font-weight: normal;
-    font-display: swap;
+    font-display: optional;
     src: local('Simplifica'), url('SIMPLIFICA Typeface.woff') format('woff');
     }
