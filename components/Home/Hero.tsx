@@ -28,12 +28,13 @@ export default function Hero() {
       <div className="relative h-svh w-lvw overflow-hidden">
         <h1 className="sr-only">Hillside House in Elgol, Isle of Skye</h1>
         <picture>
-          <source media="(min-width: 640px)" srcSet={desktopSrcSet} />
+          <source media="(min-width: 640px)" srcSet={desktopSrcSet} sizes="100vw" />
           <img
             {...mobileImgProps}
             srcSet={mobileSrcSet}
+            sizes="100vw"
             decoding="async"
-            alt="image of skye house"
+            alt="Interior of Hillside House living room"
             className="h-full w-full object-cover object-[70%_center] brightness-105 sm:object-[60%_center]"
           />
         </picture>
