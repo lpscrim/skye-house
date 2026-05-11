@@ -12,14 +12,14 @@ const karla = Karla({
   variable: "--font-karla",
   subsets: ["latin"],
   weight: ["400", "600"],
-  display: 'swap',
+  display: 'optional',
 });
 
 const josefinSans = Josefin_Sans({
   variable: "--font-josefin-sans",
   subsets: ["latin"],
   weight: ["400", "600"],
-  display: 'swap',
+  display: 'optional',
 });
 
 export const metadata: Metadata = {
