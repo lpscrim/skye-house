@@ -5,6 +5,8 @@
 @theme {
   --background: #f0e8e0;
   --foreground: #0b121b;
+  --color-white: #ffffff;
+  --color-black: #000000;
   --color-background: #f0e8e0;
   --color-foreground: #0b121b;
   --color-primary: #6C9A8B;

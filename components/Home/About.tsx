@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import ContactButton from "../Contact/ContactButton";
+import Reviews from "./Reviews";
 
 export default function About() {
   return (
     <>
-      <section id="about" className="container mx-auto space-y-4 px-0 pt-12 sm:px-2 lg:pt-24">
+      <section id="about" className="container mx-auto mb-16 space-y-4 px-0 pt-12 lg:pt-24">
         <div>
           <div className="mx-auto flex flex-col items-center gap-y-12 py-8 lg:flex-row lg:items-start lg:justify-between">
             <div className="flex-1 px-6">
@@ -187,6 +188,8 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      <Reviews />
 
       <section id="book" className="container mx-auto px-4 sm:px-2">
         <div className="mx-auto my-16 max-w-3xl space-y-4 rounded-md border bg-white/50 px-4 py-10 lg:my-32">
