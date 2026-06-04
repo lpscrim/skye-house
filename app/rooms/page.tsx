@@ -1,30 +1,53 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { getSiteUrl } from "../lib/siteUrl";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Rooms & Features | Hillside House",
+  title: "Rooms & Features",
   description:
     "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
   alternates: {
     canonical: "/rooms",
   },
   openGraph: {
-    title: "Rooms & Features | Hillside House",
+    title: "Rooms & Features at Hillside House, Elgol",
     description:
       "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
     url: "/rooms",
     type: "website",
+    images: [
+      {
+        url: '/livingroom_2.avif',
+        width: 1600,
+        height: 900,
+        alt: 'Comfortable living room at Hillside House, Elgol, Isle of Skye',
+      },
+    ],
   },
 };
 
 export default function Rooms() {
+  const siteUrl = getSiteUrl();
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
+      { "@type": "ListItem", position: 2, name: "Rooms & Features", item: `${siteUrl}/rooms` },
+    ],
+  };
+
   return (
     <section
       id="rooms"
       className="container mx-auto space-y-16 px-2 py-16 lg:py-32"
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
         <div className="px-4 ">
           <h1 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
@@ -60,7 +83,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_2.avif"
-                alt="Living room"
+                alt="Comfortable living room with seating and TV at Hillside House"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 496px"
@@ -73,7 +96,7 @@ export default function Rooms() {
           <div className="relative md:col-span-2 aspect-video bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/livingroom_3.avif"
-              alt="Living room"
+              alt="Spacious living area at Hillside House, Elgol"
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
@@ -82,7 +105,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/dining_4.avif"
-              alt="Window"
+              alt="Dining area with natural light at Hillside House"
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
@@ -112,7 +135,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/kitchen_1.avif"
-                alt="Kitchen"
+                alt="Fully equipped kitchen at Hillside House, Elgol"
                 fill
                 sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
@@ -125,7 +148,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/kitchen_2.avif"
-              alt="Kitchen"
+              alt="Kitchen with induction hob and appliances at Hillside House"
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
@@ -135,7 +158,7 @@ export default function Rooms() {
           <div className="relative md:col-span-2 aspect-video bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/kitchen_3.avif"
-              alt="Kitchen"
+              alt="Bright kitchen interior at Hillside House, Elgol"
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
@@ -163,7 +186,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom2_4.avif"
-                alt="Master bedroom"
+                alt="King-size master bedroom at Hillside House"
                 fill
                 loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 496px"
@@ -177,7 +200,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom2_1.avif"
-              alt="Master bedroom"
+              alt="Master bedroom with large window at Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
@@ -188,7 +211,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom2_2.avif"
-              alt="Master bedroom"
+              alt="Master bedroom interior at Hillside House, Elgol"
               fill
               loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
@@ -215,7 +238,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom1_4.avif"
-                alt="Double bedroom"
+                alt="Double bedroom with king-size bed at Hillside House"
                 fill
                 loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 496px"
@@ -229,7 +252,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom1_3.avif"
-              alt="Double bedroom"
+              alt="Double bedroom with garden views at Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
@@ -240,7 +263,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom1_2.avif"
-              alt="Double bedroom"
+              alt="Double bedroom wardrobe and furnishings at Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
@@ -268,7 +291,7 @@ export default function Rooms() {
             <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom3_3.avif"
-                alt="Twin bedroom"
+                alt="Twin bedroom with two single beds at Hillside House"
                 fill
                 loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 496px"
@@ -282,7 +305,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom3_2.avif"
-              alt="Twin bedroom"
+              alt="Twin bedroom interior at Hillside House, Elgol"
               fill
               loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
@@ -293,7 +316,7 @@ export default function Rooms() {
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom3_4.avif"
-              alt="Twin bedroom"
+              alt="Twin bedroom adjacent to bathroom at Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
@@ -318,7 +341,7 @@ export default function Rooms() {
         <div className="w-full relative aspect-video">
           <Image
             src="/bathroom_3.avif"
-            alt="Bathroom"
+            alt="Family bathroom with bath and overhead shower at Hillside House"
             fill
             loading="lazy"
             sizes="(min-width: 1024px) 500px, 100vw"
@@ -394,7 +417,7 @@ export default function Rooms() {
           <div className="relative w-full  aspect-video">
             <Image
               src="/skye_1.avif"
-              alt="Elgol harbour"
+              alt="Elgol harbour and village on the Isle of Skye"
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
@@ -405,7 +428,7 @@ export default function Rooms() {
           <div className="relative w-full aspect-video">
             <Image
               src="/outside_5.avif"
-              alt="Skye landscape"
+              alt="Scenic view of the Isle of Skye near Elgol"
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
