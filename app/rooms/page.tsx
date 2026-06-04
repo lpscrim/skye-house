@@ -19,7 +19,10 @@ export const metadata: Metadata = {
 
 export default function Rooms() {
   return (
-    <section id="rooms" className="container mx-auto space-y-16 px-2 py-16 lg:py-32">
+    <section
+      id="rooms"
+      className="container mx-auto space-y-16 px-2 py-16 lg:py-32"
+    >
       <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
         <div className="px-4 ">
           <h1 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
@@ -40,15 +43,15 @@ export default function Rooms() {
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The spacious living room is the perfect place to relax after a
-              day exploring the Isle of Skye. With comfortable seating for all
+              The spacious living room is the perfect place to relax after a day
+              exploring the Isle of Skye. With comfortable seating for all
               guests, a wall-mounted TV, and a selection of books and games, the
               living room is ideal for unwinding and spending quality time
-              together. The large windows allow plenty of natural light to fill the
-              room and offer stunning views of the surrounding landscape.
+              together. The large windows allow plenty of natural light to fill
+              the room and offer stunning views of the surrounding landscape.
               <br />
-              Meals for the whole family can be enjoyed at the large dining table,
-              which comfortably seats 4–6 guests.
+              Meals for the whole family can be enjoyed at the large dining
+              table, which comfortably seats 4–6 guests.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -98,10 +101,11 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The large, bright, and well-equipped kitchen has everything you
-              will need to enjoy a self-catering holiday in Skye,
-              including a fridge/freezer, an electric cooker, an induction hob, and a microwave. A washing machine is also
-              fitted, and a dryer can be found with other cleaning essentials in the
-              hallway cupboard near the front door.
+              will need to enjoy a self-catering holiday in Skye, including a
+              fridge/freezer, an electric cooker, an induction hob, and a
+              microwave. A washing machine is also fitted, and a dryer can be
+              found with other cleaning essentials in the hallway cupboard near
+              the front door.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -149,9 +153,10 @@ export default function Rooms() {
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
-              The Master Bedroom is the largest of the three bedrooms, featuring a
-              comfortable king-size bed, a large mirror, side tables, and a chair. The room also has a
-              large window, letting in lots of natural light.
+              The Master Bedroom is the largest of the three bedrooms, featuring
+              a comfortable king-size bed, a large mirror, side tables, and a
+              chair. The room also has a large window, letting in lots of
+              natural light.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -200,9 +205,10 @@ export default function Rooms() {
               Double Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-2">
-              With views to the front of the property, the second bedroom is a comfortable double bedroom
-              with a king-size bed, bedside cabinets, and a wardrobe.
+            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-4">
+              With views to the front of the property, the second bedroom is a
+              comfortable double bedroom with a king-size bed, bedside cabinets,
+              and a wardrobe.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -254,8 +260,8 @@ export default function Rooms() {
             <div className="w-16 h-1 bg-accent my-4 rounded" />
             <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The third bedroom is a good-sized twin bedroom with two full-size
-              single beds. The bedroom also has bedside cabinets
-              and is located next door to the family bathroom.
+              single beds. The bedroom also has bedside cabinets and is located
+              next door to the family bathroom.
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
@@ -300,13 +306,13 @@ export default function Rooms() {
 
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div className="px-4">
-          <h2 className="text-2xl font-semibold text-foreground mb-2 md:text-4xl lg:text-5xl">
+          <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
             Bathroom
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <p className="px-4 text-lg xl:text-xl text-foreground">
-            The family bathroom is bright and well supplied, featuring a bath with
-            shower overhead and a washbasin.
+            The family bathroom is bright and well supplied, featuring a bath
+            with shower overhead and a washbasin.
           </p>
         </div>
         <div className="w-full relative aspect-video">
@@ -321,23 +327,26 @@ export default function Rooms() {
         </div>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-8 items-center">
+      <div className="grid gap-y-16 items-center">
         <div className="px-4">
-          <h2 className="text-2xl font-semibold text-foreground mb-2 md:text-4xl lg:text-5xl">
+          <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
             Outside
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
-          <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
-            The property benefits from a private enclosed garden to the rear,
-            featuring a spectacular view of the Cuillin mountains. There is a
-            patio area with garden furniture for outdoor dining.
-          </p>
-          <p className="px-4 text-lg xl:text-xl text-foreground">
-            At the front of the property, there is off-road parking for two cars.
-          </p>
+          <div className="w-full">
+            <p className="px-4 text-lg xl:text-xl mx-auto max-w-6xl text-foreground mb-4">
+              The property benefits from a private enclosed garden to the rear,
+              featuring a spectacular view of the Cuillin mountains. There is a
+              patio area with garden furniture for outdoor dining.
+            </p>
+            <p className="px-4 text-lg xl:text-xl mx-auto max-w-6xl text-foreground">
+              At the front of the property, there is off-road parking for two
+              cars.
+            </p>
+          </div>
         </div>
         <div className="flex flex-col lg:flex-row gap-4">
-          <div className="relative w-full lg:aspect-square aspect-video">
+          <div className="relative w-full  aspect-video">
             <Image
               src="/outside_2.avif"
               alt="Rear garden with patio area at Hillside House"
@@ -347,7 +356,7 @@ export default function Rooms() {
               className="rounded-sm object-cover"
             />
           </div>
-          <div className="relative w-full lg:aspect-square aspect-video">
+          <div className="relative w-full  aspect-video">
             <Image
               src="/outside_4.avif"
               alt="Outdoor view toward the Cuillin mountains from Hillside House"
@@ -359,28 +368,30 @@ export default function Rooms() {
           </div>
         </div>
       </div>
-      <div className="grid md:grid-cols-2 gap-8 items-center">
+      <div className="grid gap-y-8 items-center">
         <div className="px-4">
-          <h2 className="text-2xl font-semibold text-foreground mb-2 md:text-4xl lg:text-5xl">
+          <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
             Around
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
-          <p className="px-4 text-lg xl:text-xl text-foreground mb-2">
-            The property is located in Elgol, a picturesque village on the
-            Isle of Skye. Elgol is known for its stunning views of the Cuillin
-            mountain range and its proximity to some of Skye’s most beautiful
-            beaches and hiking trails.
-          </p>
-          <p className="px-4 text-lg xl:text-xl text-foreground">
-            There are many walks to explore and boat trips available from the
-            harbour, including trips to the nearby Loch Coruisk and the
-            surrounding islands. Elgol also has a few local amenities,
-            including a pub and a café, making it a convenient base for
-            exploring the Isle of Skye.
-          </p>
+          <div className="w-full">
+            <p className="px-4 text-lg xl:text-xl max-w-6xl mx-auto text-foreground mb-4">
+              The property is located in Elgol, a picturesque village on the
+              Isle of Skye. Elgol is known for its stunning views of the Cuillin
+              mountain range and its proximity to some of Skye’s most beautiful
+              beaches and hiking trails.
+            </p>
+            <p className="px-4 text-lg xl:text-xl max-w-6xl mx-auto text-foreground">
+              There are many walks to explore and boat trips available from the
+              harbour, including trips to the nearby Loch Coruisk and the
+              surrounding islands. Elgol also has a few local amenities,
+              including a pub and a café, making it a convenient base for
+              exploring the Isle of Skye.
+            </p>
+          </div>
         </div>
         <div className="flex flex-col lg:flex-row gap-4">
-          <div className="relative w-full lg:aspect-square aspect-video">
+          <div className="relative w-full  aspect-video">
             <Image
               src="/skye_1.avif"
               alt="Elgol harbour"
@@ -391,7 +402,7 @@ export default function Rooms() {
             />
             <div className="bg-background/5 absolute inset-0"></div>
           </div>
-          <div className="relative w-full lg:aspect-square aspect-video">
+          <div className="relative w-full aspect-video">
             <Image
               src="/outside_5.avif"
               alt="Skye landscape"
