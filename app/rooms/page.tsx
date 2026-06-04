@@ -52,7 +52,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video lg:aspect-square bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/livingroom_2.avif"
                 alt="Living room"
@@ -105,7 +105,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/kitchen_1.avif"
                 alt="Kitchen"
@@ -155,7 +155,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom2_4.avif"
                 alt="Master bedroom"
@@ -194,7 +194,7 @@ export default function Rooms() {
         </div>
       </div>
       <div className="space-y-4">
-        <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
+        <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
           <div className="px-4 py-2 mx-auto">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Double Bedroom
@@ -206,7 +206,7 @@ export default function Rooms() {
             </p>
           </div>
           <div className="w-full lg:max-w-md xl:max-w-[496px]">
-            <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
+            <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom1_4.avif"
                 alt="Double bedroom"
@@ -246,8 +246,8 @@ export default function Rooms() {
       </div>
 
       <div className="space-y-4">
-        <div className="flex flex-col gap-y-8 lg:items-start lg:justify-between">
-          <div className="px-4 w-full py-2 ">
+        <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
+          <div className="px-4 py-2 mx-auto">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Twin Bedroom
             </h2>
@@ -258,39 +258,39 @@ export default function Rooms() {
               and is located next door to the family bathroom.
             </p>
           </div>
-          <div className="w-full">
-            <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
+          <div className="w-full lg:max-w-md xl:max-w-[496px]">
+            <div className="relative aspect-video lg:aspect-4/3 bg-secondary/30 rounded-sm overflow-hidden">
               <Image
                 src="/bedroom3_3.avif"
                 alt="Twin bedroom"
                 fill
                 loading="lazy"
-                sizes="(min-width: 1024px) 500px, 100vw"
+                sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
               <div className="bg-background/5 absolute inset-0 " />
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="relative aspect-video  bg-secondary/30 rounded-sm overflow-hidden">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="relative aspect-video md:col-span-2 bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom3_2.avif"
               alt="Twin bedroom"
               fill
               loading="lazy"
-              sizes="(max-width: 768px) 100vw, 50vw"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
             />
             <div className="bg-background/5 absolute inset-0 " />
           </div>
-          <div className="relative aspect-video bg-secondary/30 rounded-sm overflow-hidden">
+          <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
               src="/bedroom3_4.avif"
               alt="Twin bedroom"
               fill
               loading="lazy"
-              sizes="(max-width: 768px) 100vw, 50vw"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
             />
             <div className="bg-background/5 absolute inset-0 " />
