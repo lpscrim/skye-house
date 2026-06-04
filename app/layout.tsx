@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Karla, Josefin_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "../components/Layout/Header";
 import Footer from "../components/Layout/Footer";
@@ -19,6 +20,13 @@ const josefinSans = Josefin_Sans({
   variable: "--font-josefin-sans",
   subsets: ["latin"],
   weight: ["400", "600"],
+  display: 'swap',
+});
+
+const jost = localFont({
+  src: '../public/font/Jost/static/Jost-Regular.ttf',
+  variable: '--font-jost',
+  weight: '400',
   display: 'swap',
 });
 
@@ -64,7 +72,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-foreground">
       <body
-        className={`bg-foreground min-h-lvh overflow-x-hidden ${josefinSans.variable} ${karla.variable} antialiased`}
+        className={`bg-foreground min-h-lvh overflow-x-hidden ${josefinSans.variable} ${karla.variable} ${jost.variable} antialiased`}
       >
         <LenisScroll />
         <Header />

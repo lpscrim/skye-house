@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: "Rooms & Features | Hillside House",
   description:
@@ -64,7 +66,6 @@ export default function Rooms() {
                 sizes="(max-width: 1024px) 100vw, 496px"
                 className="object-cover"
               />
-              <div className="bg-background/0 absolute inset-0" />
             </div>
           </div>
         </div>
@@ -77,7 +78,6 @@ export default function Rooms() {
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
             />
-            <div className="bg-background/0 absolute inset-0 " />
           </div>
           <div className="relative aspect-video md:aspect-auto bg-secondary/30 rounded-sm overflow-hidden">
             <Image
