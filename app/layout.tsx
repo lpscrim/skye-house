@@ -92,6 +92,16 @@ export const metadata: Metadata = {
       '3-bedroom pet-friendly holiday property in Elgol with Cuillin views and self-catering comforts on the Isle of Skye.',
     images: ['/main1.avif'],
   },
+  category: 'travel',
+  applicationName: 'Hillside House',
+  other: {
+    'og:latitude': '57.1832',
+    'og:longitude': '-6.1292',
+    'geo.region': 'GB-SCT',
+    'geo.placename': 'Elgol, Isle of Skye',
+    'geo.position': '57.1832;-6.1292',
+    'ICBM': '57.1832, -6.1292',
+  },
 
 };
 
@@ -103,9 +113,10 @@ export default function RootLayout({
   const siteUrl = getSiteUrl();
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "LodgingBusiness",
+    "@type": ["VacationRental", "LodgingBusiness"],
     name: "Hillside House",
-    description: "Hillside House is a spacious holiday home in Elgol, Isle of Skye, with three bedrooms, stunning Cuillin views, and a pet-friendly, self-catering setup.",
+    description:
+      "Hillside House is a 3-bedroom pet-friendly holiday rental in Elgol on the Isle of Skye, offering self-catering accommodation with Cuillin views and a peaceful Highland setting.",
     url: siteUrl,
     telephone: "+447934023720",
     email: "hillsidehouse.elgol@gmail.com",
@@ -115,8 +126,15 @@ export default function RootLayout({
       addressRegion: "Isle of Skye",
       addressCountry: "GB",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: "57.1832",
+      longitude: "-6.1292",
+    },
     image: `${siteUrl}/main1.avif`,
     numberOfRooms: 3,
+    floorSize: "Variable",
+    accommodates: 6,
     petsAllowed: true,
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "WiFi", value: true },
@@ -124,6 +142,13 @@ export default function RootLayout({
       { "@type": "LocationFeatureSpecification", name: "Dishwasher", value: true },
       { "@type": "LocationFeatureSpecification", name: "Off-road parking", value: true },
       { "@type": "LocationFeatureSpecification", name: "Dog friendly", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Self-catering kitchen", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Scenic mountain views", value: true },
+    ],
+    areaServed: "Isle of Skye, Elgol, Scottish Highlands",
+    priceRange: "££",
+    sameAs: [
+      "https://www.airbnb.com/rooms/903675085739112721",
     ],
   };
 

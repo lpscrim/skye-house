@@ -15,12 +15,12 @@ export default function About() {
               </h2>
               <p className="text-foreground mt-8 mx-auto max-w-4xl text-lg font-medium leading-relaxed xl:mt-14 xl:text-xl">
                 Hillside House is a 3-bedroom self-catering holiday rental property
-                in Elgol on the Isle of Skye, designed for families and groups who
-                want a comfortable base for exploring Scotland&apos;s Highlands. The
-                property is pet-friendly and includes a fully equipped kitchen,
-                dining area, and welcoming living spaces, with stunning Cuillin
-                mountain views and easy access to beaches, hiking routes, and local
-                attractions.
+                in Elgol on the Isle of Skye, designed for families, couples, and
+                groups who want a comfortable base for exploring Scotland&apos;s
+                Highlands. The property is pet-friendly and includes a fully equipped
+                kitchen, dining area, and welcoming living spaces, with stunning
+                Cuillin mountain views and easy access to beaches, walking trails,
+                wildlife, and some of the most scenic locations on Skye.
               </p>
             </div>
             <div className="w-full max-w-md space-y-4 my-auto px-6">
@@ -141,11 +141,12 @@ export default function About() {
                 LOCATION
               </h3>
               <p className="px-8 pb-10 text-lg font-medium leading-relaxed sm:px-18 xl:text-xl">
-                Elgol is a charming village on the Isle of Skye, known for its
-                stunning coastal views and proximity to the Cuillin mountain range.
-                It offers a tranquil setting with opportunities for hiking, wildlife
-                watching, and exploring nearby attractions such as Loch Coruisk and
-                Skye Boat Trips.
+                Elgol is one of the most beautiful locations on the Isle of Skye,
+                known for its dramatic coastal scenery, close proximity to the
+                Cuillin mountain range, and peaceful Highland atmosphere. It is a
+                popular base for visitors looking for a Skye holiday rental near
+                hiking routes, boat trips, and unforgettable views across the
+                Atlantic coastline.
               </p>
             </div>
             <div className="bg-secondary/30 relative mx-auto h-full w-full aspect-video justify-center overflow-hidden rounded-sm">
