@@ -5,16 +5,16 @@ import { getSiteUrl } from "../lib/siteUrl";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Rooms & Features",
+  title: "Isle of Skye Holiday Rental Rooms & Features",
   description:
-    "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
+    "Explore the 3-bedroom pet-friendly holiday rental property in Elgol, Isle of Skye, with a spacious living room, fully equipped kitchen, and scenic Highland views.",
   alternates: {
     canonical: "/rooms",
   },
   openGraph: {
-    title: "Rooms & Features at Hillside House, Elgol",
+    title: "Rooms & Features at Hillside House, Elgol, Isle of Skye",
     description:
-      "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
+      "Explore the 3-bedroom pet-friendly holiday rental property in Elgol, Isle of Skye, with a spacious living room, fully equipped kitchen, and scenic Highland views.",
     url: "/rooms",
     type: "website",
     images: [
