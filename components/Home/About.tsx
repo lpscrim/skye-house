@@ -11,16 +11,16 @@ export default function About() {
           <div className="mx-auto flex flex-col items-center gap-y-12 py-8 lg:flex-row lg:items-start lg:justify-between">
             <div className="flex-1 px-6">
               <h2 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl xl:text-6xl">
-                3-Bedroom Isle of Skye Holiday Rental in Elgol
+                Cosy House on Skye
               </h2>
               <p className="text-foreground mt-8 mx-auto max-w-4xl text-lg font-medium leading-relaxed xl:mt-14 xl:text-xl">
-                Hillside House is a 3-bedroom self-catering holiday rental property
-                in Elgol on the Isle of Skye, designed for families, couples, and
-                groups who want a comfortable base for exploring Scotland&apos;s
-                Highlands. The property is pet-friendly and includes a fully equipped
-                kitchen, dining area, and welcoming living spaces, with stunning
-                Cuillin mountain views and easy access to beaches, walking trails,
-                wildlife, and some of the most scenic locations on Skye.
+                Hillside House in Elgol offers a spacious holiday home with three
+                bedrooms and a bathroom. The property is pet-friendly and includes a
+                fully equipped kitchen, dining area, and comfortable living spaces.
+                Guests can enjoy stunning views of the surrounding landscape,
+                including the Isle of Skye`s iconic Cuillin mountains and coastline.
+                The house is ideal for families or groups seeking a peaceful retreat
+                in a beautiful location. 
               </p>
             </div>
             <div className="w-full max-w-md space-y-4 my-auto px-6">

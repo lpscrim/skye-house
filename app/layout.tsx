@@ -33,28 +33,16 @@ const jost = localFont({
 export const metadata: Metadata = {
   title: {
     template: '%s | Hillside House',
-    default: 'Isle of Skye Holiday Rental | Hillside House, Elgol',
+    default: 'Hillside House — Holiday Rental in Elgol, Isle of Skye',
   },
-  description:
-    'Hillside House is a 3-bedroom, pet-friendly holiday rental property in Elgol on the Isle of Skye, with stunning Cuillin views, self-catering facilities, and a scenic Highland escape.',
+  description: "Hillside House is a spacious holiday home in Elgol, Isle of Skye, with three bedrooms, stunning Cuillin views, and a pet-friendly, self-catering setup.",
 
   metadataBase: new URL(getSiteUrl()),
   alternates: {
     canonical: "/",
   },
 
-  keywords: [
-    'Isle of Skye holiday rental',
-    'Elgol accommodation',
-    'Skye self-catering property',
-    'pet-friendly holiday home in Skye',
-    'Hillside House Elgol',
-    '3-bedroom rental property on the Isle of Skye',
-    'Scottish Highlands holiday home',
-    'Cuillin views accommodation',
-    'family holiday cottage Skye',
-    'dog friendly cottage Isle of Skye',
-  ],
+  keywords: 'B and B, BnB, Bed and Breakfast, Skye, Isle of Skye, Elgol, Hillside House, Holiday Rental, Vacation Rental, Scottish Highlands, Cozy Accommodation, Scenic Views, Outdoor Activities, Hiking, Fishing, Nature Retreat, Family Friendly, Pet Friendly, Self-Catering, Traditional Scottish Experience',
   authors: [
     { name: 'Hillside House' },
     { name: 'Lewis Scrimgeour', url: 'https://lewisscrimgeour.com' }
@@ -69,9 +57,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Isle of Skye Holiday Rental | Hillside House, Elgol',
-    description:
-      'Hillside House is a 3-bedroom, pet-friendly holiday rental property in Elgol on the Isle of Skye, with stunning Cuillin views, self-catering facilities, and a scenic Highland escape.',
+    title: 'Hillside House — Holiday Rental in Elgol, Isle of Skye',
+    description: "Hillside House is a spacious holiday home in Elgol, Isle of Skye, with three bedrooms, stunning Cuillin views, and a pet-friendly, self-catering setup.",
     url: "/",
     siteName: 'Hillside House',
     locale: 'en_GB',
