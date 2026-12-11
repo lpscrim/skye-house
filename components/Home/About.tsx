@@ -57,14 +57,14 @@ function Photo({
 export default function About() {
   return (
     <>
-      <section id="about" className="container mx-auto mb-16 space-y-4 px-0 pt-12 lg:pt-24">
+      <section id="about" className="mb-16 w-full space-y-4 pt-12 lg:pt-24">
         <div>
           <div className="mx-auto flex flex-col items-center gap-y-12 py-8 lg:flex-row lg:items-start lg:justify-between">
-            <div className="flex-1 px-6">
+            <div className="flex-1">
               <h2 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl xl:text-6xl">
                 Cosy House on Skye
               </h2>
-              <p className="text-foreground mt-8 mx-auto max-w-4xl text-lg font-medium leading-relaxed xl:mt-14 xl:text-xl">
+              <p className="text-foreground mt-8 max-w-prose text-lg font-medium leading-relaxed xl:mt-14 xl:text-xl">
                 Hillside House in Elgol offers a spacious holiday home with three
                 bedrooms and a bathroom. The property is pet-friendly and includes a
                 fully equipped kitchen, dining area, and comfortable living spaces.
@@ -74,7 +74,7 @@ export default function About() {
                 in a beautiful location.
               </p>
             </div>
-            <div className="w-full max-w-md space-y-4 my-auto px-6">
+            <div className="w-full max-w-md space-y-4 my-auto">
               {specs.map(({ label, value }) => (
                 <div
                   key={label}
@@ -148,7 +148,7 @@ export default function About() {
 
         <div className="space-y-4 py-0 xl:py-16">
           <div className="grid grid-cols-1 gap-4 md:items-start md:justify-between xl:grid-cols-2">
-            <div className="bg-foreground text-background mb-8 h-full max-w-4xl rounded-md sm:mx-auto md:mb-12">
+            <div className="bg-foreground text-background mb-8 h-full max-w-3xl rounded-md sm:mx-auto md:mb-12">
               <h3 className="px-6 pt-11 pb-6 text-lg font-semibold tracking-wide sm:px-14 xl:text-xl">
                 LOCATION
               </h3>
@@ -189,7 +189,7 @@ export default function About() {
 
       <Reviews />
 
-      <section id="book" className="container mx-auto px-4 sm:px-2">
+      <section id="book" className="w-full">
         <div className="mx-auto my-16 max-w-3xl space-y-4 rounded-md border bg-white/50 px-4 py-10 lg:my-32">
           <h2 className="text-foreground px-4 pb-2 text-lg font-semibold tracking-wide xl:text-xl">
             BOOKING

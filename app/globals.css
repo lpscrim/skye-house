@@ -50,6 +50,23 @@ body {
   font-family: var(--font-karla), Helvetica, sans-serif;
 }
 
+/* Horizontal page gutter; mirrors the header's inset (24px, 32px from sm, 72px from xl) */
+.page-gutter {
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .page-gutter {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 80rem) {
+  .page-gutter {
+    padding-inline: 4.5rem;
+  }
+}
+
 H1, H2, H6, H3, H4, H5 {
   font-family: var(--font-josefin-sans), Helvetica, sans-serif;
   

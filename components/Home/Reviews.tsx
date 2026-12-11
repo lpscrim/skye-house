@@ -10,7 +10,7 @@ const FEATURABLE_WIDGET_ID = "d1bf2944-a300-4648-8482-e0e259ea9d6e";
 
 export default function Reviews() {
   return (
-    <section className="container mx-auto px-0 sm:px-2 py-16 lg:py-24 border bg-white/50 rounded-md">
+    <section className="w-full px-0 sm:px-2 py-16 lg:py-24 border bg-white/50 rounded-md">
       <div className=" mx-auto mb-16 text-center">
         <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
           What Our Guests Say

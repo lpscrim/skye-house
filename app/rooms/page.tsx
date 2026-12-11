@@ -42,7 +42,7 @@ export default function Rooms() {
   return (
     <section
       id="rooms"
-      className="container mx-auto space-y-16 px-2 py-16 lg:py-32"
+      className="page-gutter w-lvw space-y-16 py-16 lg:py-32"
     >
       <script
         type="application/ld+json"
@@ -62,12 +62,12 @@ export default function Rooms() {
       </div>
       <div className="space-y-4 pt-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="px-6 py-4">
+          <div className="py-4">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Living Room
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The spacious living room is the perfect place to relax after a day
               exploring the Isle of Skye. With comfortable seating for all
               guests, a wall-mounted TV, and a selection of books and games, the
@@ -117,12 +117,12 @@ export default function Rooms() {
 
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between ">
-          <div className="px-4 py-2 mx-auto">
+          <div className="py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Kitchen
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The large, bright, and well-equipped kitchen has everything you
               will need to enjoy a self-catering holiday in Skye, including a
               fridge/freezer, an electric cooker, an induction hob, and a
@@ -170,12 +170,12 @@ export default function Rooms() {
 
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="px-4 py-2 mx-auto">
+          <div className="py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Master Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The Master Bedroom is the largest of the three bedrooms, featuring
               a comfortable king-size bed, a large mirror, side tables, and a
               chair. The room also has a large window, letting in lots of
@@ -223,12 +223,12 @@ export default function Rooms() {
       </div>
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
-          <div className="px-4 py-2 mx-auto">
+          <div className="py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Double Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-4">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-4">
               With views to the front of the property, the second bedroom is a
               comfortable double bedroom with a king-size bed, bedside cabinets,
               and a wardrobe.
@@ -276,12 +276,12 @@ export default function Rooms() {
 
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="px-4 py-2 mx-auto">
+          <div className="py-2">
             <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
               Twin Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="px-4 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
               The third bedroom is a good-sized twin bedroom with two full-size
               single beds. The bedroom also has bedside cabinets and is located
               next door to the family bathroom.
@@ -328,12 +328,12 @@ export default function Rooms() {
       </div>
 
       <div className="grid md:grid-cols-2 gap-8 items-center">
-        <div className="px-4">
+        <div>
           <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
             Bathroom
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
-          <p className="px-4 text-lg xl:text-xl text-foreground">
+          <p className="text-lg xl:text-xl text-foreground">
             The family bathroom is bright and well supplied, featuring a bath
             with shower overhead and a washbasin.
           </p>
@@ -351,18 +351,18 @@ export default function Rooms() {
       </div>
 
       <div className="grid gap-y-16 items-center">
-        <div className="px-4">
+        <div>
           <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
             Outside
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <div className="w-full">
-            <p className="px-4 text-lg xl:text-xl mx-auto max-w-6xl text-foreground mb-4">
+            <p className="text-lg xl:text-xl max-w-6xl text-foreground mb-4">
               The property benefits from a private enclosed garden to the rear,
               featuring a spectacular view of the Cuillin mountains. There is a
               patio area with garden furniture for outdoor dining.
             </p>
-            <p className="px-4 text-lg xl:text-xl mx-auto max-w-6xl text-foreground">
+            <p className="text-lg xl:text-xl max-w-6xl text-foreground">
               At the front of the property, there is off-road parking for two
               cars.
             </p>
@@ -392,19 +392,19 @@ export default function Rooms() {
         </div>
       </div>
       <div className="grid gap-y-8 items-center">
-        <div className="px-4">
+        <div>
           <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
             Around
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <div className="w-full">
-            <p className="px-4 text-lg xl:text-xl max-w-6xl mx-auto text-foreground mb-4">
+            <p className="text-lg xl:text-xl max-w-6xl text-foreground mb-4">
               The property is located in Elgol, a picturesque village on the
               Isle of Skye. Elgol is known for its stunning views of the Cuillin
               mountain range and its proximity to some of Skye’s most beautiful
               beaches and hiking trails.
             </p>
-            <p className="px-4 text-lg xl:text-xl max-w-6xl mx-auto text-foreground">
+            <p className="text-lg xl:text-xl max-w-6xl text-foreground">
               There are many walks to explore and boat trips available from the
               harbour, including trips to the nearby Loch Coruisk and the
               surrounding islands. Elgol also has a few local amenities,

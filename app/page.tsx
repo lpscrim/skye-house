@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="flex w-lvw font-sans">
-      <main className="flex min-h-lvh w-full flex-col items-center justify-between px-4 lg:px-16 ">
+      <main className="page-gutter flex min-h-lvh w-full flex-col items-center justify-between">
         <Hero />
         <About />
       </main>
