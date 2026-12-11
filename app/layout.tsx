@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
 
-  keywords: 'B and B, BnB, Bed and Breakfast, Skye, Isle of Skye, Elgol, Hillside House, Holiday Rental, Vacation Rental, Scottish Highlands, Cozy Accommodation, Scenic Views, Outdoor Activities, Hiking, Fishing, Nature Retreat, Family Friendly, Pet Friendly, Self-Catering, Traditional Scottish Experience',
+  keywords: ['Isle of Skye', 'Elgol', 'Hillside House', 'holiday rental', 'self-catering', 'pet friendly', 'Scottish Highlands'],
   authors: [
     { name: 'Hillside House' },
     { name: 'Lewis Scrimgeour', url: 'https://lewisscrimgeour.com' }
@@ -82,8 +82,6 @@ export const metadata: Metadata = {
   category: 'travel',
   applicationName: 'Hillside House',
   other: {
-    'og:latitude': '57.1832',
-    'og:longitude': '-6.1292',
     'geo.region': 'GB-SCT',
     'geo.placename': 'Elgol, Isle of Skye',
     'geo.position': '57.1832;-6.1292',
@@ -120,7 +118,6 @@ export default function RootLayout({
     },
     image: `${siteUrl}/main1.avif`,
     numberOfRooms: 3,
-    floorSize: "Variable",
     accommodates: 6,
     petsAllowed: true,
     amenityFeature: [
