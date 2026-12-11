@@ -306,13 +306,13 @@ export default function Contact({
         className="fixed inset-0 bg-foreground/85 transition-opacity data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in"
       />
 
-      <div className="fixed inset-0 z-10 w-lvw overflow-y-auto">
-        <div style={{ overflowY: 'auto' }} className="flex mx-2 sm:mx-4 my-6 sm:my-2 min-h-svh items-start justify-center text-center sm:items-center ">
+      <div className="fixed inset-0 z-10 overflow-y-auto">
+        <div className="flex min-h-full items-center justify-center p-4">
           <DialogPanel
             transition
-            className="isolate relative bg-background transform overflow-hidden rounded-sm px-8 py-6 lg:py-12 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:my-8 sm:w-full sm:max-w-3xl sm:p-6 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
+            className="isolate relative w-full max-w-2xl transform overflow-hidden rounded-sm bg-background px-5 py-6 text-left shadow-xl transition-all data-closed:translate-y-4 data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in sm:p-8 data-closed:sm:translate-y-0 data-closed:sm:scale-95"
           >
-            <div className="absolute right-5 sm:right-10">
+            <div className="absolute right-4 top-4 sm:right-6 sm:top-6">
               <Button onClick={handleClose}>
                 <p className="rounded-sm py-1 px-3 bg-secondary/80 hover:bg-foreground/30 text-background cursor-pointer transition-all">
                   X
@@ -320,15 +320,14 @@ export default function Contact({
               </Button>
             </div>
 
-            <div className="mx-auto max-w-2xl min-w-[80lvw] sm:min-w-0 text-center">
-              <DialogTitle className="text-4xl font-semibold tracking-tight text-balance text-foreground sm:text-5xl">
+            <div className="mx-auto max-w-xl text-center">
+              <DialogTitle className="text-3xl font-semibold tracking-tight text-balance text-foreground sm:text-4xl">
                 Message us
               </DialogTitle>
-              <p className="block sm:hidden mt-6 text-base/8 sm:text-lg/8 text-foreground">
-                
+              <p className="mt-3 text-base/7 text-foreground sm:hidden">
                 Or call us on <u>+447934023720</u>
               </p>
-              <p className="hidden sm:block mt-6 text-base/8 sm:text-lg/8 text-foreground">
+              <p className="mt-3 hidden text-base/7 text-foreground sm:block sm:text-lg/7">
                 Please send us an email with any questions you have!
                 <br />
                 Or call us on <u>+447934023720</u>
@@ -354,7 +353,7 @@ export default function Contact({
               name="contact-2"
               method="POST"
               onSubmit={handleSubmit}
-              className="mx-auto mt-8 max-w-6xl sm:mt-16"
+              className="mx-auto mt-6 max-w-xl sm:mt-8"
             >
               <input type="hidden" name="form-name" value="contact-2" />
               <input type="hidden" name="form-type" value="Contact" />
@@ -370,7 +369,7 @@ export default function Contact({
                 </label>
               </div>
 
-              <div className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-x-6 gap-y-4 sm:grid-cols-2">
                 <div>
                   <label
                     htmlFor="first-name"
@@ -493,7 +492,7 @@ export default function Contact({
                 </div>
               </div>
 
-              <div className="mt-10 items-center">
+              <div className="mt-6 items-center">
                 <Button
                   type="submit"
                   disabled={isSubmitting}
