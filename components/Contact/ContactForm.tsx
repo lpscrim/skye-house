@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ChevronDownIcon } from "@heroicons/react/20/solid";
 import Button from "../UI/Button";
 import {
@@ -10,7 +10,7 @@ import {
 } from "@headlessui/react";
 
 const countryOptions = [
-  "UK",
+  "GB",
   "AF",
   "AL",
   "DZ",
@@ -220,7 +220,6 @@ const countryOptions = [
   "UG",
   "UA",
   "AE",
-  "GB",
   "US",
   "UY",
   "UZ",
@@ -235,8 +234,9 @@ const countryOptions = [
   "CD",
   "ZM",
   "ZW",
-  "XX",
 ];
+
+type SubmitStatus = "idle" | "success" | "error";
 
 export default function Contact({
   open,
@@ -246,12 +246,21 @@ export default function Contact({
   setOpen: (value: boolean) => void;
 }) {
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitMessage, setSubmitMessage] = useState("");
+  const [status, setStatus] = useState<SubmitStatus>("idle");
 
   const handleClose = () => {
     setOpen(false);
-    setSubmitMessage("");
+    setStatus("idle");
   };
+
+  useEffect(() => {
+    if (status !== "success") return;
+    const timer = setTimeout(() => {
+      setOpen(false);
+      setStatus("idle");
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, [status, setOpen]);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -277,19 +286,14 @@ export default function Contact({
       });
 
       if (response.ok) {
-        setSubmitMessage("Thank you! Your message has been sent.");
+        setStatus("success");
         form.reset();
-        setTimeout(() => {
-          handleClose();
-        }, 2000);
       } else {
         throw new Error("Form submission failed");
       }
     } catch (error) {
       console.error(error);
-      setSubmitMessage(
-        "Sorry, there was an error sending your message. Please try again."
-      );
+      setStatus("error");
     } finally {
       setIsSubmitting(false);
     }
@@ -331,29 +335,40 @@ export default function Contact({
               </p>
             </div>
 
-            {submitMessage && (
+            {status !== "idle" && (
               <div
+                role={status === "error" ? "alert" : "status"}
                 className={`mx-auto mt-4 max-w-2xl text-center p-4 rounded-md ${
-                  submitMessage.includes("Thank you")
+                  status === "success"
                     ? "bg-green-100 text-green-800"
                     : "bg-red-100 text-red-800"
                 }`}
               >
-                {submitMessage}
+                {status === "success"
+                  ? "Thank you! Your message has been sent."
+                  : "Sorry, there was an error sending your message. Please try again."}
               </div>
             )}
 
             <form
-              name="contact-1"
+              name="contact-2"
               method="POST"
-              data-netlify="true"
-              data-netlify-honeypot="bot-field"
               onSubmit={handleSubmit}
               className="mx-auto mt-8 max-w-6xl sm:mt-16"
             >
               <input type="hidden" name="form-name" value="contact-2" />
               <input type="hidden" name="form-type" value="Contact" />
-              <input type="hidden" name="bot-field" />
+              <div className="sr-only" aria-hidden="true">
+                <label>
+                  Leave this field empty
+                  <input
+                    type="text"
+                    name="bot-field"
+                    tabIndex={-1}
+                    autoComplete="off"
+                  />
+                </label>
+              </div>
 
               <div className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
                 <div>
@@ -434,7 +449,7 @@ export default function Contact({
                           aria-label="Country"
                           disabled={isSubmitting}
                           className="col-start-1 row-start-1 w-full appearance-none rounded-md py-2 pr-7 pl-3.5 text-base text-gray-500 placeholder:text-foreground/50 focus:outline-2 focus:-outline-offset-2 focus:outline-accent sm:text-sm/6 disabled:opacity-50"
-                          defaultValue="UK"
+                          defaultValue="GB"
                         >
                           {countryOptions.map((country) => (
                             <option key={country}>{country}</option>
@@ -448,7 +463,8 @@ export default function Contact({
                       <input
                         id="phone-number"
                         name="phone-number"
-                        type="text"
+                        type="tel"
+                        autoComplete="tel-national"
                         placeholder="07123456789"
                         disabled={isSubmitting}
                         className="block min-w-0 grow py-1.5 pr-3 pl-1 text-base text-foreground placeholder:text-foreground/50 focus:outline-none sm:text-sm/6 disabled:opacity-50"
