@@ -7,6 +7,7 @@ import Footer from "../components/Layout/Footer";
 import LenisScroll from "../components/Animations/LenisScroll";
 
 import { getSiteUrl } from "./lib/siteUrl";
+import { AIRBNB_URL, CONTACT_EMAIL, CONTACT_PHONE } from "./lib/site";
 
 
 const karla = Karla({
@@ -103,8 +104,8 @@ export default function RootLayout({
     description:
       "Hillside House is a 3-bedroom pet-friendly holiday rental in Elgol on the Isle of Skye, offering self-catering accommodation with Cuillin views and a peaceful Highland setting.",
     url: siteUrl,
-    telephone: "+447934023720",
-    email: "hillsidehouse.elgol@gmail.com",
+    telephone: CONTACT_PHONE,
+    email: CONTACT_EMAIL,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Elgol",
@@ -132,7 +133,7 @@ export default function RootLayout({
     areaServed: "Isle of Skye, Elgol, Scottish Highlands",
     priceRange: "££",
     sameAs: [
-      "https://www.airbnb.com/rooms/903675085739112721",
+      AIRBNB_URL,
     ],
   };
 

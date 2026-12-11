@@ -72,7 +72,7 @@ export default function Header() {
             </div>
 
           </div>
-          <div className="nav ml-5 xl:ml-12 text-base/6  gap-x-8 xl:gap-x-16 items-center flex">
+          <div className="nav ml-5 xl:ml-12 text-sm gap-x-8 xl:gap-x-16 items-center flex">
             <Button>
               <Link
                 href="/"
@@ -98,12 +98,12 @@ export default function Header() {
               </Link>
             </Button>
             <ContactButton aria="Contact" className="block sm:hidden rounded-md shadow-none hover:shadow-none pl-3 pr-2">
-              <EnvelopeIcon className="size-5 lg:size-6" />
+              <EnvelopeIcon className="size-5 " />
             </ContactButton>
           </div>
           <div className="hidden sm:flex items-center absolute right-3 sm:right-0 xl:pr-10">
             <ContactButton aria="Contact" className="rounded-md shadow-none hover:shadow-none">
-              <EnvelopeIcon className="size-5 lg:size-6" />
+              <EnvelopeIcon className="size-5 " />
             </ContactButton>
           </div>
         </div>

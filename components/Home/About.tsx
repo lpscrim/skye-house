@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import ContactButton from "../Contact/ContactButton";
 import Reviews from "./Reviews";
+import { AIRBNB_URL } from "@/app/lib/site";
 
 const WIDE_SIZES = "(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw";
 const NARROW_SIZES = "(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw";
@@ -14,7 +15,7 @@ const specs = [
   { label: "BEDROOMS", value: "3" },
   { label: "SLEEPS", value: "6" },
   { label: "LOCATION", value: "ISLE OF SKYE" },
-  { label: "REMOTE", value: "DOG FRIENDLY" },
+  { label: "PETS", value: "DOG FRIENDLY" },
 ];
 
 function Photo({
@@ -90,7 +91,7 @@ export default function About() {
                   href="/#book"
                   className="text-foreground h-auto p-0 font-medium underline-offset-4 hover:text-primary hover:underline"
                 >
-                  VIEW DETAILS
+                  BOOK NOW
                 </Link>
               </div>
             </div>
@@ -208,16 +209,16 @@ export default function About() {
             </ContactButton>
           </div>
           <p className="text-foreground/60 px-6 text-center text-sm">
-            To secure immediately you can visit us at{" "}
-            <Link
-              href="https://www.airbnb.com/rooms/903675085739112721"
+            To book instantly, you can also find us on{" "}
+            <a
+              href={AIRBNB_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="underline transition-colors hover:text-foreground"
               aria-label="Book Hillside House on Airbnb"
             >
               Airbnb
-            </Link>
+            </a>
           </p>
         </div>
       </section>
