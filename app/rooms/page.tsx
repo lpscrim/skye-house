@@ -98,6 +98,7 @@ export default function Rooms() {
               src="/livingroom_3.avif"
               alt="Spacious living area at Hillside House, Elgol"
               fill
+              loading="eager"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
             />
@@ -107,6 +108,7 @@ export default function Rooms() {
               src="/dining_4.avif"
               alt="Dining area with natural light at Hillside House"
               fill
+              loading="eager"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
             />
