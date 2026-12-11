@@ -3,6 +3,57 @@ import Link from "next/link";
 import ContactButton from "../Contact/ContactButton";
 import Reviews from "./Reviews";
 
+const WIDE_SIZES = "(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw";
+const NARROW_SIZES = "(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw";
+const HALF_SIZES = "(max-width: 768px) 100vw, 50vw";
+
+const WIDE = "aspect-video md:col-span-2 md:aspect-auto";
+const NARROW = "hidden aspect-3/4 md:flex";
+
+const specs = [
+  { label: "BEDROOMS", value: "3" },
+  { label: "SLEEPS", value: "6" },
+  { label: "LOCATION", value: "ISLE OF SKYE" },
+  { label: "REMOTE", value: "DOG FRIENDLY" },
+];
+
+function Photo({
+  src,
+  alt,
+  sizes,
+  className = "",
+  priority = false,
+  objectTop = false,
+  overlay = true,
+}: {
+  src: string;
+  alt: string;
+  sizes: string;
+  className?: string;
+  priority?: boolean;
+  objectTop?: boolean;
+  overlay?: boolean;
+}) {
+  return (
+    <div
+      className={`bg-secondary/30 relative overflow-hidden rounded-sm ${className}`}
+    >
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        priority={priority}
+        loading={priority ? undefined : "lazy"}
+        sizes={sizes}
+        className={`h-full w-full object-cover${objectTop ? " object-top" : ""}`}
+      />
+      {overlay && (
+        <div className="bg-background/5 absolute inset-0" aria-hidden="true" />
+      )}
+    </div>
+  );
+}
+
 export default function About() {
   return (
     <>
@@ -18,28 +69,21 @@ export default function About() {
                 bedrooms and a bathroom. The property is pet-friendly and includes a
                 fully equipped kitchen, dining area, and comfortable living spaces.
                 Guests can enjoy stunning views of the surrounding landscape,
-                including the Isle of Skye`s iconic Cuillin mountains and coastline.
+                including the Isle of Skye&apos;s iconic Cuillin mountains and coastline.
                 The house is ideal for families or groups seeking a peaceful retreat
-                in a beautiful location. 
+                in a beautiful location.
               </p>
             </div>
             <div className="w-full max-w-md space-y-4 my-auto px-6">
-              <div className="border-border flex items-center justify-between border-b pb-3">
-                <span className="text-foreground font-medium">BEDROOMS</span>
-                <span className="text-foreground font-medium">3</span>
-              </div>
-              <div className="border-border flex items-center justify-between border-b pb-3">
-                <span className="text-foreground font-medium">SLEEPS</span>
-                <span className="text-foreground font-medium">6</span>
-              </div>
-              <div className="border-border flex items-center justify-between border-b pb-3">
-                <span className="text-foreground font-medium">LOCATION</span>
-                <span className="text-foreground font-medium">ISLE OF SKYE</span>
-              </div>
-              <div className="border-border flex items-center justify-between border-b pb-3">
-                <span className="text-foreground font-medium">REMOTE</span>
-                <span className="text-foreground font-medium">DOG FRIENDLY</span>
-              </div>
+              {specs.map(({ label, value }) => (
+                <div
+                  key={label}
+                  className="border-border flex items-center justify-between border-b pb-3"
+                >
+                  <span className="text-foreground font-medium">{label}</span>
+                  <span className="text-foreground font-medium">{value}</span>
+                </div>
+              ))}
               <div className="flex items-center justify-between">
                 <span className="text-foreground font-medium">YEAR ROUND</span>
                 <Link
@@ -53,86 +97,54 @@ export default function About() {
           </div>
         </div>
 
-        <div className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm md:col-span-2 md:aspect-auto">
-              <Image
-                src="/livingroom_2.avif"
-                alt="Window view from inside Hillside House"
-                fill
-                priority
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
-                className="h-full w-full object-cover object-top"
-              />
-              <div className="bg-background/5 absolute inset-0"></div>
-            </div>
-            <div className="bg-secondary/30 relative hidden aspect-3/4 overflow-hidden rounded-sm md:flex">
-              <Image
-                src="/window2.avif"
-                alt="View across the Skye landscape from the house"
-                fill
-                loading="lazy"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
-                className="h-full w-full object-cover object-top"
-              />
-              <div className="bg-background/5 absolute inset-0"></div>
-            </div>
-          </div>
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          <Photo
+            src="/livingroom_2.avif"
+            alt="Window view from inside Hillside House"
+            sizes={WIDE_SIZES}
+            className={WIDE}
+            priority
+            objectTop
+          />
+          <Photo
+            src="/window2.avif"
+            alt="View across the Skye landscape from the house"
+            sizes={NARROW_SIZES}
+            className={NARROW}
+            objectTop
+          />
         </div>
 
-        <div className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <div className="bg-secondary/30 relative hidden aspect-3/4 overflow-hidden rounded-sm md:flex">
-              <Image
-                src="/hall_1.avif"
-                alt="Hallway inside Hillside House"
-                fill
-                loading="lazy"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
-                className="h-full w-full object-cover"
-              />
-              <div className="bg-background/5 absolute inset-0"></div>
-            </div>
-            <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm md:col-span-2 md:aspect-auto">
-              <Image
-                src="/bedroom2_1.avif"
-                alt="Bright bedroom at Hillside House"
-                fill
-                loading="lazy"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
-                className="h-full w-full object-cover"
-              />
-              <div className="bg-background/5 absolute inset-0"></div>
-            </div>
-          </div>
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          <Photo
+            src="/hall_1.avif"
+            alt="Hallway inside Hillside House"
+            sizes={NARROW_SIZES}
+            className={NARROW}
+          />
+          <Photo
+            src="/bedroom2_1.avif"
+            alt="Bright bedroom at Hillside House"
+            sizes={WIDE_SIZES}
+            className={WIDE}
+          />
         </div>
 
-        <div className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm md:col-span-2 md:aspect-auto">
-              <Image
-                src="/dining_4.avif"
-                alt="Dining area inside Hillside House"
-                fill
-                loading="lazy"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
-                className="h-full w-full object-cover"
-              />
-              <div className="bg-background/5 absolute inset-0"></div>
-            </div>
-            <div className="bg-secondary/30 relative hidden aspect-video overflow-hidden rounded-sm md:flex md:aspect-3/4">
-              <Image
-                src="/bedroom1_4.avif"
-                alt="Additional bedroom at Hillside House"
-                fill
-                loading="lazy"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
-                className="h-full w-full object-cover"
-              />
-              <div className="bg-background/5 absolute inset-0"></div>
-            </div>
-          </div>
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          <Photo
+            src="/dining_4.avif"
+            alt="Dining area inside Hillside House"
+            sizes={WIDE_SIZES}
+            className={WIDE}
+          />
+          <Photo
+            src="/bedroom1_4.avif"
+            alt="Additional bedroom at Hillside House"
+            sizes={NARROW_SIZES}
+            className="hidden aspect-video md:flex md:aspect-3/4"
+          />
         </div>
+
 
         <div className="space-y-4 py-0 xl:py-16">
           <div className="grid grid-cols-1 gap-4 md:items-start md:justify-between xl:grid-cols-2">
@@ -149,43 +161,28 @@ export default function About() {
                 Atlantic coastline.
               </p>
             </div>
-            <div className="bg-secondary/30 relative mx-auto h-full w-full aspect-video justify-center overflow-hidden rounded-sm">
-              <Image
-                src="/skye_1.avif"
-                alt="Scenic view of the Isle of Skye near Elgol"
-                fill
-                loading="lazy"
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="h-full w-full object-cover"
-              />
-            </div>
+            <Photo
+              src="/skye_1.avif"
+              alt="Scenic view of the Isle of Skye near Elgol"
+              sizes={HALF_SIZES}
+              className="mx-auto h-full w-full aspect-video justify-center"
+              overlay={false}
+            />
           </div>
 
-          <div className="space-y-4">
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
-                <Image
-                  src="/exterior1.avif"
-                  alt="Exterior view of Hillside House"
-                  fill
-                  loading="lazy"
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="h-full w-full object-cover"
-                />
-                <div className="bg-background/5 absolute inset-0"></div>
-              </div>
-              <div className="bg-secondary/30 relative aspect-video overflow-hidden rounded-sm">
-                <Image
-                  src="/coo.avif"
-                  alt="Highland cow near Hillside House"
-                  fill
-                  loading="lazy"
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="h-full w-full object-cover"
-                />
-                <div className="bg-background/5 absolute inset-0"></div>
-              </div>
-            </div>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            <Photo
+              src="/exterior1.avif"
+              alt="Exterior view of Hillside House"
+              sizes={HALF_SIZES}
+              className="aspect-video"
+            />
+            <Photo
+              src="/coo.avif"
+              alt="Highland cow near Hillside House"
+              sizes={HALF_SIZES}
+              className="aspect-video"
+            />
           </div>
         </div>
       </section>
@@ -205,7 +202,6 @@ export default function About() {
           <div className="mx-auto mt-6 flex w-full justify-center">
             <ContactButton
               aria="Book Hillside House"
-              aria-label="Book Hillside House"
               className="text-accent bg-foreground my-6 rounded-sm px-6 py-3 font-semibold transition-all duration-500"
             >
               BOOK NOW
