@@ -4,6 +4,8 @@ Website for a holiday let on the Isle of Skye, showing the house, its setting an
 
 **Live:** [hillsidehouseelgol.com](https://hillsidehouseelgol.com) · **Built:** December 2025 · Freelance client project
 
+**Case study:** [lewisscrimgeour.com/projects/hillside-house](https://lewisscrimgeour.com/projects/hillside-house)
+
 ## Features
 - Guest reviews pulled from Google
 - Smooth scrolling (Lenis) and animation (Anime.js)
