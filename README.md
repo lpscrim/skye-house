@@ -2,17 +2,21 @@
 
 Website for a holiday let on the Isle of Skye, showing the house, its setting and guest reviews.
 
-**Live:** https://hillsidehouseelgol.com
-
-> Freelance client project.
+**Live:** [hillsidehouseelgol.com](https://hillsidehouseelgol.com) · **Built:** December 2025 · Freelance client project
 
 ## Features
 - Guest reviews pulled from Google
-- Smooth scrolling with Lenis
+- Smooth scrolling (Lenis) and animation (Anime.js)
 - Responsive, mobile-first layout
 
 ## Tech stack
-Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Lenis, Vercel.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Headless UI, Lenis, Anime.js, Vercel.
 
-## What I built
-Design and build of the whole site.
+## My role
+I designed and built the whole site.
+
+## Running locally
+```bash
+npm install
+npm run dev     # http://localhost:3000
+```
