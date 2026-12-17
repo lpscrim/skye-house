@@ -394,6 +394,17 @@ export default function Rooms() {
           </div>
         </div>
       </div>
+      <div>
+        <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
+          Dogs Welcome
+        </h2>
+        <div className="w-16 h-1 bg-accent mb-4 rounded" />
+        <p className="text-lg xl:text-xl max-w-6xl text-foreground">
+          Dogs are welcome at Hillside House at no extra charge. We recommend
+          keeping them on a lead when you are out, as there is wildlife and
+          livestock in the area.
+        </p>
+      </div>
       <div id="elgol" className="grid scroll-mt-24 gap-y-8 items-center">
         <div>
           <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
@@ -410,9 +421,7 @@ export default function Rooms() {
             <p className="text-lg xl:text-xl max-w-6xl text-foreground">
               There are many walks to explore and boat trips available from the
               harbour, including trips to the nearby Loch Coruisk and the
-              surrounding islands. Elgol also has a few local amenities,
-              including a pub and a café, making it a convenient base for
-              exploring the Isle of Skye. To stay here, you can{" "}
+              surrounding islands. There is also a bistro in the village. To stay here, you can{" "}
               <Link href="/#book" className="underline underline-offset-4">
                 book Hillside House directly
               </Link>
