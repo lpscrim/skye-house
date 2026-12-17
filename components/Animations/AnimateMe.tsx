@@ -41,7 +41,7 @@ export default function TextAnimation() {
       if (!scope) return;
       const { root, methods } = scope;
 
-      text.splitText('h2', {
+      text.splitText('#lpscrim', {
         chars: {
           class: 'char',
           clone: 'left',
@@ -135,9 +135,9 @@ export default function TextAnimation() {
           rel="noopener noreferrer" 
           onClick={handleClick}
         >
-          <h2 id="lpscrim" className=" text-center text-sm will-change-transform cursor-pointer mt-0.5">
+          <span id="lpscrim" className="block font-(family-name:--font-josefin-sans) text-center text-sm will-change-transform cursor-pointer mt-0.5">
             Lewis Scrimgeour 
-          </h2>
+          </span>
         </Link>
       </article>
     </>

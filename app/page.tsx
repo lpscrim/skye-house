@@ -5,18 +5,26 @@ import About from "@/components/Home/About";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Isle of Skye Holiday Rental in Elgol",
+  title: { absolute: "Hillside House | Self-Catering in Elgol, Isle of Skye" },
   description:
-    "Book Hillside House, a 3-bedroom pet-friendly holiday rental in Elgol on the Isle of Skye, with self-catering facilities, Cuillin views, and a peaceful Highland escape.",
+    "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Isle of Skye Holiday Rental in Elgol | Hillside House",
+    title: "Hillside House | Self-Catering in Elgol, Isle of Skye",
     description:
-      "3-bedroom pet-friendly self-catering holiday home in Elgol, Isle of Skye with stunning Cuillin views and family-friendly accommodation.",
+      "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
     url: "/",
     type: "website",
+    images: [
+      {
+        url: "/og.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Interior of Hillside House living room, Elgol, Isle of Skye",
+      },
+    ],
   },
 };
 

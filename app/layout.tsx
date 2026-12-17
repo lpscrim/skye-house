@@ -34,9 +34,9 @@ const jost = localFont({
 export const metadata: Metadata = {
   title: {
     template: '%s | Hillside House',
-    default: 'Hillside House — Holiday Rental in Elgol, Isle of Skye',
+    default: 'Hillside House | Self-Catering in Elgol, Isle of Skye',
   },
-  description: "Hillside House is a spacious holiday home in Elgol, Isle of Skye, with three bedrooms, stunning Cuillin views, and a pet-friendly, self-catering setup.",
+  description: "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
 
   metadataBase: new URL(getSiteUrl()),
   alternates: {
@@ -58,17 +58,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Hillside House — Holiday Rental in Elgol, Isle of Skye',
-    description: "Hillside House is a spacious holiday home in Elgol, Isle of Skye, with three bedrooms, stunning Cuillin views, and a pet-friendly, self-catering setup.",
+    title: 'Hillside House | Self-Catering in Elgol, Isle of Skye',
+    description: "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
     url: "/",
     siteName: 'Hillside House',
     locale: 'en_GB',
     type: 'website',
     images: [
       {
-        url: '/main1.avif',
-        width: 1920,
-        height: 1080,
+        url: '/og.jpg',
+        width: 1200,
+        height: 630,
         alt: 'Interior of Hillside House living room, Elgol, Isle of Skye',
       },
     ],
@@ -78,15 +78,15 @@ export const metadata: Metadata = {
     title: 'Isle of Skye Holiday Rental | Hillside House, Elgol',
     description:
       '3-bedroom pet-friendly holiday property in Elgol with Cuillin views and self-catering comforts on the Isle of Skye.',
-    images: ['/main1.avif'],
+    images: ['/og.jpg'],
   },
   category: 'travel',
   applicationName: 'Hillside House',
   other: {
     'geo.region': 'GB-SCT',
     'geo.placename': 'Elgol, Isle of Skye',
-    'geo.position': '57.1832;-6.1292',
-    'ICBM': '57.1832, -6.1292',
+    'geo.position': '57.1492;-6.1014',
+    'ICBM': '57.1492, -6.1014',
   },
 
 };
@@ -114,8 +114,9 @@ export default function RootLayout({
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: "57.1832",
-      longitude: "-6.1292",
+      // Elgol village centre; replace with the exact house location.
+      latitude: "57.1492",
+      longitude: "-6.1014",
     },
     image: `${siteUrl}/main1.avif`,
     numberOfRooms: 3,

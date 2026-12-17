@@ -1,28 +1,29 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { getSiteUrl } from "../lib/siteUrl";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Rooms & Features",
+  title: "Rooms & Facilities, Sleeps 6 in Elgol",
   description:
     "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
   alternates: {
     canonical: "/rooms",
   },
   openGraph: {
-    title: "Rooms & Features at Hillside House, Elgol",
+    title: "Rooms & Facilities at Hillside House, Elgol",
     description:
       "Explore Hillside House in Elgol, Skye: 3 bedrooms, pet-friendly, fully equipped kitchen, dining area, and comfortable living spaces.",
     url: "/rooms",
     type: "website",
     images: [
       {
-        url: '/livingroom_2.avif',
-        width: 1600,
-        height: 900,
-        alt: 'Comfortable living room at Hillside House, Elgol, Isle of Skye',
+        url: '/og.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Interior of Hillside House living room, Elgol, Isle of Skye',
       },
     ],
   },
@@ -35,7 +36,7 @@ export default function Rooms() {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-      { "@type": "ListItem", position: 2, name: "Rooms & Features", item: `${siteUrl}/rooms` },
+      { "@type": "ListItem", position: 2, name: "Rooms & Facilities", item: `${siteUrl}/rooms` },
     ],
   };
 
@@ -51,7 +52,7 @@ export default function Rooms() {
       <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
         <div className="px-4 ">
           <h1 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
-            Rooms & Features
+            Rooms & Facilities at Hillside House, Elgol
           </h1>
           <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
             Hillside House in Elgol offers a spacious holiday home with three
@@ -355,7 +356,7 @@ export default function Rooms() {
       <div className="grid gap-y-16 items-center">
         <div>
           <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
-            Outside
+            Enclosed Garden & Cuillin Views
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <div className="w-full">
@@ -393,10 +394,10 @@ export default function Rooms() {
           </div>
         </div>
       </div>
-      <div className="grid gap-y-8 items-center">
+      <div id="elgol" className="grid scroll-mt-24 gap-y-8 items-center">
         <div>
           <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
-            Around
+            Staying in Elgol
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <div className="w-full">
@@ -411,7 +412,11 @@ export default function Rooms() {
               harbour, including trips to the nearby Loch Coruisk and the
               surrounding islands. Elgol also has a few local amenities,
               including a pub and a café, making it a convenient base for
-              exploring the Isle of Skye.
+              exploring the Isle of Skye. To stay here, you can{" "}
+              <Link href="/#book" className="underline underline-offset-4">
+                book Hillside House directly
+              </Link>
+              .
             </p>
           </div>
         </div>
