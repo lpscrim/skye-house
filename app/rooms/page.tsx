@@ -400,9 +400,9 @@ export default function Rooms() {
         </h2>
         <div className="w-16 h-1 bg-accent mb-4 rounded" />
         <p className="text-lg xl:text-xl max-w-6xl text-foreground">
-          Dogs are welcome at Hillside House at no extra charge. We recommend
-          keeping them on a lead when you are out, as there is wildlife and
-          livestock in the area.
+          You can bring up to two dogs to Hillside House at no extra charge. We
+          recommend keeping them on a lead when you are out, as there is
+          wildlife and livestock in the area.
         </p>
       </div>
       <div id="elgol" className="grid scroll-mt-24 gap-y-8 items-center">
@@ -463,7 +463,7 @@ export default function Rooms() {
         <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-background list-disc list-inside px-6">
           <li>Sleeps six</li>
           <li>Three bedrooms</li>
-          <li>Dog friendly</li>
+          <li>Dog friendly (up to two dogs)</li>
           <li>Countryside setting</li>
           <li>Modern renovation</li>
           <li>Off-road parking for two cars</li>
