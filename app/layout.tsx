@@ -22,6 +22,33 @@ const marcellus = Marcellus({
   display: "swap",
 });
 
+// Google asks for at least 8, including a bedroom, a bathroom and a shared room.
+const LISTING_PHOTOS = [
+  "main1.avif",
+  "livingroom_2.avif",
+  "livingroom_3.avif",
+  "dining_4.avif",
+  "kitchen_1.avif",
+  "bedroom2_4.avif",
+  "bedroom1_4.avif",
+  "bedroom3_3.avif",
+  "bathroom_3.avif",
+  "outside_2.avif",
+  "outside_5.avif",
+];
+
+// These names come from Google's fixed list for vacation rentals.
+const AMENITIES = [
+  "kitchen",
+  "microwave",
+  "ovenStove",
+  "patio",
+  "petsAllowed",
+  "tv",
+  "washerDryer",
+  "wifi",
+];
+
 export const metadata: Metadata = {
   title: {
     template: '%s | Hillside House',
@@ -91,6 +118,9 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": ["VacationRental", "LodgingBusiness"],
+    // Google needs this to stay the same for good, even if the name changes.
+    identifier: "hillside-house-elgol",
+    additionalType: "House",
     name: "Hillside House",
     description:
       "Hillside House is a 3-bedroom pet-friendly holiday rental in Elgol on the Isle of Skye, offering self-catering accommodation with views to the island of Rum and a peaceful Highland setting.",
@@ -105,24 +135,29 @@ export default function RootLayout({
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: "57.155490",
-      longitude: "-6.088068",
+      latitude: 57.15549,
+      longitude: -6.088068,
     },
-    image: `${siteUrl}/main1.avif`,
-    numberOfRooms: 3,
-    accommodates: 6,
+    image: LISTING_PHOTOS.map((photo) => `${siteUrl}/${photo}`),
     petsAllowed: true,
-    checkinTime: "16:00",
-    checkoutTime: "10:00",
-    amenityFeature: [
-      { "@type": "LocationFeatureSpecification", name: "WiFi", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Washing machine", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Dishwasher", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Off-road parking", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Dog friendly", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Self-catering kitchen", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Views to the island of Rum", value: true },
-    ],
+    checkinTime: "16:00:00",
+    checkoutTime: "10:00:00",
+    containsPlace: {
+      "@type": "Accommodation",
+      additionalType: "EntirePlace",
+      occupancy: { "@type": "QuantitativeValue", value: 6 },
+      numberOfBedrooms: 3,
+      numberOfBathroomsTotal: 1,
+      bed: [
+        { "@type": "BedDetails", numberOfBeds: 2, typeOfBed: "King" },
+        { "@type": "BedDetails", numberOfBeds: 2, typeOfBed: "Single" },
+      ],
+      amenityFeature: AMENITIES.map((name) => ({
+        "@type": "LocationFeatureSpecification",
+        name,
+        value: true,
+      })),
+    },
     areaServed: "Isle of Skye, Elgol, Scottish Highlands",
     priceRange: "££",
     sameAs: [
