@@ -405,6 +405,17 @@ export default function Rooms() {
           wildlife and livestock in the area.
         </p>
       </div>
+      <div>
+        <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
+          Check-in & Check-out
+        </h2>
+        <div className="w-16 h-1 bg-accent mb-4 rounded" />
+        <p className="text-lg xl:text-xl max-w-6xl text-foreground">
+          Check-in is from 4pm and check-out is by 10am. Early check-in or late
+          check-out may be possible at no extra charge, but please confirm with
+          us first.
+        </p>
+      </div>
       <div id="elgol" className="grid scroll-mt-24 gap-y-8 items-center">
         <div>
           <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">

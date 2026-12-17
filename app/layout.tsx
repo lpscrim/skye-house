@@ -112,6 +112,8 @@ export default function RootLayout({
     numberOfRooms: 3,
     accommodates: 6,
     petsAllowed: true,
+    checkinTime: "16:00",
+    checkoutTime: "10:00",
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "WiFi", value: true },
       { "@type": "LocationFeatureSpecification", name: "Washing machine", value: true },
