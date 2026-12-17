@@ -85,8 +85,8 @@ export const metadata: Metadata = {
   other: {
     'geo.region': 'GB-SCT',
     'geo.placename': 'Elgol, Isle of Skye',
-    'geo.position': '57.1492;-6.1014',
-    'ICBM': '57.1492, -6.1014',
+    'geo.position': '57.155490;-6.088068',
+    'ICBM': '57.155490, -6.088068',
   },
 
 };
@@ -114,9 +114,8 @@ export default function RootLayout({
     },
     geo: {
       "@type": "GeoCoordinates",
-      // Elgol village centre; replace with the exact house location.
-      latitude: "57.1492",
-      longitude: "-6.1014",
+      latitude: "57.155490",
+      longitude: "-6.088068",
     },
     image: `${siteUrl}/main1.avif`,
     numberOfRooms: 3,
