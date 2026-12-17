@@ -20,27 +20,27 @@ const specs = [
 
 const details = [
   {
-    heading: "ROOM FOR SIX",
+    heading: "Room for six",
     body: [
       "There are two bedrooms with king-size beds and a twin with two full-size singles, so the house works for a family, two couples or a group of friends. The twin is next door to the bathroom, which has a bath with a shower over it. Bed linen is provided.",
       "In the living room there is seating for everyone, a TV, a PlayStation, and a selection of books and games for wet afternoons. There is WiFi too.",
     ],
   },
   {
-    heading: "COOKING AND EATING IN",
+    heading: "Cooking and eating in",
     body: [
       "The kitchen has an induction hob, electric cooker, microwave, fridge/freezer and dishwasher, and there is a large dining table to eat at. A washing machine and dryer are there for muddy walking clothes.",
       "On a good day you can eat outside. The patio has garden furniture, and there is a bistro in the village for a night off from cooking.",
     ],
   },
   {
-    heading: "BRING THE DOG",
+    heading: "Bring the dog",
     body: [
       "You can bring up to two dogs at no extra charge, and the garden behind the house is enclosed. Elgol is crofting country with livestock and wildlife close by, so we recommend keeping dogs on a lead when you are out.",
     ],
   },
   {
-    heading: "ARRIVING AND LEAVING",
+    heading: "Arriving and leaving",
     body: [
       "Check-in is from 4pm and check-out is by 10am. If you would like to arrive earlier or leave later, ask us first. When we can do it, there is no extra charge.",
       "There is off-road parking for two cars at the front of the house.",
@@ -174,28 +174,36 @@ export default function About() {
           />
         </div>
 
-        <div className="grid grid-cols-1 gap-x-16 gap-y-12 py-12 md:grid-cols-2 xl:py-20">
-          {details.map(({ heading, body }) => (
-            <div key={heading} className="border-border border-t pt-6">
-              <h2 className="text-foreground pb-4 text-lg tracking-wide xl:text-xl">
-                {heading}
-              </h2>
-              <div className="text-foreground max-w-prose space-y-4 text-lg leading-relaxed">
-                {body.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
+        <div className="grid grid-cols-1 gap-12 pb-12 lg:grid-cols-3 lg:py-20 xl:gap-16 xl:py-24">
+          <Photo
+            src="/outside_2.avif"
+            alt="Patio and garden at Hillside House, looking over open country to the hills"
+            sizes="(max-width: 1024px) 100vw, 33vw"
+            className="aspect-video lg:aspect-auto"
+          />
+          <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:col-span-2 xl:gap-16">
+            {details.map(({ heading, body }) => (
+              <div key={heading}>
+                <h2 className="text-foreground pb-4 text-2xl xl:text-3xl">
+                  {heading}
+                </h2>
+                <div className="text-foreground max-w-prose space-y-4 text-lg leading-relaxed">
+                  {body.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
 
         <div className="space-y-4 py-0 xl:pb-16">
-          <div className="grid grid-cols-1 gap-4 md:items-start md:justify-between xl:grid-cols-2">
-            <div className="bg-foreground text-background mb-8 h-full max-w-3xl rounded-md sm:mx-auto md:mb-12">
-              <h2 className="px-6 pt-11 pb-6 text-lg tracking-wide sm:px-14 xl:text-xl">
-                STAYING IN ELGOL
+          <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
+            <div className="bg-foreground text-background flex flex-col justify-center rounded-sm px-6 py-10 sm:px-14 xl:py-14">
+              <h2 className="pb-4 text-2xl xl:text-3xl">
+                Staying in Elgol
               </h2>
-              <p className="px-8 pb-10 text-lg leading-relaxed sm:px-18 xl:text-xl">
+              <p className="max-w-prose text-lg leading-relaxed xl:text-xl">
                 Elgol is a small village at the end of the road from Broadford,
                 with the Cuillin mountains facing it across the water. Boats
                 leave from the harbour for Loch Coruisk and the surrounding
@@ -237,8 +245,8 @@ export default function About() {
 
       <section id="book" className="w-full">
         <div className="mx-auto my-16 max-w-3xl space-y-4 rounded-md border bg-white/50 px-4 py-10 lg:my-32">
-          <h2 className="text-foreground px-4 pb-2 text-lg tracking-wide xl:text-xl">
-            BOOK DIRECT
+          <h2 className="text-foreground px-6 text-2xl xl:text-3xl">
+            Book direct
           </h2>
           <p className="text-foreground px-6 text-lg leading-relaxed xl:text-xl">
             Hillside House is available all year round. To book direct, send us
