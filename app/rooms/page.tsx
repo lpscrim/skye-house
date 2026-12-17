@@ -356,14 +356,14 @@ export default function Rooms() {
       <div className="grid gap-y-16 items-center">
         <div>
           <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
-            Enclosed Garden & Cuillin Views
+            Enclosed Garden & Views to Rum
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
           <div className="w-full">
             <p className="text-lg xl:text-xl max-w-6xl text-foreground mb-4">
               The property benefits from a private enclosed garden to the rear,
-              featuring a spectacular view of the Cuillin mountains. There is a
-              patio area with garden furniture for outdoor dining.
+              with a spectacular view across the sea to the island of Rum.
+              There is a patio area with garden furniture for outdoor dining.
             </p>
             <p className="text-lg xl:text-xl max-w-6xl text-foreground">
               At the front of the property, there is off-road parking for two
@@ -385,7 +385,7 @@ export default function Rooms() {
           <div className="relative w-full  aspect-video">
             <Image
               src="/outside_4.avif"
-              alt="Outdoor view toward the Cuillin mountains from Hillside House"
+              alt="Gable window and garden path at Hillside House"
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"
@@ -455,7 +455,7 @@ export default function Rooms() {
           <div className="relative w-full aspect-video">
             <Image
               src="/outside_5.avif"
-              alt="Scenic view of the Isle of Skye near Elgol"
+              alt="Front of Hillside House with off-road parking"
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 496px"

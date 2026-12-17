@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | Hillside House',
     default: 'Hillside House | Self-Catering in Elgol, Isle of Skye',
   },
-  description: "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
+  description: "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and views to Rum. Book direct with the owners.",
 
   metadataBase: new URL(getSiteUrl()),
   alternates: {
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Hillside House | Self-Catering in Elgol, Isle of Skye',
-    description: "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
+    description: "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and views to Rum. Book direct with the owners.",
     url: "/",
     siteName: 'Hillside House',
     locale: 'en_GB',
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Isle of Skye Holiday Rental | Hillside House, Elgol',
     description:
-      '3-bedroom pet-friendly holiday property in Elgol with Cuillin views and self-catering comforts on the Isle of Skye.',
+      '3-bedroom pet-friendly holiday property in Elgol with views to the island of Rum and self-catering comforts on the Isle of Skye.',
     images: ['/og.jpg'],
   },
   category: 'travel',
@@ -93,7 +93,7 @@ export default function RootLayout({
     "@type": ["VacationRental", "LodgingBusiness"],
     name: "Hillside House",
     description:
-      "Hillside House is a 3-bedroom pet-friendly holiday rental in Elgol on the Isle of Skye, offering self-catering accommodation with Cuillin views and a peaceful Highland setting.",
+      "Hillside House is a 3-bedroom pet-friendly holiday rental in Elgol on the Isle of Skye, offering self-catering accommodation with views to the island of Rum and a peaceful Highland setting.",
     url: siteUrl,
     telephone: CONTACT_PHONE,
     email: CONTACT_EMAIL,
@@ -121,7 +121,7 @@ export default function RootLayout({
       { "@type": "LocationFeatureSpecification", name: "Off-road parking", value: true },
       { "@type": "LocationFeatureSpecification", name: "Dog friendly", value: true },
       { "@type": "LocationFeatureSpecification", name: "Self-catering kitchen", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Scenic mountain views", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Views to the island of Rum", value: true },
     ],
     areaServed: "Isle of Skye, Elgol, Scottish Highlands",
     priceRange: "££",

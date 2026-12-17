@@ -95,7 +95,7 @@ export default function About() {
               <p className="text-foreground mt-8 max-w-prose text-lg leading-relaxed xl:mt-14 xl:text-xl">
                 Hillside House is a self-catering holiday house in Elgol, on the
                 Isle of Skye. It sleeps six in three bedrooms, dogs are welcome,
-                and the enclosed garden looks out to the Cuillin mountains. The
+                and the enclosed garden looks across the sea to the island of Rum. The
                 house has had a modern renovation, with a well-equipped kitchen
                 and plenty of room to sit down together after a day outside. See{" "}
                 <Link href="/rooms" className="underline underline-offset-4">
@@ -137,7 +137,7 @@ export default function About() {
           />
           <Photo
             src="/window2.avif"
-            alt="View across the Skye landscape from the house"
+            alt="View from the living room window to the island of Rum"
             sizes={NARROW_SIZES}
             className={NARROW}
             objectTop
@@ -177,7 +177,7 @@ export default function About() {
         <div className="grid grid-cols-1 gap-12 pb-16 lg:gap-16 lg:pb-20 xl:grid-cols-3 xl:py-24">
           <Photo
             src="/outside_2.avif"
-            alt="Patio and garden at Hillside House, looking over open country to the hills"
+            alt="Patio and garden at Hillside House, looking over open country to the island of Rum"
             sizes="(max-width: 1280px) 100vw, 33vw"
             className="aspect-video lg:aspect-21/9 xl:aspect-auto"
           />
@@ -205,7 +205,7 @@ export default function About() {
               </h2>
               <p className="max-w-prose text-lg leading-relaxed text-pretty xl:text-xl">
                 Elgol is a small village at the end of the road from Broadford,
-                with the Cuillin mountains facing it across the water. Boats
+                and the harbour looks across the water to the Cuillin mountains. Boats
                 leave from the harbour for Loch Coruisk and the surrounding
                 islands, and there are plenty of walks nearby. It is a quiet
                 base for a week on Skye. Read more about{" "}

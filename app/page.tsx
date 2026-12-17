@@ -7,14 +7,14 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: { absolute: "Hillside House | Self-Catering in Elgol, Isle of Skye" },
   description:
-    "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
+    "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and views to Rum. Book direct with the owners.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Hillside House | Self-Catering in Elgol, Isle of Skye",
     description:
-      "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and Cuillin views. Book direct with the owners.",
+      "Self-catering holiday house in Elgol, Isle of Skye. Sleeps 6 in 3 bedrooms, dogs welcome, enclosed garden and views to Rum. Book direct with the owners.",
     url: "/",
     type: "website",
     images: [
