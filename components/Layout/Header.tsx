@@ -47,11 +47,11 @@ export default function Header() {
       >
         <div
           id="title"
-          className="text-5xl/6 md:text-6xl/8 lg:text-7xl/12 tracking-wider text-center text-background "
+          className="text-3xl/6 md:text-4xl/8 lg:text-5xl/12 tracking-wider text-center text-background "
         >
           Hillside House
         </div>
-        <div id="subtitle" className="text-center mt-3 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/70 italic">
+        <div id="subtitle" className="text-center mt-3 text-base/6 md:text-lg/6 lg:text-xl/6 text-accent/70">
           Elgol, Isle of Skye
         </div>
       </div>
@@ -67,7 +67,7 @@ export default function Header() {
               isFixed ? "opacity-100" : "opacity-0"
             } flex xl:pl-10 items-center absolute left-4 sm:left-0 gap-x-4 transition-all duration-500`}
           >
-            <div className="hidden xl:block font-light text-base/6 lg:text-lg/6 text-accent font-simplifica text-center tracking-widest">
+            <div className="hidden xl:block font-display text-base/6 lg:text-lg/6 text-accent text-center tracking-widest">
               Hillside House
             </div>
 

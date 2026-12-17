@@ -51,10 +51,10 @@ export default function Rooms() {
       />
       <div className="text-center max-w-4xl mx-auto space-y-4 pt-18 pb-8 border-b border-foreground/20">
         <div className="px-4 ">
-          <h1 className="text-foreground underline text-4xl underlined font-bold tracking-tight md:text-5xl lg:text-6xl pb-8">
+          <h1 className="text-foreground text-4xl md:text-5xl lg:text-6xl pb-8">
             Rooms & Facilities at Hillside House, Elgol
           </h1>
-          <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+          <p className="px-4 py-6 text-foreground max-w-3xl text-lg xl:text-xl leading-relaxed">
             Hillside House in Elgol offers a spacious holiday home with three
             bedrooms and a bathroom. The property is pet-friendly and includes a
             fully equipped kitchen, dining area, and comfortable living spaces.
@@ -64,11 +64,11 @@ export default function Rooms() {
       <div className="space-y-4 pt-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="py-4">
-            <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+            <h2 className="text-foreground text-3xl md:text-4xl lg:text-5xl">
               Living Room
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl leading-relaxed">
               The spacious living room is the perfect place to relax after a day
               exploring the Isle of Skye. With comfortable seating for all
               guests, a wall-mounted TV, and a selection of books and games, the
@@ -99,7 +99,7 @@ export default function Rooms() {
               src="/livingroom_3.avif"
               alt="Spacious living area at Hillside House, Elgol"
               fill
-              loading="eager"
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 50vw"
               className="object-cover"
             />
@@ -109,7 +109,7 @@ export default function Rooms() {
               src="/dining_4.avif"
               alt="Dining area with natural light at Hillside House"
               fill
-              loading="eager"
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
               className="object-cover"
             />
@@ -121,11 +121,11 @@ export default function Rooms() {
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between ">
           <div className="py-2">
-            <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+            <h2 className="text-foreground text-3xl md:text-4xl lg:text-5xl">
               Kitchen
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl leading-relaxed">
               The large, bright, and well-equipped kitchen has everything you
               will need to enjoy a self-catering holiday in Skye, including a
               fridge/freezer, an electric cooker, an induction hob, and a
@@ -174,11 +174,11 @@ export default function Rooms() {
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="py-2">
-            <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+            <h2 className="text-foreground text-3xl md:text-4xl lg:text-5xl">
               Master Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl leading-relaxed">
               The Master Bedroom is the largest of the three bedrooms, featuring
               a comfortable king-size bed, a large mirror, side tables, and a
               chair. The room also has a large window, letting in lots of
@@ -227,11 +227,11 @@ export default function Rooms() {
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row-reverse lg:items-start lg:justify-between">
           <div className="py-2">
-            <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+            <h2 className="text-foreground text-3xl md:text-4xl lg:text-5xl">
               Double Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed mb-4">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl leading-relaxed mb-4">
               With views to the front of the property, the second bedroom is a
               comfortable double bedroom with a king-size bed, bedside cabinets,
               and a wardrobe.
@@ -280,11 +280,11 @@ export default function Rooms() {
       <div className="space-y-4">
         <div className="flex flex-col gap-y-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="py-2">
-            <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+            <h2 className="text-foreground text-3xl md:text-4xl lg:text-5xl">
               Twin Bedroom
             </h2>
             <div className="w-16 h-1 bg-accent my-4 rounded" />
-            <p className="text-foreground max-w-3xl text-lg xl:text-xl font-medium leading-relaxed">
+            <p className="text-foreground max-w-3xl text-lg xl:text-xl leading-relaxed">
               The third bedroom is a good-sized twin bedroom with two full-size
               single beds. The bedroom also has bedside cabinets and is located
               next door to the family bathroom.
@@ -332,7 +332,7 @@ export default function Rooms() {
 
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div>
-          <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
+          <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
             Bathroom
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
@@ -355,7 +355,7 @@ export default function Rooms() {
 
       <div className="grid gap-y-16 items-center">
         <div>
-          <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
+          <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
             Enclosed Garden & Cuillin Views
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
@@ -394,9 +394,31 @@ export default function Rooms() {
           </div>
         </div>
       </div>
+      <div>
+        <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
+          Dogs Welcome
+        </h2>
+        <div className="w-16 h-1 bg-accent mb-4 rounded" />
+        <p className="text-lg xl:text-xl max-w-6xl text-foreground">
+          You can bring up to two dogs to Hillside House at no extra charge. We
+          recommend keeping them on a lead when you are out, as there is
+          wildlife and livestock in the area.
+        </p>
+      </div>
+      <div>
+        <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
+          Check-in & Check-out
+        </h2>
+        <div className="w-16 h-1 bg-accent mb-4 rounded" />
+        <p className="text-lg xl:text-xl max-w-6xl text-foreground">
+          Check-in is from 4pm and check-out is by 10am. Early check-in or late
+          check-out may be possible at no extra charge, but please confirm with
+          us first.
+        </p>
+      </div>
       <div id="elgol" className="grid scroll-mt-24 gap-y-8 items-center">
         <div>
-          <h2 className="text-2xl font-semibold text-foreground mb-4 md:text-4xl lg:text-5xl">
+          <h2 className="text-2xl text-foreground mb-4 md:text-4xl lg:text-5xl">
             Staying in Elgol
           </h2>
           <div className="w-16 h-1 bg-accent mb-4 rounded" />
@@ -410,9 +432,7 @@ export default function Rooms() {
             <p className="text-lg xl:text-xl max-w-6xl text-foreground">
               There are many walks to explore and boat trips available from the
               harbour, including trips to the nearby Loch Coruisk and the
-              surrounding islands. Elgol also has a few local amenities,
-              including a pub and a café, making it a convenient base for
-              exploring the Isle of Skye. To stay here, you can{" "}
+              surrounding islands. There is also a bistro in the village. To stay here, you can{" "}
               <Link href="/#book" className="underline underline-offset-4">
                 book Hillside House directly
               </Link>
@@ -447,14 +467,14 @@ export default function Rooms() {
       </div>
 
       <div className="bg-foreground/90 rounded-sm py-10 px-6 mt-12">
-        <h2 className="text-2xl font-semibold text-background mb-4">
+        <h2 className="text-2xl text-background mb-4">
           Features &amp; Facilities
         </h2>
         <div className="w-16 h-1 bg-accent mb-6 rounded" />
         <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-background list-disc list-inside px-6">
           <li>Sleeps six</li>
           <li>Three bedrooms</li>
-          <li>Dog friendly</li>
+          <li>Dog friendly (up to two dogs)</li>
           <li>Countryside setting</li>
           <li>Modern renovation</li>
           <li>Off-road parking for two cars</li>
