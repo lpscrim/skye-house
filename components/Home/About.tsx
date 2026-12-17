@@ -174,20 +174,20 @@ export default function About() {
           />
         </div>
 
-        <div className="grid grid-cols-1 gap-12 pb-12 lg:grid-cols-3 lg:py-20 xl:gap-16 xl:py-24">
+        <div className="grid grid-cols-1 gap-12 pb-16 lg:gap-16 lg:pb-20 xl:grid-cols-3 xl:py-24">
           <Photo
             src="/outside_2.avif"
             alt="Patio and garden at Hillside House, looking over open country to the hills"
-            sizes="(max-width: 1024px) 100vw, 33vw"
-            className="aspect-video lg:aspect-auto"
+            sizes="(max-width: 1280px) 100vw, 33vw"
+            className="aspect-video lg:aspect-21/9 xl:aspect-auto"
           />
-          <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:col-span-2 xl:gap-16">
+          <div className="grid grid-cols-1 gap-x-12 gap-y-14 md:grid-cols-2 lg:gap-x-16 xl:col-span-2 xl:gap-y-16">
             {details.map(({ heading, body }) => (
               <div key={heading}>
-                <h2 className="text-foreground pb-4 text-2xl xl:text-3xl">
+                <h2 className="text-foreground pb-5 text-2xl xl:pb-6 xl:text-3xl">
                   {heading}
                 </h2>
-                <div className="text-foreground max-w-prose space-y-4 text-lg leading-relaxed">
+                <div className="text-foreground max-w-prose space-y-5 text-lg leading-relaxed text-pretty">
                   {body.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
@@ -200,10 +200,10 @@ export default function About() {
         <div className="space-y-4 py-0 xl:pb-16">
           <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
             <div className="bg-foreground text-background flex flex-col justify-center rounded-sm px-6 py-10 sm:px-14 xl:py-14">
-              <h2 className="pb-4 text-2xl xl:text-3xl">
+              <h2 className="pb-5 text-2xl xl:pb-6 xl:text-3xl">
                 Staying in Elgol
               </h2>
-              <p className="max-w-prose text-lg leading-relaxed xl:text-xl">
+              <p className="max-w-prose text-lg leading-relaxed text-pretty xl:text-xl">
                 Elgol is a small village at the end of the road from Broadford,
                 with the Cuillin mountains facing it across the water. Boats
                 leave from the harbour for Loch Coruisk and the surrounding
@@ -244,11 +244,11 @@ export default function About() {
       <Reviews />
 
       <section id="book" className="w-full">
-        <div className="mx-auto my-16 max-w-3xl space-y-4 rounded-md border bg-white/50 px-4 py-10 lg:my-32">
-          <h2 className="text-foreground px-6 text-2xl xl:text-3xl">
+        <div className="mx-auto my-16 max-w-3xl space-y-4 rounded-md border bg-white/50 py-10 sm:px-4 lg:my-32">
+          <h2 className="text-foreground px-6 pb-1 text-2xl xl:pb-2 xl:text-3xl">
             Book direct
           </h2>
-          <p className="text-foreground px-6 text-lg leading-relaxed xl:text-xl">
+          <p className="text-foreground px-6 text-lg leading-relaxed text-pretty xl:text-xl">
             Hillside House is available all year round. To book direct, send us
             your dates, how many of you are coming and whether you are bringing a
             dog, and we will get back to you. Questions about the house or the
