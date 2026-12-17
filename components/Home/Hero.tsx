@@ -26,7 +26,6 @@ export default function Hero() {
   return (
     <section id="hero" className="flex w-lvw flex-col items-center justify-center">
       <div className="relative h-svh w-lvw overflow-hidden">
-        <h1 className="sr-only">Hillside House in Elgol, Isle of Skye</h1>
         <picture>
           <source media="(min-width: 640px)" srcSet={desktopSrcSet} sizes="100vw" />
           <img

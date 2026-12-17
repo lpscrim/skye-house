@@ -62,9 +62,9 @@ export default function About() {
         <div>
           <div className="mx-auto flex flex-col items-center gap-y-12 py-8 lg:flex-row lg:items-start lg:justify-between">
             <div className="flex-1">
-              <h2 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl xl:text-6xl">
-                Cosy House on Skye
-              </h2>
+              <h1 className="text-foreground text-4xl font-bold tracking-tight md:text-5xl xl:text-6xl">
+                Self-catering holiday house in Elgol, Isle of Skye
+              </h1>
               <p className="text-foreground mt-8 max-w-prose text-lg font-medium leading-relaxed xl:mt-14 xl:text-xl">
                 Hillside House in Elgol offers a spacious holiday home with three
                 bedrooms and a bathroom. The property is pet-friendly and includes a
@@ -72,7 +72,11 @@ export default function About() {
                 Guests can enjoy stunning views of the surrounding landscape,
                 including the Isle of Skye&apos;s iconic Cuillin mountains and coastline.
                 The house is ideal for families or groups seeking a peaceful retreat
-                in a beautiful location.
+                in a beautiful location. See{" "}
+                <Link href="/rooms" className="underline underline-offset-4">
+                  the bedrooms, kitchen and garden
+                </Link>
+                .
               </p>
             </div>
             <div className="w-full max-w-md space-y-4 my-auto">
@@ -150,16 +154,20 @@ export default function About() {
         <div className="space-y-4 py-0 xl:py-16">
           <div className="grid grid-cols-1 gap-4 md:items-start md:justify-between xl:grid-cols-2">
             <div className="bg-foreground text-background mb-8 h-full max-w-3xl rounded-md sm:mx-auto md:mb-12">
-              <h3 className="px-6 pt-11 pb-6 text-lg font-semibold tracking-wide sm:px-14 xl:text-xl">
-                LOCATION
-              </h3>
+              <h2 className="px-6 pt-11 pb-6 text-lg font-semibold tracking-wide sm:px-14 xl:text-xl">
+                STAYING IN ELGOL
+              </h2>
               <p className="px-8 pb-10 text-lg font-medium leading-relaxed sm:px-18 xl:text-xl">
                 Elgol is one of the most beautiful locations on the Isle of Skye,
                 known for its dramatic coastal scenery, close proximity to the
                 Cuillin mountain range, and peaceful Highland atmosphere. It is a
                 popular base for visitors looking for a Skye holiday rental near
                 hiking routes, boat trips, and unforgettable views across the
-                Atlantic coastline.
+                Atlantic coastline. Read more about{" "}
+                <Link href="/rooms#elgol" className="underline underline-offset-4">
+                  walks and boat trips from Elgol
+                </Link>
+                .
               </p>
             </div>
             <Photo
@@ -193,7 +201,7 @@ export default function About() {
       <section id="book" className="w-full">
         <div className="mx-auto my-16 max-w-3xl space-y-4 rounded-md border bg-white/50 px-4 py-10 lg:my-32">
           <h2 className="text-foreground px-4 pb-2 text-lg font-semibold tracking-wide xl:text-xl">
-            BOOKING
+            BOOK DIRECT
           </h2>
           <p className="text-foreground px-6 text-lg font-medium leading-relaxed xl:text-xl">
             Hillside House is available to rent throughout the year, and we look
