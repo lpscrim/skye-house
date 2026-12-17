@@ -18,6 +18,36 @@ const specs = [
   { label: "PETS", value: "DOG FRIENDLY" },
 ];
 
+const details = [
+  {
+    heading: "ROOM FOR SIX",
+    body: [
+      "There are two bedrooms with king-size beds and a twin with two full-size singles, so the house works for a family, two couples or a group of friends. The twin is next door to the bathroom, which has a bath with a shower over it. Bed linen is provided.",
+      "In the living room there is seating for everyone, a TV, a PlayStation, and a selection of books and games for wet afternoons. There is WiFi too.",
+    ],
+  },
+  {
+    heading: "COOKING AND EATING IN",
+    body: [
+      "The kitchen has an induction hob, electric cooker, microwave, fridge/freezer and dishwasher, and there is a large dining table to eat at. A washing machine and dryer are there for muddy walking clothes.",
+      "On a good day you can eat outside. The patio has garden furniture, and there is a bistro in the village for a night off from cooking.",
+    ],
+  },
+  {
+    heading: "BRING THE DOG",
+    body: [
+      "You can bring up to two dogs at no extra charge, and the garden behind the house is enclosed. Elgol is crofting country with livestock and wildlife close by, so we recommend keeping dogs on a lead when you are out.",
+    ],
+  },
+  {
+    heading: "ARRIVING AND LEAVING",
+    body: [
+      "Check-in is from 4pm and check-out is by 10am. If you would like to arrive earlier or leave later, ask us first. When we can do it, there is no extra charge.",
+      "There is off-road parking for two cars at the front of the house.",
+    ],
+  },
+];
+
 function Photo({
   src,
   alt,
@@ -63,13 +93,11 @@ export default function About() {
                 Self-catering holiday house in Elgol, Isle of Skye
               </h1>
               <p className="text-foreground mt-8 max-w-prose text-lg leading-relaxed xl:mt-14 xl:text-xl">
-                Hillside House in Elgol offers a spacious holiday home with three
-                bedrooms and a bathroom. The property is pet-friendly and includes a
-                fully equipped kitchen, dining area, and comfortable living spaces.
-                Guests can enjoy stunning views of the surrounding landscape,
-                including the Isle of Skye&apos;s iconic Cuillin mountains and coastline.
-                The house is ideal for families or groups seeking a peaceful retreat
-                in a beautiful location. See{" "}
+                Hillside House is a self-catering holiday house in Elgol, on the
+                Isle of Skye. It sleeps six in three bedrooms, dogs are welcome,
+                and the enclosed garden looks out to the Cuillin mountains. The
+                house has had a modern renovation, with a well-equipped kitchen
+                and plenty of room to sit down together after a day outside. See{" "}
                 <Link href="/rooms" className="underline underline-offset-4">
                   the bedrooms, kitchen and garden
                 </Link>
@@ -146,20 +174,33 @@ export default function About() {
           />
         </div>
 
+        <div className="grid grid-cols-1 gap-x-16 gap-y-12 py-12 md:grid-cols-2 xl:py-20">
+          {details.map(({ heading, body }) => (
+            <div key={heading} className="border-border border-t pt-6">
+              <h2 className="text-foreground pb-4 text-lg tracking-wide xl:text-xl">
+                {heading}
+              </h2>
+              <div className="text-foreground max-w-prose space-y-4 text-lg leading-relaxed">
+                {body.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
 
-        <div className="space-y-4 py-0 xl:py-16">
+        <div className="space-y-4 py-0 xl:pb-16">
           <div className="grid grid-cols-1 gap-4 md:items-start md:justify-between xl:grid-cols-2">
             <div className="bg-foreground text-background mb-8 h-full max-w-3xl rounded-md sm:mx-auto md:mb-12">
               <h2 className="px-6 pt-11 pb-6 text-lg tracking-wide sm:px-14 xl:text-xl">
                 STAYING IN ELGOL
               </h2>
               <p className="px-8 pb-10 text-lg leading-relaxed sm:px-18 xl:text-xl">
-                Elgol is one of the most beautiful locations on the Isle of Skye,
-                known for its dramatic coastal scenery, close proximity to the
-                Cuillin mountain range, and peaceful Highland atmosphere. It is a
-                popular base for visitors looking for a Skye holiday rental near
-                hiking routes, boat trips, and unforgettable views across the
-                Atlantic coastline. Read more about{" "}
+                Elgol is a small village at the end of the road from Broadford,
+                with the Cuillin mountains facing it across the water. Boats
+                leave from the harbour for Loch Coruisk and the surrounding
+                islands, and there are plenty of walks nearby. It is a quiet
+                base for a week on Skye. Read more about{" "}
                 <Link href="/rooms#elgol" className="underline underline-offset-4">
                   walks and boat trips from Elgol
                 </Link>
@@ -200,9 +241,10 @@ export default function About() {
             BOOK DIRECT
           </h2>
           <p className="text-foreground px-6 text-lg leading-relaxed xl:text-xl">
-            Hillside House is available to rent throughout the year, and we look
-            forward to welcoming you in the near future. If you have any questions
-            or wish to book Hillside House directly, please get in touch below.
+            Hillside House is available all year round. To book direct, send us
+            your dates, how many of you are coming and whether you are bringing a
+            dog, and we will get back to you. Questions about the house or the
+            area are welcome too.
           </p>
           <div className="mx-auto mt-6 flex w-full justify-center">
             <ContactButton
