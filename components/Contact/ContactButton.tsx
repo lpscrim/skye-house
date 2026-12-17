@@ -1,9 +1,11 @@
 "use client";
 
-import React from "react";
-import { useState } from "react";
-import Contact from "@/components/Contact/ContactForm";
+import React, { useState } from "react";
+import dynamic from "next/dynamic";
 import Button from "@/components/UI/Button";
+
+const loadContactForm = () => import("@/components/Contact/ContactForm");
+const ContactForm = dynamic(loadContactForm, { ssr: false });
 
 export default function ContactButton({
   children,
@@ -17,19 +19,28 @@ export default function ContactButton({
   aria?: string;
 }>) {
   const [open, setOpen] = useState(false);
+  // Stays mounted after the first open so the closing transition can play.
+  const [hasOpened, setHasOpened] = useState(false);
 
   return (
-    <span className="inline-flex">
+    <span
+      className="inline-flex"
+      onPointerEnter={loadContactForm}
+      onFocus={loadContactForm}
+    >
       <Button
         aria={aria}
         className={className}
-        onClick={() => setOpen(true)}
+        onClick={() => {
+          setHasOpened(true);
+          setOpen(true);
+        }}
         style={style}
       >
         {children}
       </Button>
 
-      <Contact open={open} setOpen={setOpen} />
+      {hasOpened && <ContactForm open={open} setOpen={setOpen} />}
     </span>
   );
 }

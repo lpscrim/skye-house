@@ -1,6 +1,10 @@
 @import "tailwindcss";
-@import "../public/font/simplifica-webfont/style.css";
 
+
+@theme inline {
+  --font-sans: var(--font-hanken-grotesk), Helvetica, sans-serif;
+  --font-display: var(--font-marcellus), Georgia, serif;
+}
 
 @theme {
   --background: #f0e8e0;
@@ -13,12 +17,6 @@
   --color-secondary: #E8998D;
   --color-accent: #EED2CC;
   --color-button: #d3531a;
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-karla: var(--font-karla);
-  --font-josefin-sans: var(--font-josefin-sans);
-  --font-simplifica: 'Simplifica', sans-serif;
-  --font-jost: 'Jost', sans-serif;
   --motion-fast: 150ms;
   --motion-base: 200ms;
   --motion-slow: 500ms;
@@ -33,12 +31,6 @@
   --color-secondary: #32726d;
   --color-accent: #e9d7d3;
   --color-button: #864d34;
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-karla: var(--font-karla);
-  --font-josefin-sans: var(--font-josefin-sans);
-  --font-simplifica: 'Simplifica', sans-serif;
-  --font-jost: 'Jost', sans-serif;
   --motion-fast: 150ms;
   --motion-base: 200ms;
   --motion-slow: 500ms;
@@ -47,7 +39,7 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-karla), Helvetica, sans-serif;
+  font-family: var(--font-hanken-grotesk), Helvetica, sans-serif;
 }
 
 /* Horizontal page gutter; mirrors the header's inset (24px, 32px from sm, 72px from xl) */
@@ -67,29 +59,23 @@ body {
   }
 }
 
-H1, H2, H6, H3, H4, H5 {
-  font-family: var(--font-josefin-sans), Helvetica, sans-serif;
-  
+/* Marcellus only has a regular weight, so never let the browser fake a bold */
+h1, h2, h3, h4, h5, h6, #title, #subtitle {
+  font-family: var(--font-marcellus), Georgia, serif;
+  font-weight: 400;
 }
 
 .nav {
-  font-family: var(--font-jost), Helvetica, sans-serif;
-  font-weight: 400;
   letter-spacing: 0.075rem;
 }
 
 #title {
-  font-family: var(--font-simplifica), Helvetica, sans-serif;
-  font-weight: 500;
-  letter-spacing: 0.4rem;
+  letter-spacing: 0.06em;
 }
+
 #subtitle {
-  font-family: var(--font-simplifica), Helvetica, sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.2rem;
+  letter-spacing: 0.08em;
 }
-
-
 
 /* Animations */
 

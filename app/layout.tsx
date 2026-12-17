@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { Karla, Josefin_Sans } from "next/font/google";
-import localFont from "next/font/local";
+import { Hanken_Grotesk, Marcellus } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Layout/Header";
 import Footer from "../components/Layout/Footer";
@@ -10,25 +9,17 @@ import { getSiteUrl } from "./lib/siteUrl";
 import { AIRBNB_URL, CONTACT_EMAIL, CONTACT_PHONE } from "./lib/site";
 
 
-const karla = Karla({
-  variable: "--font-karla",
+const hankenGrotesk = Hanken_Grotesk({
+  variable: "--font-hanken-grotesk",
   subsets: ["latin"],
-  weight: ["400", "600"],
-  display: 'swap',
+  display: "swap",
 });
 
-const josefinSans = Josefin_Sans({
-  variable: "--font-josefin-sans",
+const marcellus = Marcellus({
+  variable: "--font-marcellus",
   subsets: ["latin"],
-  weight: ["400", "600"],
-  display: 'swap',
-});
-
-const jost = localFont({
-  src: '../public/font/Jost/static/Jost-Regular.ttf',
-  variable: '--font-jost',
-  weight: '400',
-  display: 'swap',
+  weight: "400",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -140,7 +131,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-foreground">
       <body
-        className={`bg-foreground min-h-lvh overflow-x-hidden ${josefinSans.variable} ${karla.variable} ${jost.variable} antialiased`}
+        className={`bg-foreground min-h-lvh overflow-x-hidden ${hankenGrotesk.variable} ${marcellus.variable} antialiased`}
       >
         <script
           type="application/ld+json"

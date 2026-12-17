@@ -1,37 +1,42 @@
 "use client";
 
-import { ReactGoogleReviews } from "react-google-reviews";
-import "react-google-reviews/dist/index.css";
+import { useEffect, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 
-// 1. Create a free account at https://featurable.com
-// 2. Add your Google Business Profile to a new widget
-// 3. Copy the widget ID from Embed > API and replace the value below
-const FEATURABLE_WIDGET_ID = "d1bf2944-a300-4648-8482-e0e259ea9d6e";
+const ReviewsCarousel = dynamic(() => import("./ReviewsCarousel"), {
+  ssr: false,
+});
 
 export default function Reviews() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [isNear, setIsNear] = useState(false);
+
+  useEffect(() => {
+    if (!ref.current) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setIsNear(true);
+        observer.disconnect();
+      },
+      { rootMargin: "600px" },
+    );
+    observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="w-full px-0 sm:px-2 py-16 lg:py-24 border bg-white/50 rounded-md">
       <div className=" mx-auto mb-16 text-center">
-        <h2 className="text-foreground text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+        <h2 className="text-foreground text-3xl md:text-4xl lg:text-5xl">
           What Our Guests Say
         </h2>
         <div className="w-16 h-1 bg-accent my-4 rounded mx-auto" />
       </div>
-      <ReactGoogleReviews
-        layout="carousel"
-        featurableId={FEATURABLE_WIDGET_ID}
-        theme="light"
-        nameDisplay="firstNamesOnly"
-        reviewVariant="card"
-        hideEmptyReviews
-        structuredData
-        brandName="Hillside House"
-        productName="Hillside House Holiday Rental"
-        productDescription="Spacious holiday home in Elgol, Isle of Skye with stunning Cuillin views."
-        carouselAutoplay
-        carouselSpeed={5000}
-        maxCharacters={200}
-      />
+      {/* The carousel is heavy, so it only loads as the section nears the screen. */}
+      <div ref={ref} className="min-h-[406px] md:min-h-[334px]">
+        {isNear && <ReviewsCarousel />}
+      </div>
     </section>
   );
 }
