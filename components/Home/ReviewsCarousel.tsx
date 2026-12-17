@@ -20,7 +20,7 @@ export default function ReviewsCarousel() {
       structuredData
       brandName="Hillside House"
       productName="Hillside House Holiday Rental"
-      productDescription="Spacious holiday home in Elgol, Isle of Skye with stunning Cuillin views."
+      productDescription="Spacious holiday home in Elgol, Isle of Skye with views to the island of Rum."
       carouselAutoplay
       carouselSpeed={5000}
       maxCharacters={200}
